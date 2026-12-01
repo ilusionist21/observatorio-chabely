@@ -1,18 +1,33 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-01",
-  "updated_at": "1 de Diciembre de 2026 a las 1:15 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-01T01:15:08.417362-05:00",
+  "updated_at": "1 de Diciembre de 2026 a las 3:37 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-01T03:37:11.779733-05:00",
   "stats": {
-    "total": 64,
-    "portadas": 1,
+    "total": 65,
+    "portadas": 2,
     "regional": 23,
     "nacional": 18,
     "internacional": 22
   },
   "media": [
     {
-      "id": "portada-1-Portada_El_Pais_Espa",
+      "id": "portada-1-Portada_La_Republica",
+      "title": "Portada del Día: La República (Perú)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "La República (Perú)",
+      "url": "https://larepublica.pe",
+      "image_url": "https://img.kiosko.net/2026/12/01/pe/pe_republica.750.jpg",
+      "local_image": "images/today/2026-12-01_Portada_La_Republica_Peru.jpg",
+      "date": "2026-12-01",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 1 de Diciembre de 2026",
+      "timestamp": 1796114231,
+      "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 1 de Diciembre de 2026."
+    },
+    {
+      "id": "portada-2-Portada_El_Pais_Espa",
       "title": "Portada del Día: El País (España / Global)",
       "category": "portadas",
       "category_label": "Portadas de Diarios",
@@ -23,8 +38,38 @@
       "date": "2026-12-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Diciembre de 2026",
-      "timestamp": 1796105708,
+      "timestamp": 1796114231,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 1 de Diciembre de 2026."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Kim_",
+      "title": "Kim Jong-un llega a Beijing en su primera visita de Estado para reforzar lazos con Xi",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261201-kim-jong-un-llega-a-beijing-en-su-primera-visita-de-estado-para-reforzar-lazos-con-xi",
+      "image_url": "https://s.france24.com/media/display/fde0f2fe-ed5d-11f1-a4c7-7f8fe5b7a3f8/w:1024/p:16x9/2026-12-01T070241Z-1213883205-RC2UYOAGJBT7-RTRMADP-3-CHINA-NORTHKOREA.jpg",
+      "local_image": "images/today/2026-12-01_France_24_en_Espanol_Kim_Jong-un_llega_a_Beijing_en_su_p.jpg",
+      "date": "Tue, 01 Dec 2026 08:17:48 GMT",
+      "date_formatted": "Hoy • 3:17 AM",
+      "date_full": "1 de Diciembre de 2026, 3:17 AM",
+      "timestamp": 1796113068,
+      "summary": "El líder norcoreano, Kim Jong-un, llegó este martes a Beijing para reunirse con Xi Jinping, en la primera visita de Estado de un mandatario de su país a China en 44 años. El encuentro busca reforzar la cooperación bilate..."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Juez",
+      "title": "Juez suspende temporalmente la ejecución de Nidal Hasan, autor de la matanza de Fort Hood",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-juez-suspende-temporalmente-la-ejecuci%C3%B3n-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood",
+      "image_url": "https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg",
+      "local_image": "images/today/2026-12-01_France_24_en_Espanol_Juez_suspende_temporalmente_la_ejec.jpg",
+      "date": "Tue, 01 Dec 2026 06:22:46 GMT",
+      "date_formatted": "Hoy • 1:22 AM",
+      "date_full": "1 de Diciembre de 2026, 1:22 AM",
+      "timestamp": 1796106166,
+      "summary": "Un juez federal suspendió el lunes temporalmente la ejecución por fusilamiento de Nidal Hasan, el expsiquiatra del ejército estadounidense condenado por matar a 13 personas en Fort Hood, Texas, en 2009, que estaba previs..."
     },
     {
       "id": "regional-1-Diario_Los_Andes_Puno_DIA",
@@ -57,19 +102,19 @@
       "summary": "DIARIO LOS ANDES AREQUIPA: 01/12/26"
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_En_d",
-      "title": "En directo: Zelenski aborda garantías de seguridad con la OTAN y alerta sobre posibles ataques rusos",
+      "id": "internacional-3-France_24_en_Espanol_En_d",
+      "title": "En directo: Zelenski advierte sobre un posible ataque con misiles contra Kiev tras bombardeos rusos en Ucrania",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "France 24 en Español",
       "url": "https://www.france24.com/es/europa/20261201-en-directo-zelenski-aborda-garant%C3%ADas-de-seguridad-con-la-otan-y-alerta-sobre-posibles-ataques-rusos",
-      "image_url": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
-      "local_image": "images/today/2026-12-01_France_24_en_Espanol_En_directo_Zelenski_aborda_garanti.jpg",
+      "image_url": "https://s.france24.com/media/display/9ee76ba2-de3f-11f1-879b-3f371022a770/w:1024/p:16x9/AP26315756326943.jpg",
+      "local_image": "images/today/2026-12-01_France_24_en_Espanol_En_directo_Zelenski_advierte_sobre.jpg",
       "date": "Tue, 01 Dec 2026 05:41:09 GMT",
       "date_formatted": "Hoy • 12:41 AM",
       "date_full": "1 de Diciembre de 2026, 12:41 AM",
       "timestamp": 1796103669,
-      "summary": "El presidente ucraniano, Volodímir Zelenski, afirmó que abordó el lunes \"opciones concretas\" sobre garantías de seguridad con el comandante supremo de la OTAN en Europa, en el marco de los esfuerzos para poner fin a la g..."
+      "summary": "El presidente ucraniano, Volodímir Zelenski, alertó este martes un posible ataque ruso con misiles contra Kiev y otras ciudades, por lo que pidió a la población atender las alertas. La advertencia se produce tras bombard..."
     },
     {
       "id": "nacional-1-Agencia_Andina_Declaran_d",
@@ -87,7 +132,7 @@
       "summary": "La Agencia de Promoción de la Inversión Privada (ProInversión) y el Ministerio de Transportes y Comunicaciones (MTC) declararon de interés el desarrollo del proyecto Nuevo Terminal Portuario de Chimbote, una iniciativa p..."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Juez_suspend",
+      "id": "nacional-2-RPP_Noticias_Juez_suspend",
       "title": "Juez suspende el fusilamiento del autor de la matanza de 2009 en una base militar en Texas",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,8 +177,8 @@
       "summary": "El Instituto Nacional de Calidad (Inacal) aprobó la Norma Técnica Peruana NTP-IEC 62793:2021 (revisada el 2026), que establece las características y los criterios de funcionamiento de los sistemas de advertencia de torme..."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Cual_fue_el_",
-      "title": "Cúal fue el último temblor en México hoy 30 de noviembre según SSN",
+      "id": "nacional-1-RPP_Noticias_Cual_fue_el_",
+      "title": "Cúal fue el último temblor en México hoy 1 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
@@ -144,7 +189,7 @@
       "date_formatted": "30 Nov • 11:57 PM",
       "date_full": "30 de Noviembre de 2026, 11:57 PM",
       "timestamp": 1796101055,
-      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 30 de noviembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 1 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     },
     {
       "id": "nacional-3-Agencia_Andina_Dicapi_cie",
@@ -258,8 +303,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/UAXPNIFYRJGCVGYD65X3T3D2CA.jpg?auth=54fb9d472bd1e7625bbf98104704161ccbe3b291b58e68927af43ba258a191cd",
-      "local_image": "images/today/2026-12-01_El_Pais_Internacional_El_PSOE_encaja_la_dimision_de_Pedro.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244149_110006_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244149_110006_video_1800.mp4",
       "date": "Tue, 01 Dec 2026 04:30:01 GMT",
       "date_formatted": "30 Nov • 11:30 PM",
       "date_full": "30 de Noviembre de 2026, 11:30 PM",
@@ -273,8 +318,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/ZMYY4TAHZ5B5XD7IGXBR7EIPTA.jpg?auth=1b3818170b48c3c32ec0215684e101bee8fa6069909f97db72b791b6ef2599de",
-      "local_image": "images/today/2026-12-01_El_Pais_Internacional_Salio_mal_pero_era_la_mejor_jugada.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261005/1221792_071628_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261005/1221792_071628_video_1800.mp4",
       "date": "Tue, 01 Dec 2026 04:30:01 GMT",
       "date_formatted": "30 Nov • 11:30 PM",
       "date_full": "30 de Noviembre de 2026, 11:30 PM",
@@ -288,7 +333,7 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-balance-internacional-de-sanchez-mucha-coherencia-de-valores-con-algunos-angulos-ciegos.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/UCXKIKLIYNHQ3K6BS5BYJFDP4I.jpg?auth=eacf502f59f1529b71ec932426ab5391b02801fe243a1c5ac904a929186b474d",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/W64ZIXQBYVDT3FMTKSRFSI7RZE.jpg?auth=2e35f2b5545d00cfa7c11539d1a14a4588c31754b68f6c7cddc9e8997ac0b78c",
       "local_image": "images/today/2026-12-01_El_Pais_Internacional_El_balance_internacional_de_Sanchez.jpg",
       "date": "Tue, 01 Dec 2026 04:30:01 GMT",
       "date_formatted": "30 Nov • 11:30 PM",
@@ -303,7 +348,7 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-pp-y-el-psoe-conservan-mas-del-60-del-voto-pero-los-populares-afrontan-una-prueba-decisiva-ante-el-auge-de-vox.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/NDQY26I7JRLSVJI7636DCZZOC4.jpg?auth=baecbe395539d443fcc9469976170ff5d737edfb70fff2a9fa0d3111c7e432e1",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/KH4Z4YKGTVA4XOLUVG6ONMGK24.jpg?auth=090d67fcca3982a2603aea6d0ca1ea50802f7295f655583fb6a3f4aff0c803b2",
       "local_image": "images/today/2026-12-01_El_Pais_Internacional_El_PP_y_el_PSOE_conservan_mas_del_6.jpg",
       "date": "Tue, 01 Dec 2026 04:30:01 GMT",
       "date_formatted": "30 Nov • 11:30 PM",
@@ -333,8 +378,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/YDBARNZ4VZES5NCK76JYQ2ULQE.jpg?auth=1662d680fcbad9cc78c771681d5e0b7264107db2109755e87c4bf502703e6e90",
-      "local_image": "images/today/2026-12-01_El_Pais_Internacional_Feijoo_inicia_de_cero_la_negociacio.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244206_122620_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261130/1244206_122620_video_1800.mp4",
       "date": "Tue, 01 Dec 2026 04:30:01 GMT",
       "date_formatted": "30 Nov • 11:30 PM",
       "date_full": "30 de Noviembre de 2026, 11:30 PM",
@@ -552,7 +597,7 @@
       "summary": "La producción y comercialización de panetones continúa creciendo en el Perú. Para este 2026, los panaderos esperan superar los 35 millones de"
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Boli",
+      "id": "internacional-4-France_24_en_Espanol_Boli",
       "title": "Bolivia vuelve a las calles por la crisis de combustible en el país",
       "category": "internacional",
       "category_label": "Internacional",
@@ -567,7 +612,7 @@
       "summary": "Los bolivianos vuelven a las calles este 30 de noviembre en una huelga de transportistas contra el Gobierno de Rodrigo Paz por los altos precios del diésel y la crisis de combustible que golpea al país. En septiembre, el..."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Info",
+      "id": "internacional-5-France_24_en_Espanol_Info",
       "title": "Informe desde Guayaquil: Noboa celebra resultados de elecciones locales",
       "category": "internacional",
       "category_label": "Internacional",
@@ -597,7 +642,7 @@
       "summary": "Guillermo Bermejo difundió una carta manuscrita desde el penal Ancón I, donde cumple una condena de 15 años de prisión efectiva por"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Caos",
+      "id": "internacional-6-France_24_en_Espanol_Caos",
       "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
       "category": "internacional",
       "category_label": "Internacional",
@@ -612,7 +657,7 @@
       "summary": "A pesar de que el Gobierno de Rodrigo Paz ha dictado restricciones a las manifestaciones, los conductores de transporte público llevaron a cabo cortes de carreteras y suspendieron el servicio. De esta forma, presionan pa..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Nobo",
+      "id": "internacional-7-France_24_en_Espanol_Nobo",
       "title": "Noboa celebra triunfo de la \"democracia plena\" en Ecuador, mientras el correísmo cuestiona los resultados",
       "category": "internacional",
       "category_label": "Internacional",
@@ -627,7 +672,7 @@
       "summary": "El presidente ecuatoriano destacó como \"un claro ejemplo de que vivimos en una democracia plena\" la supuesta pluralidad de los resultados en los comicios regionales del 29 de noviembre, en los que su formación, ADN, conq..."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Amer",
+      "id": "internacional-8-France_24_en_Espanol_Amer",
       "title": "América Latina busca reducir su dependencia energética ante las tensiones geopolíticas",
       "category": "internacional",
       "category_label": "Internacional",
@@ -640,21 +685,6 @@
       "date_full": "30 de Noviembre de 2026, 8:30 PM",
       "timestamp": 1796088634,
       "summary": "La guerra en Medio Oriente y las dificultades en el estrecho de Ormuz durante 2026 volvieron a poner en evidencia la vulnerabilidad de los mercados energéticos frente a los conflictos internacionales. En este contexto, l..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Amer",
-      "title": "American Ascent: cuando el movimiento MAGA fomenta una \"guerra fría civil\"",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-american-ascent-cuando-el-movimiento-maga-fomenta-una-guerra-fr%C3%ADa-civil",
-      "image_url": "https://s.france24.com/media/display/fba7f44e-ecd9-11f1-b9e1-f3f429403790/w:1024/p:16x9/CivilWarMaga.png",
-      "local_image": "images/today/2026-12-01_France_24_en_Espanol_American_Ascent_cuando_el_movimien.jpg",
-      "date": "Tue, 01 Dec 2026 01:25:19 GMT",
-      "date_formatted": "30 Nov • 8:25 PM",
-      "date_full": "30 de Noviembre de 2026, 8:25 PM",
-      "timestamp": 1796088319,
-      "summary": "Tras las elecciones de mitad de mandato en Estados Unidos ha surgido un nuevo movimiento de extrema derecha pro-MAGA. Con el respaldo de un multimillonario, American Ascent quiere prepararse para ganar la \"guerra fría ci..."
     },
     {
       "id": "internacional-5-BBC_Mundo_La_maravilla_de",
@@ -670,21 +700,6 @@
       "date_full": "30 de Noviembre de 2026, 7:54 PM",
       "timestamp": 1796086451,
       "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio."
-    },
-    {
-      "id": "internacional-8-France_24_en_Espanol_Cinc",
-      "title": "Cinco años de cárcel para Sarkozy en Francia: ¿por qué fue condenado?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261201-cinco-an%CC%83os-de-ca%CC%81rcel-para-sarkozy-en-francia-por-que%CC%81-fue-condenado",
-      "image_url": "https://s.france24.com/media/display/237e1d42-ed1e-11f1-a165-7f8fe5b7a3f8/w:1024/p:16x9/Cinco-an%CC%83os-de-ca%CC%81rcel-para-Sarkozy-por-que%CC%81-fue-condenado.png",
-      "local_image": "images/today/2026-12-01_France_24_en_Espanol_Cinco_anos_de_carcel_para_Sarkozy.jpg",
-      "date": "Tue, 01 Dec 2026 00:49:41 GMT",
-      "date_formatted": "30 Nov • 7:49 PM",
-      "date_full": "30 de Noviembre de 2026, 7:49 PM",
-      "timestamp": 1796086181,
-      "summary": "🇫🇷 Francia: la Justicia francesa declaró culpable al expresidente Nicolas Sarkozy por su participación en la trama de financiación ilegal vinculada al régimen del exlíder libio Muamar Gadafi."
     },
     {
       "id": "regional-7-Pachamama_Radio_Puno_Puno",
@@ -717,7 +732,7 @@
       "summary": "Fiscalía de Puno recibe denuncia por presuntos cobros de S/1,500 a S/2,000 quincenales a unos 50 locales de bebidas alcohólicas en Juliaca"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Un_terremoto_de",
+      "id": "internacional-6-BBC_Mundo_Un_terremoto_de",
       "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
       "category": "internacional",
       "category_label": "Internacional",
@@ -957,7 +972,7 @@
       "summary": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
     },
     {
-      "id": "internacional-6-BBC_Mundo_Analisis_de_la_",
+      "id": "internacional-7-BBC_Mundo_Analisis_de_la_",
       "title": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
       "category": "internacional",
       "category_label": "Internacional",
