@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-08",
-  "updated_at": "8 de Diciembre de 2026 a las 5:57 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-08T17:57:22.583549-05:00",
+  "updated_at": "8 de Diciembre de 2026 a las 7:14 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-08T19:14:53.890644-05:00",
   "stats": {
-    "total": 71,
+    "total": 73,
     "portadas": 5,
     "regional": 24,
-    "nacional": 19,
-    "internacional": 23
+    "nacional": 20,
+    "internacional": 24
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-08",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 8 de Diciembre de 2026",
-      "timestamp": 1796770642,
+      "timestamp": 1796775293,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 8 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-08",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 8 de Diciembre de 2026",
-      "timestamp": 1796770642,
+      "timestamp": 1796775293,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 8 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-08",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 8 de Diciembre de 2026",
-      "timestamp": 1796770642,
+      "timestamp": 1796775293,
       "summary": "Primera plana y portada oficial del diario La Razón (Perú) correspondiente al 8 de Diciembre de 2026."
     },
     {
@@ -68,7 +68,7 @@
       "date": "2026-12-08",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 8 de Diciembre de 2026",
-      "timestamp": 1796770642,
+      "timestamp": 1796775293,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 8 de Diciembre de 2026."
     },
     {
@@ -83,26 +83,281 @@
       "date": "2026-12-08",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 8 de Diciembre de 2026",
-      "timestamp": 1796770642,
+      "timestamp": 1796775293,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 8 de Diciembre de 2026."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Pablo_Guede_",
-      "title": "Pablo Guede: \"Paolo Guerrero tuvo una infección por un grano que le salió y paró algunos días\"",
+      "id": "regional-1-Diario_Los_Andes_Puno_Per",
+      "title": "Perú conquista 27 medallas en los Juegos Sudamericanos Escolares Guayaquil 2026",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/peru-conquista-27-medallas-en-los-juegos-sudamericanos-escolares-guayaquil-2026/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-5.jpg",
+      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_Peru_conquista_27_medallas_en_los_J.jpg",
+      "date": "2026-12-08T19:11:36",
+      "date_formatted": "Hoy • 7:11 PM",
+      "date_full": "8 de Diciembre de 2026, 7:11 PM",
+      "timestamp": 1796775096,
+      "summary": "Con un total de 27 medallas, la delegación peruana regresó a Lima tras su participación en los XXX Juegos Sudamericanos Escolares Guayaquil 2026. Los deportistas consiguieron 8 preseas de oro, 9 de plata y 10 de bronce, ..."
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_80_",
+      "title": "80 plazas de la DIRESA Puno quedan desiertas tras en convocatoria 276",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/80-plazas-de-la-diresa-puno-quedan-desiertas-tras-en-convocatoria-276/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-4-5.jpg",
+      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_80_plazas_de_la_DIRESA_Puno_quedan.jpg",
+      "date": "2026-12-08T19:08:48",
+      "date_formatted": "Hoy • 7:08 PM",
+      "date_full": "8 de Diciembre de 2026, 7:08 PM",
+      "timestamp": 1796774928,
+      "summary": "Solo 60 de las 170 plazas convocadas bajo el régimen laboral 276 fueron adjudicadas en la DIRESA Puno, mientras que 80 quedaron desiertas. El director Augusto Delgado indicó que las vacantes pendientes deberán cubrirse s..."
+    },
+    {
+      "id": "regional-3-Diario_Los_Andes_Puno_Pla",
+      "title": "Plantean modificar estatutos de la Federación de Folklore de Puno",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/plantean-modificar-estatutos-de-la-federacion-de-folklore-de-puno/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-3-5.jpg",
+      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_Plantean_modificar_estatutos_de_la.jpg",
+      "date": "2026-12-08T19:06:23",
+      "date_formatted": "Hoy • 7:06 PM",
+      "date_full": "8 de Diciembre de 2026, 7:06 PM",
+      "timestamp": 1796774783,
+      "summary": "La presidenta del Comité de Salvaguardia de la Festividad Virgen de la Candelaria, Eladia de la Riva Valle, pidió acelerar la actualización de los estatutos de la Federación Regional de Folklore y Cultura de Puno, debido..."
+    },
+    {
+      "id": "internacional-4-BBC_Mundo_Que_se_sabe_sob",
+      "title": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6y4j20gd1vpo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9ba4/live/5e17aaf0-f362-11f1-b3e1-198a8e1c93b8.png",
+      "local_image": "images/today/2026-12-08_BBC_Mundo_Que_se_sabe_sobre_la_muerte_a_golpe.jpg",
+      "date": "Tue, 08 Dec 2026 23:55:55 GMT",
+      "date_formatted": "Hoy • 6:55 PM",
+      "date_full": "8 de Diciembre de 2026, 6:55 PM",
+      "timestamp": 1796774155,
+      "summary": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en metro de regreso a casa después del trabajo cuando tres adolescentes lo atacaron."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Jorge_Parra_",
+      "title": "Jorge Parra Jr. lleva sus raíces al cine con '¡Qué suene la banda!', el corto protagonizado por la voz de Miguel en 'Coco' [ENTREVISTA]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-pablo-guede-paolo-guerrero-tuvo-una-infeccion-por-un-grano-que-le-salio-y-paro-algunos-dias-noticia-1721873",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/132413_1937526.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Pablo_Guede_Paolo_Guerrero_tuvo_u.jpg",
-      "date": "Tue, 08 Dec 2026 17:44:55 -0500",
-      "date_formatted": "Hoy • 5:44 PM",
-      "date_full": "8 de Diciembre de 2026, 5:44 PM",
-      "timestamp": 1796769895,
-      "summary": "El entrenador de Alianza Lima mostró su sinsabor sobre la situación de Paolo Guerrero para el clásico."
+      "url": "https://rpp.pe/cine/internacional/jorge-parra-jr-dirige-a-la-voz-de-miguel-en-coco-en-su-corto-que-suene-la-banda-entrevista-noticia-1721885",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/003900_1937540.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Jorge_Parra_Jr_lleva_sus_raices_al.jpg",
+      "date": "Tue, 08 Dec 2026 18:54:19 -0500",
+      "date_formatted": "Hoy • 6:54 PM",
+      "date_full": "8 de Diciembre de 2026, 6:54 PM",
+      "timestamp": 1796774059,
+      "summary": "Con la mirada puesta en la shortlist de los Oscar 2027, el director mexicano-estadounidense conversó en exclusiva con RPP sobre el origen autobiográfico de su cortometraje, el fichaje de Anthony Gonzalez y la necesidad d..."
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Pau",
+      "id": "nacional-4-RPP_Noticias_Se_acabo_el_",
+      "title": "¡Se acabó el partido de Mateo Antoni! Un fuerte choque de cabeza con Fértoli lo obligó a abandonar el campo [VIDEO]",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-mateo-antoni-tuvo-un-fuerte-choque-de-cabezas-con-fertoli-que-lo-obligo-a-abandonar-el-campo-noticia-1721886",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/425842_1937550.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Se_acabo_el_partido_de_Mateo_Anton.jpg",
+      "date": "Tue, 08 Dec 2026 18:53:18 -0500",
+      "date_formatted": "Hoy • 6:53 PM",
+      "date_full": "8 de Diciembre de 2026, 6:53 PM",
+      "timestamp": 1796773998,
+      "summary": "El defensor uruguayo no pudo completar el primer tiempo tras recibir un fuerte golpe en la cabeza que le provocó dificultades para continuar en el encuentro."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Piden inhabilitar a Roberto Sánchez por 10 años por presunta autoría del mensaje de Castillo que anunció el cierre del Congreso",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/08/piden-inhabilitar-a-roberto-sanchez-por-10-anos-por-presunta-autoria-del-mensaje-de-castillo-que-anuncio-el-cierre-del-congreso/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/000372612M.jpg",
+      "local_image": "images/today/2026-12-08_Diario_Sin_Fronteras_Puno_Piden_inhabilitar_a_Roberto_Sanche.jpg",
+      "date": "2026-12-08T18:51:34",
+      "date_formatted": "Hoy • 6:51 PM",
+      "date_full": "8 de Diciembre de 2026, 6:51 PM",
+      "timestamp": 1796773894,
+      "summary": "La ciudadana Yummi Jannett Alfaro Alverca presentó una denuncia constitucional ante la Cámara de Diputados contra el excongresista Roberto Sánchez Palomino, a"
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Alianza_Lima",
+      "title": "Alianza Lima vs Osasco EN VIVO vía VBTV: juegan por la fecha 1 del Mundial de Clubes de Vóley 2026",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/voley/mas-voley/alianza-lima-vs-osasco-en-vivo-a-que-hora-juegan-y-donde-ver-partido-fecha-1-mundial-de-clubes-de-voley-2026-via-latina-gratis-voley-en-vivo-noticia-1721723",
+      "image_url": "https://f.rpp-noticias.io/2026/12/07/044004_1937210.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Alianza_Lima_vs_Osasco_EN_VIVO_via.jpg",
+      "date": "Tue, 08 Dec 2026 18:45:38 -0500",
+      "date_formatted": "Hoy • 6:45 PM",
+      "date_full": "8 de Diciembre de 2026, 6:45 PM",
+      "timestamp": 1796773538,
+      "summary": "Alianza Lima vs Osasco EN VIVO: sigue la transmisión del encuentro por la fecha 1 del Mundial de Clubes de Vóley 2026."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_Malas_notici",
+      "title": "Malas noticias en Universitario: Alex Valera es expulsado por un pisotón contra Nicolás Díaz [VIDEO]",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/video-universitario-vs-alianza-lima-alex-valera-es-expulsado-por-pisoton-contra-nicolas-diaz-noticia-1721887",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/075407_1937549.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Malas_noticias_en_Universitario_Al.jpg",
+      "date": "Tue, 08 Dec 2026 18:45:09 -0500",
+      "date_formatted": "Hoy • 6:45 PM",
+      "date_full": "8 de Diciembre de 2026, 6:45 PM",
+      "timestamp": 1796773509,
+      "summary": "Se le acabó la temporada al goleador de Universitario Alex Valera tras ser expulsado en final de ida de la Liga 1."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Tremendo_cho",
+      "title": "Tremendo choque: Edison Flores recibe tarjeta amarilla tras jugada con Renzo Garcés [VIDEO]",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-edison-flores-recibe-tarjeta-amarilla-tras-choque-con-renzo-garces-noticia-1721884",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/443044_1937539.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Tremendo_choque_Edison_Flores_reci.jpg",
+      "date": "Tue, 08 Dec 2026 18:42:29 -0500",
+      "date_formatted": "Hoy • 6:42 PM",
+      "date_full": "8 de Diciembre de 2026, 6:42 PM",
+      "timestamp": 1796773349,
+      "summary": "Edison Flores fue amonestado en el partido de ida por la final entre Universitario versus Alianza Lima."
+    },
+    {
+      "id": "nacional-1-Agencia_Andina_Cieneguill",
+      "title": "Cieneguilla: alcalde electo organizó jornada de fumigación por aumento de casos de dengue",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "Agencia Andina",
+      "url": "https://andina.pe/agencia/noticia-cieneguilla-alcalde-electo-organizo-jornada-fumigacion-aumento-casos-dengue-1103094.aspx",
+      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/08/001338135W.webp",
+      "local_image": "images/today/2026-12-08_Agencia_Andina_Cieneguilla_alcalde_electo_organiz.jpg",
+      "date": "Tue, 08 Dec 2026 18:35:44 -0500",
+      "date_formatted": "Hoy • 6:35 PM",
+      "date_full": "8 de Diciembre de 2026, 6:35 PM",
+      "timestamp": 1796772944,
+      "summary": "Ante el aumento de casos de dengue en el distrito, el alcalde electo de Cieneguilla, Ronald Salazar, organizó una jornada de fumigación contra el mosquito que transmite el Dengue; priorizando la intervención en el primer..."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_ONPE_proceso",
+      "title": "ONPE procesó las actas de 11 regiones y aguarda la llegada de otras 4 regiones",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/segunda-vuelta-onpe-proceso-las-actas-de-11-regiones-y-aguarda-la-llegada-de-otras-4-regiones-noticia-1721879",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/172417_1937536.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_ONPE_proceso_las_actas_de_11_region.jpg",
+      "date": "Tue, 08 Dec 2026 18:29:58 -0500",
+      "date_formatted": "Hoy • 6:29 PM",
+      "date_full": "8 de Diciembre de 2026, 6:29 PM",
+      "timestamp": 1796772598,
+      "summary": "El traslado del material se retrasó por interrupción de vías debido a las intensas lluvias."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Ignacio_Buse",
+      "title": "Ignacio Buse: \"Toda mi familia es de la 'U' y sé que la hinchada respeta a Alianza\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-ignacio-buse-todo-mi-familia-es-de-la-u-y-se-que-la-hinchada-respeta-a-alianza-noticia-1721875",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/595959_1937534.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Ignacio_Buse_Toda_mi_familia_es_d.jpg",
+      "date": "Tue, 08 Dec 2026 18:25:03 -0500",
+      "date_formatted": "Hoy • 6:25 PM",
+      "date_full": "8 de Diciembre de 2026, 6:25 PM",
+      "timestamp": 1796772303,
+      "summary": "Ignacio Buse recibió un homenaje por parte de Universitario antes de la final de ida de la Liga 1 2026."
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "title": "Tacna: Vías llenas de huecos generan quejas y cuestionamientos a la gestión municipal",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/08/tacna-vias-llenas-de-huecos-generan-quejas-y-cuestionamientos-a-la-gestion-municipal/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/IMG_20261208_182112_800_x_533_pixel.jpg",
+      "local_image": "images/today/2026-12-08_Diario_Sin_Fronteras_Puno_Tacna_Vias_llenas_de_huecos_genera.jpg",
+      "date": "2026-12-08T18:23:15",
+      "date_formatted": "Hoy • 6:23 PM",
+      "date_full": "8 de Diciembre de 2026, 6:23 PM",
+      "timestamp": 1796772195,
+      "summary": "El mal estado de las pistas continúa generando malestar entre conductores y vecinos de Tacna. La calle El Litoral, las avenidas Cristo"
+    },
+    {
+      "id": "nacional-10-RPP_Noticias_Europe_regre",
+      "title": "Europe regresa a Lima después de 15 años: fecha, entradas y preventa para su concierto en 2027",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/musica/conciertos/europe-en-lima-2027-fecha-entradas-precios-y-preventa-del-concierto-noticia-1721881",
+      "image_url": "https://f.rpp-noticias.io/2026/12/08/300530_1937535.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_Europe_regresa_a_Lima_despues_de_15.jpg",
+      "date": "Tue, 08 Dec 2026 18:20:21 -0500",
+      "date_formatted": "Hoy • 6:20 PM",
+      "date_full": "8 de Diciembre de 2026, 6:20 PM",
+      "timestamp": 1796772021,
+      "summary": "La banda sueca de hard rock se presentará en abril de 2027 en el Anfiteatro del Parque de la Exposición, como parte de su gira Come This Madness South American Tour. La preventa Interbank comenzará el 11 de diciembre a t..."
+    },
+    {
+      "id": "nacional-2-Agencia_Andina_Primera_fi",
+      "title": "Primera final 2026: la “U” empata 0-0 con Alianza en el segundo tiempo en el Monumental",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "Agencia Andina",
+      "url": "https://andina.pe/agencia/noticia-primera-final-2026-u-empata-00-alianza-el-segundo-tiempo-el-monumental-1103093.aspx",
+      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/08/001338134W.webp",
+      "local_image": "images/today/2026-12-08_Agencia_Andina_Primera_final_2026_la_U_empata_0.jpg",
+      "date": "Tue, 08 Dec 2026 18:10:02 -0500",
+      "date_formatted": "Hoy • 6:10 PM",
+      "date_full": "8 de Diciembre de 2026, 6:10 PM",
+      "timestamp": 1796771402,
+      "summary": "En la primera final de la Liga 1 2026, Universitario de Deportes empata 0-0 con Alianza Lima, en el segundo tiempo del partido que se juega hoy en el estadio Monumental de Ate."
+    },
+    {
+      "id": "nacional-3-Agencia_Andina_Segunda_vu",
+      "title": "Segunda vuelta regional: afectados por El Niño pueden solicitar dispensa si no sufragaron",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "Agencia Andina",
+      "url": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-afectados-por-nino-pueden-solicitar-dispensa-si-no-sufragaron-1102967.aspx",
+      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2025/08/02/001193485W.webp",
+      "local_image": "images/today/2026-12-08_Agencia_Andina_Segunda_vuelta_regional_afectados.jpg",
+      "date": "Tue, 08 Dec 2026 18:05:15 -0500",
+      "date_formatted": "Hoy • 6:05 PM",
+      "date_full": "8 de Diciembre de 2026, 6:05 PM",
+      "timestamp": 1796771115,
+      "summary": "El Jurado Nacional de Elecciones (JNE) informó que ha iniciado con la recepción de las solicitudes de dispensa en el marco de la segunda vuelta regional, realizada este domingo 6 de diciembre en 15 regiones del país, sie..."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_La_p",
+      "title": "La progresista Ocasio-Cortez aparca sus aspiraciones presidenciales en EE. UU.: ¿qué barajan los demócratas?",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261208-la-progresista-ocasio-cortez-aparca-sus-aspiraciones-presidenciales-en-ee-uu-qu%C3%A9-barajan-los-dem%C3%B3cratas",
+      "image_url": "https://s.france24.com/media/display/942cb280-f31b-11f1-b298-6f4f4903fd92/w:1024/p:16x9/d69a3ff6b991b556267b003174db1235324d8028.jpg",
+      "local_image": "images/today/2026-12-08_France_24_en_Espanol_La_progresista_Ocasio-Cortez_aparca.jpg",
+      "date": "Tue, 08 Dec 2026 23:04:46 GMT",
+      "date_formatted": "Hoy • 6:04 PM",
+      "date_full": "8 de Diciembre de 2026, 6:04 PM",
+      "timestamp": 1796771086,
+      "summary": "La decisión de la legisladora estadounidense Alexandria Ocasio-Cortez de postularse al Senado de Estados Unidos para las elecciones de 2028 sorprendió a partidarios y figuras políticas que la consideraban una opción para..."
+    },
+    {
+      "id": "regional-4-Diario_Los_Andes_Puno_Pau",
       "title": "Paucarpata: Patrullero de UDEX choca contra automóvil",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -117,7 +372,7 @@
       "summary": "Una camioneta de la Unidad de Desactivación de Explosivos (UDEX) de la Policía Nacional del Perú (PNP) colisionó contra un automóvil particular en el distrito de Paucarpata, Arequipa. Debido al impacto, el vehículo de co..."
     },
     {
-      "id": "nacional-1-Agencia_Andina_Lineas_de_",
+      "id": "nacional-4-Agencia_Andina_Lineas_de_",
       "title": "Líneas de emergencia: Mininter ofrece números para recibir denuncias y pedido de ayuda",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,7 +387,7 @@
       "summary": "En el marco de la campaña “Navidad y Año Nuevo Seguro 2026”, el Ministerio del Interior (Mininter) pone a disposición de la ciudadanía sus líneas gratuitas de atención para reportar emergencias, solicitar apoyo policial ..."
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Soma",
+      "id": "internacional-2-France_24_en_Espanol_Soma",
       "title": "Somalia: los combates en Baidoa agravan la crisis y ponen a prueba el sistema federal",
       "category": "internacional",
       "category_label": "Internacional",
@@ -162,7 +417,7 @@
       "summary": "El conjunto azulgrana, con las bajas de Pedri y Lamine, vence con los tantos de Fermín y de Raphinha en un partido muy competido y vibrante en el Camp Nou"
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Are",
+      "id": "regional-5-Diario_Los_Andes_Puno_Are",
       "title": "Arequipa: Ciudadano denuncia que transportistas no respetan el carné del CONADIS",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -177,37 +432,7 @@
       "summary": "Un ciudadano identificado como Reinaldo Cuno denunció que conductores del transporte público no respetan su carné del CONADIS y le exigen pagar pasaje, pese a que considera que tiene derecho a viajar gratuitamente. Según..."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Universitari",
-      "title": "Universitario vs Alianza Lima EN VIVO vía L1 Max y RPP: juegan en el Monumental por final ida de la Liga1 Te Apuesto 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-l1-max-como-ver-desde-celular-online-tv-gratis-final-ida-liga1-2026-en-monumental-partidos-de-hoy-noticia-1721650",
-      "image_url": "https://f.rpp-noticias.io/2026/12/07/411741_1937036.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Universitario_vs_Alianza_Lima_EN_VI.jpg",
-      "date": "Tue, 08 Dec 2026 17:30:28 -0500",
-      "date_formatted": "Hoy • 5:30 PM",
-      "date_full": "8 de Diciembre de 2026, 5:30 PM",
-      "timestamp": 1796769028,
-      "summary": "Se juega el primer Clásico entre Universitario y Alianza Lima para definir al campeón de la Liga1 2026."
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_Universitari",
-      "title": "Universitario vs Alianza Lima EN VIVO: ¿a qué hora juegan HOY y dónde ver final ida de la Liga1 2026?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-a-que-hora-juegan-y-donde-ver-la-final-ida-de-la-liga-1-2026-via-l1max-partidos-de-hoy-noticia-1721537",
-      "image_url": "https://f.rpp-noticias.io/2026/12/06/223322_1936781.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Universitario_vs_Alianza_Lima_EN_VI.jpg",
-      "date": "Tue, 08 Dec 2026 17:30:19 -0500",
-      "date_formatted": "Hoy • 5:30 PM",
-      "date_full": "8 de Diciembre de 2026, 5:30 PM",
-      "timestamp": 1796769019,
-      "summary": "Universitario recibe a Alianza Lima por la final ida de la Liga1 Te Apuesto. Conoce a qué hora es el partido y dónde verlo EN VIVO."
-    },
-    {
-      "id": "internacional-2-France_24_en_Espanol_Siri",
+      "id": "internacional-3-France_24_en_Espanol_Siri",
       "title": "Siria, dos años después de la caída de Bashar al-Assad: entre la celebración y la reconstrucción",
       "category": "internacional",
       "category_label": "Internacional",
@@ -222,7 +447,7 @@
       "summary": "Dos años después de la caída de Bashar al-Assad, Siria sigue buscando reconstruirse. En Alepo y Damasco, miles de sirios celebran la libertad recuperada tras décadas de gobierno de la familia Assad y destacan cambios com..."
     },
     {
-      "id": "nacional-2-Agencia_Andina_Diputados_",
+      "id": "nacional-5-Agencia_Andina_Diputados_",
       "title": "Diputados: Comisión de Constitución aprueba dictamen sobre despacho presidencial",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -237,7 +462,7 @@
       "summary": "La Comisión de Constitución de la Cámara de Diputados, presidida por la diputada Giannina Avendaño Vilca (Juntos por el Perú), abordó una agenda de iniciativas orientadas a fortalecer el marco constitucional, precisar la..."
     },
     {
-      "id": "nacional-3-Agencia_Andina_Lambayeque",
+      "id": "nacional-6-Agencia_Andina_Lambayeque",
       "title": "Lambayeque: EsSalud moviliza Hospital Perú para fortalecer respuesta ante el dengue",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -252,7 +477,7 @@
       "summary": "El Seguro Social de Salud (EsSalud) fortalece su capacidad de respuesta frente al dengue en Lambayeque mediante el apoyo de Hospital Perú, que incluye la implementación de un establecimiento de campaña y el despliegue de..."
     },
     {
-      "id": "regional-3-Diario_Los_Andes_Puno_Are",
+      "id": "regional-6-Diario_Los_Andes_Puno_Are",
       "title": "Arequipa: Nueve detenidos en megaoperativo contra presunta banda de micrcomercialización de drogas",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -267,7 +492,7 @@
       "summary": "Un megaoperativo ejecutado por agentes de la División de Investigación Criminal (Divincri) y del Grupo Operativo de Inteligencia Especial (GOIE) permitió detener a nueve personas investigadas por su presunta participació..."
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_Are",
+      "id": "regional-7-Diario_Los_Andes_Puno_Are",
       "title": "Arequipa: papa alcanza los S/6 por kilo en el mercado San Camilo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,22 +507,7 @@
       "summary": "El precio de la papa alcanza los S/6 por kilogramo en diferentes puestos del mercado San Camilo, ubicado en el Cercado de Arequipa. Durante un recorrido periodístico se constató que variedades como la amarilla, peruanita..."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Sesi_Volei_B",
-      "title": "Sesi Volei Bauru hizo su trabajo: venció 3-0 a Al Ahly por la fecha 1 del Mundial de Clubes de Vóley 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/voley/mas-voley/sesi-volei-bauru-vs-al-ahly-en-vivo-a-que-hora-juegan-y-donde-ver-partido-fecha-1-mundial-de-clubes-de-voley-2026-via-vbtv-gratis-voley-en-vivo-noticia-1721713",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/323832_1937502.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Sesi_Volei_Bauru_hizo_su_trabajo_v.jpg",
-      "date": "Tue, 08 Dec 2026 17:15:51 -0500",
-      "date_formatted": "Hoy • 5:15 PM",
-      "date_full": "8 de Diciembre de 2026, 5:15 PM",
-      "timestamp": 1796768151,
-      "summary": "Sesi Volei Bauru no tuvo problemas en vencer a Al Ahly por la fecha 1 del Mundial de Clubes de Vóley 2026."
-    },
-    {
-      "id": "nacional-4-Agencia_Andina_Minem_apru",
+      "id": "nacional-7-Agencia_Andina_Minem_apru",
       "title": "Minem aprueba reglamento de generación distribuida para impulsar el autoconsumo eléctrico",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -327,22 +537,7 @@
       "summary": "Megaspeed es una empresa singapurense que se encuentra en el centro del escándalo que rodea a Nvidia."
     },
     {
-      "id": "nacional-9-RPP_Noticias_Champions_Le",
-      "title": "Champions League: Con doblete de Baris Yilmaz, Galatasaray empató con AEK 3-3",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/ligas-internacionales/champions-league-se-enfrentan-aek-y-galatasaray-por-la-fecha-6-noticia-1721641",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/1937524.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Champions_League_Con_doblete_de_Ba.jpg",
-      "date": "Tue, 08 Dec 2026 17:10:02 -0500",
-      "date_formatted": "Hoy • 5:10 PM",
-      "date_full": "8 de Diciembre de 2026, 5:10 PM",
-      "timestamp": 1796767802,
-      "summary": "AEK vs Galatasaray se enfrentaron por la UEFA Champions League. Aquí todos los detalles y resumen del encuentro."
-    },
-    {
-      "id": "internacional-3-France_24_en_Espanol_Trum",
+      "id": "internacional-4-France_24_en_Espanol_Trum",
       "title": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
       "category": "internacional",
       "category_label": "Internacional",
@@ -357,7 +552,7 @@
       "summary": "La advertencia de Trump está vinculada a las negociaciones presupuestarias en el Congreso, donde republicanos y demócratas todavía no lograron un acuerdo para financiar la Administración federal. El plazo vence el vierne..."
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_Cam",
+      "id": "regional-8-Diario_Los_Andes_Puno_Cam",
       "title": "Camión vuelca en la quebrada Juana Ríos de Chongoyape y cuatro personas son rescatadas",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -372,7 +567,7 @@
       "summary": "Un camión terminó volcado en la quebrada Juana Ríos, ubicada en el distrito de Chongoyape, región Lambayeque, luego de que intentara atravesar un badén afectado por el incremento del caudal. El accidente ocurrió durante ..."
     },
     {
-      "id": "nacional-5-Agencia_Andina_Puno_con_d",
+      "id": "nacional-8-Agencia_Andina_Puno_con_d",
       "title": "Puno: con danzas y veneración Lampa y Juli celebran festividad de la Inmaculada Concepción",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -387,37 +582,7 @@
       "summary": "Las provincias de Lampa y Chucuito-Juli celebran la festividad de la Virgen de la Inmaculada Concepción 2026 con actividades religiosas y culturales, entre ellas concursos de danzas, bandas de músicos y la participación ..."
     },
     {
-      "id": "regional-6-Diario_Los_Andes_Puno_Pue",
-      "title": "Puente El Toro en Condesuyos: instalación comenzó cinco meses después de su primera piedra",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/puente-el-toro-en-condesuyos-instalacion-comenzo-cinco-meses-despues-de-su-primera-piedra/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-47.jpg",
-      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_Puente_El_Toro_en_Condesuyos_insta.jpg",
-      "date": "2026-12-08T16:57:33",
-      "date_formatted": "Hoy • 4:57 PM",
-      "date_full": "8 de Diciembre de 2026, 4:57 PM",
-      "timestamp": 1796767053,
-      "summary": "La instalación del puente modular El Toro, ubicado en el sector San Antonio La Barrera, en el distrito de Yanaquihua, provincia de Condesuyos, presenta retrasos. Cinco meses después de la ceremonia de colocación de la pr..."
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_Are",
-      "title": "Arequipa bajo alerta roja por temperaturas extremas: Senamhi advierte calor hasta el 10 de diciembre",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/arequipa-bajo-alerta-roja-por-temperaturas-extremas-senamhi-advierte-calor-hasta-el-10-de-diciembre/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-46.jpg",
-      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_Arequipa_bajo_alerta_roja_por_tempe.jpg",
-      "date": "2026-12-08T16:54:33",
-      "date_formatted": "Hoy • 4:54 PM",
-      "date_full": "8 de Diciembre de 2026, 4:54 PM",
-      "timestamp": 1796766873,
-      "summary": "El Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) emitió avisos meteorológicos de nivel rojo por el incremento de las temperaturas diurnas y nocturnas en Arequipa. Las condiciones comprenden distritos ..."
-    },
-    {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Christian Aranda pide protección policial para tres bancadas ante marcha contra el Reinfo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -432,7 +597,7 @@
       "summary": "El diputado Christian Aranda solicitó al ministro del Interior, César Astudillo, disponer medidas de protección reforzada para los integrantes de las bancadas"
     },
     {
-      "id": "nacional-6-Agencia_Andina_Lambayeque",
+      "id": "nacional-9-Agencia_Andina_Lambayeque",
       "title": "Lambayeque: región entrega dos motobombas adicionales a municipio provincial de Chiclayo",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -447,22 +612,7 @@
       "summary": "Con el objetivo de fortalecer la capacidad de respuesta frente al fenómeno El Niño 2026-2027, el Gobierno Regional de Lambayeque, a través del Centro de Operaciones de Emergencia Regional (COER), realizó la entrega de do..."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Un_empate_qu",
-      "title": "Un empate que complica a ambos: Manchester United y Leipzig empataron 1-1 por la Champions League",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/champions-league/manchester-united-vs-leipzig-en-vivo-a-que-hora-juegan-y-donde-ver-espn-en-directo-gratis-en-fecha-6-fase-liga-champions-league-2026-partidos-de-hoy-noticia-1721711",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/565156_1937506.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Un_empate_que_complica_a_ambos_Man.jpg",
-      "date": "Tue, 08 Dec 2026 16:45:52 -0500",
-      "date_formatted": "Hoy • 4:45 PM",
-      "date_full": "8 de Diciembre de 2026, 4:45 PM",
-      "timestamp": 1796766352,
-      "summary": "Manchester United no logró superar como local al Leipzig, empatando a uno y complicando sus posibilidades para quedar bien ubicado en la fase de liga de la Champions."
-    },
-    {
-      "id": "nacional-7-Agencia_Andina_Mar_del_Ca",
+      "id": "nacional-10-Agencia_Andina_Mar_del_Ca",
       "title": "Mar del Callao tiene 9°C más de temperatura y está tan cálido como una playa del norte",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -477,52 +627,7 @@
       "summary": "En condiciones normales, el agua fría es una de las principales características de las playas de la Costa Verde y el Callao. Sin embargo, el fenómeno El Niño ha transformado drásticamente esa condición al elevar la tempe..."
     },
     {
-      "id": "nacional-8-Agencia_Andina_En_Arequip",
-      "title": "En Arequipa dos ODPE culminaron procesamiento de actas de la segunda vuelta regional",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "Agencia Andina",
-      "url": "https://andina.pe/agencia/noticia-en-arequipa-dos-odpe-culminaron-procesamiento-actas-de-segunda-vuelta-regional-1103083.aspx",
-      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/08/001338097W.webp",
-      "local_image": "images/today/2026-12-08_Agencia_Andina_En_Arequipa_dos_ODPE_culminaron_pro.jpg",
-      "date": "Tue, 08 Dec 2026 16:30:00 -0500",
-      "date_formatted": "Hoy • 4:30 PM",
-      "date_full": "8 de Diciembre de 2026, 4:30 PM",
-      "timestamp": 1796765400,
-      "summary": "Las Oficinas Descentralizadas de Proceso Electorales (ODPE) Caylloma y Condesuyos, en Arequipa culminaron el procesamiento del 100 % de las actas electorales de la Segunda Elección Regional (SER) 2026, que se realizó el ..."
-    },
-    {
-      "id": "nacional-9-Agencia_Andina_Educacion_",
-      "title": "Educación ambiental: escolares de Ancón recorren el parque ecológico ‘Papa León XIV’",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "Agencia Andina",
-      "url": "https://andina.pe/agencia/noticia-educacion-ambiental-escolares-ancon-recorren-parque-ecologico-papa-leon-xiv-1103086.aspx",
-      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/08/001338099W.webp",
-      "local_image": "images/today/2026-12-08_Agencia_Andina_Educacion_ambiental_escolares_de_A.jpg",
-      "date": "Tue, 08 Dec 2026 16:13:04 -0500",
-      "date_formatted": "Hoy • 4:13 PM",
-      "date_full": "8 de Diciembre de 2026, 4:13 PM",
-      "timestamp": 1796764384,
-      "summary": "El parque ecológico nacional ‘Papa León XIV’ del Ministerio del Ambiente (Minam) recibió a 36 escolares y seis docentes de la Institución Educativa Particular Inmaculado Corazón de María del distrito limeño de Ancón, par..."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Fuera_de_la_",
-      "title": "Fuera de la lista: Andy Polo y Gianluca Lapadula no fueron incluidos en los convocados para el Universitario vs Alianza Lima",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-andy-polo-y-gianluca-lapadula-no-fueron-incluidos-en-los-convocados-la-ida-de-la-final-de-la-liga1-2026-noticia-1721868",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/400740_1937499.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Fuera_de_la_lista_Andy_Polo_y_Gian.jpg",
-      "date": "Tue, 08 Dec 2026 16:12:10 -0500",
-      "date_formatted": "Hoy • 4:12 PM",
-      "date_full": "8 de Diciembre de 2026, 4:12 PM",
-      "timestamp": 1796764330,
-      "summary": "Fabián Bustos tomó la decisión de no incluirlos en los jugadores disponibles para el encuentro de ida de la final de la Liga1 2026."
-    },
-    {
-      "id": "internacional-2-BBC_Mundo_Quien_es_Ulrich",
+      "id": "internacional-1-BBC_Mundo_Quien_es_Ulrich",
       "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
       "category": "internacional",
       "category_label": "Internacional",
@@ -537,22 +642,7 @@
       "summary": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la..."
     },
     {
-      "id": "nacional-10-Agencia_Andina_Vaticano_d",
-      "title": "Vaticano destaca alianza de 5 pueblos indígenas de Sudamérica para defender la Amazonía",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "Agencia Andina",
-      "url": "https://andina.pe/agencia/noticia-vaticano-destaca-alianza-5-pueblos-indigenas-sudamerica-para-defender-amazonia-1103084.aspx",
-      "image_url": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/15/001332399W.webp",
-      "local_image": "images/today/2026-12-08_Agencia_Andina_Vaticano_destaca_alianza_de_5_puebl.jpg",
-      "date": "Tue, 08 Dec 2026 16:10:05 -0500",
-      "date_formatted": "Hoy • 4:10 PM",
-      "date_full": "8 de Diciembre de 2026, 4:10 PM",
-      "timestamp": 1796764205,
-      "summary": "El Vaticano destacó la alianza que impulsan cinco pueblos indígenas de Sudamérica por la defensa de sus bosques, la protección de la biodiversas y los territorios ancestrales y afirmó que estos principios es el centro de..."
-    },
-    {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Confirman que menor buscada tras accidente está a salvo en San Antón",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -627,7 +717,7 @@
       "summary": "Cusco tiene más de 25 mil productores cafetaleros y este cultivo representa el 11,2% del valor de su producción agrícola, el segundo lugar después de la papa, según el Ministerio…"
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Hallan a menor de 14 años con graves lesiones en un descampado de Salcedo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -655,21 +745,6 @@
       "date_full": "8 de Diciembre de 2026, 2:48 PM",
       "timestamp": 1796759300,
       "summary": "Las regiones de Tumbes, Piura y Lambayeque mantienen la alerta roja determinada por el Servicio Nacional de Metereología e Hidrología (Senamhi) ante las lluvias de intensidad extrema que se están…"
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Ecu",
-      "title": "Ecuador: inundaciones por El Niño dejan cuatro muertos y hasta 16 desaparecidos en Manabí",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/ecuador-inundaciones-por-el-nino-dejan-cuatro-muertos-y-hasta-16-desaparecidos-en-manabi/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-45.jpg",
-      "local_image": "images/today/2026-12-08_Diario_Los_Andes_Puno_Ecuador_inundaciones_por_El_Nino_d.jpg",
-      "date": "2026-12-08T14:38:13",
-      "date_formatted": "Hoy • 2:38 PM",
-      "date_full": "8 de Diciembre de 2026, 2:38 PM",
-      "timestamp": 1796758693,
-      "summary": "Las inundaciones registradas en el cantón San Vicente, provincia de Manabí, en Ecuador, dejaron cuatro personas fallecidas y hasta 16 desaparecidas, según el balance preliminar comunicado por las autoridades provinciales..."
     },
     {
       "id": "internacional-5-BBC_Mundo_Como_pudo_el_ho",
@@ -702,7 +777,7 @@
       "summary": "El canciller Friedrich Merz califica de “profundo punto de inflexión para Alemania” la llegada al poder de la extrema derecha"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Fran",
+      "id": "internacional-5-France_24_en_Espanol_Fran",
       "title": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
       "category": "internacional",
       "category_label": "Internacional",
@@ -717,7 +792,7 @@
       "summary": "Lecornu activó el artículo 49.3 de la Constitución, que permite al Gobierno aprobar un proyecto de ley sin una votación parlamentaria. La decisión constituye el primer paso para avanzar con el presupuesto, después de que..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Muer",
+      "id": "internacional-6-France_24_en_Espanol_Muer",
       "title": "Muerte de un hombre asiático tras una agresión en el metro de Nueva York desata indignación",
       "category": "internacional",
       "category_label": "Internacional",
@@ -732,7 +807,7 @@
       "summary": "Jie Cai Liang, conocido como Jacky, regresaba a casa tras una larga jornada de trabajo en un restaurante chino cuando fue agredido por tres adolescentes en el metro de Nueva York. El ataque comenzó dentro de un tren y co..."
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Granizada de gran magnitud afectó comunidades de Azángaro",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -747,7 +822,7 @@
       "summary": "Varias comunidades de la provincia de Azángaro fueron sorprendidas por una fuerte granizada acompañada de truenos. El hecho se registró el día"
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Que_",
+      "id": "internacional-7-France_24_en_Espanol_Que_",
       "title": "¿Qué implica para Alemania la llegada de la AfD al gobierno de Sajonia-Anhalt?",
       "category": "internacional",
       "category_label": "Internacional",
@@ -762,7 +837,7 @@
       "summary": "La elección de Ulrich Siegmund como jefe de Gobierno de Sajonia-Anhalt abre un nuevo escenario político en Alemania. En esta conversación con el doctor Nikolais Werz, especialista en política comparada, analizamos los ap..."
     },
     {
-      "id": "internacional-7-France_24_en_Espanol_A_me",
+      "id": "internacional-8-France_24_en_Espanol_A_me",
       "title": "A menos de cinco meses de las presidenciales en Francia, crece la tensión por el presupuesto",
       "category": "internacional",
       "category_label": "Internacional",
@@ -777,7 +852,7 @@
       "summary": "¿Volverá el artículo 49.3 este martes? El presupuesto de la Seguridad Social regresa el 8 de diciembre a la Asamblea Nacional. Sébastien Lecornu podría recurrir a este mecanismo por primera vez en una serie de votaciones..."
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Rusia condonará deudas de hasta US$ 120 mil a quienes se alisten para combatir en Ucrania",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -792,7 +867,7 @@
       "summary": "La Cámara de Diputados de Rusia aprobó una ley que permitirá condonar deudas de hasta 10 millones de rublos (más de 120"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Cusco: suspenden trenes entre Machupicchu e Hidroeléctrica por nueva caída de rocas",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -805,21 +880,6 @@
       "date_full": "8 de Diciembre de 2026, 1:35 PM",
       "timestamp": 1796754953,
       "summary": "La empresa concesionaria Ferrocarril Transandino S.A. suspendió las operaciones ferroviarias en el tramo Machupicchu-Hidroeléctrica, en la región Cusco, debido a un nuevo"
-    },
-    {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
-      "title": "Tacna: Adulto mayor de 83 años fallece en exteriores de hostal en Gregorio Albarracín",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/08/tacna-adulto-mayor-de-83-anos-fallece-en-exteriores-de-hostal-en-gregorio-albarracin/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-08T130955.942.jpg",
-      "local_image": "images/today/2026-12-08_Diario_Sin_Fronteras_Puno_Tacna_Adulto_mayor_de_83_anos_fall.jpg",
-      "date": "2026-12-08T13:11:20",
-      "date_formatted": "Hoy • 1:11 PM",
-      "date_full": "8 de Diciembre de 2026, 1:11 PM",
-      "timestamp": 1796753480,
-      "summary": "Un adulto mayor identificado como Mario Pari Sarmiento, de 83 años, perdió la vida en circunstancias que son materia de investigación, en"
     },
     {
       "id": "regional-6-Pachamama_Radio_Puno_Sena",
@@ -835,21 +895,6 @@
       "date_full": "8 de Diciembre de 2026, 12:39 PM",
       "timestamp": 1796751569,
       "summary": "El Senamhi advierte que no se descartan lluvias en Lima este verano por El Niño, y que el mar del norte ya supera los 26 °C"
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Falleció Jim Maelo, cantante y actor cómico que participó en «El cartel del humor»",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/08/fallecio-jim-maelo-cantante-y-actor-comico-que-participo-en-el-cartel-del-humor/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-08T123645.776.jpg",
-      "local_image": "images/today/2026-12-08_Diario_Sin_Fronteras_Puno_Fallecio_Jim_Maelo_cantante_y_acto.jpg",
-      "date": "2026-12-08T12:38:59",
-      "date_formatted": "Hoy • 12:38 PM",
-      "date_full": "8 de Diciembre de 2026, 12:38 PM",
-      "timestamp": 1796751539,
-      "summary": "El cantante y actor cómico Jim Maelo falleció este 8 de diciembre, luego de permanecer varios días internado en la Unidad de"
     },
     {
       "id": "internacional-3-El_Pais_Internacional_El_",
@@ -957,14 +1002,14 @@
       "summary": "El candidato radical Ulrich Siegmund formará Gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos"
     },
     {
-      "id": "nacional-3-RPP_Noticias_Universitari",
-      "title": "Universitario vs Alianza Lima EN DIRECTO: sigue el Clásico en el Monumental por la final ida de la Liga1 2026",
+      "id": "nacional-2-RPP_Noticias_EN_VIVO_Univ",
+      "title": "EN VIVO | Universitario iguala 0-0 con Alianza Lima por la primera final de la Liga1 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
       "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-alianza-lima-en-vivo-ver-transmision-en-directo-hoy-l1-max-en-estadio-monumental-minuto-a-minuto-por-final-ida-liga1-2026-live-3750",
       "image_url": "https://f.rpp-noticias.io/2026/12/08/clasico-en-el-estadio-monumental_1937446.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Universitario_vs_Alianza_Lima_EN_DI.jpg",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_EN_VIVO_Universitario_iguala_0-0.jpg",
       "date": "Tue, 08 Dec 2026 09:10:29 -0500",
       "date_formatted": "Hoy • 9:10 AM",
       "date_full": "8 de Diciembre de 2026, 9:10 AM",
@@ -987,7 +1032,7 @@
       "summary": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera ..."
     },
     {
-      "id": "internacional-1-BBC_Mundo_Luis_Carlos_Rua",
+      "id": "internacional-2-BBC_Mundo_Luis_Carlos_Rua",
       "title": "Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
       "category": "internacional",
       "category_label": "Internacional",
@@ -1002,7 +1047,22 @@
       "summary": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él."
     },
     {
-      "id": "internacional-4-BBC_Mundo_El_gobierno_est",
+      "id": "nacional-3-RPP_Noticias_SENAMHI_Pron",
+      "title": "SENAMHI: Pronóstico del clima hoy martes 08 de diciembre 2026",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-08-de-diciembre-2026-noticia-1721768",
+      "image_url": "https://f.rpp-noticias.io/2025/12/03/093109_1818084.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-08_RPP_Noticias_SENAMHI_Pronostico_del_clima_hoy_m.jpg",
+      "date": "Tue, 08 Dec 2026 04:00:45 -0500",
+      "date_formatted": "Hoy • 4:00 AM",
+      "date_full": "8 de Diciembre de 2026, 4:00 AM",
+      "timestamp": 1796720445,
+      "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
+    },
+    {
+      "id": "internacional-7-BBC_Mundo_El_gobierno_est",
       "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -1032,21 +1092,6 @@
       "summary": "El expresidente de la Junta de Andalucía cree que el PSOE debe “adaptarse lo más rápidamente posible” a ser un partido de oposición en lugar de un partido de gobierno"
     },
     {
-      "id": "nacional-8-RPP_Noticias_Barcelona_de",
-      "title": "Barcelona derrotó 2-1 al Manchester City con goles de Fermín y Raphinha",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/champions-league/barcelona-vs-manchester-city-en-vivo-espn-como-ver-desde-el-celular-la-la-fecha-6-de-la-fase-liga-de-la-champions-league-2026-partidos-de-hoy-noticia-1721735",
-      "image_url": "https://f.rpp-noticias.io/2026/12/08/291229_1937525.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-08_RPP_Noticias_Barcelona_derroto_2-1_al_Manchester.jpg",
-      "date": "Mon, 07 Dec 2026 19:30:00 -0500",
-      "date_formatted": "7 Dic • 7:30 PM",
-      "date_full": "7 de Diciembre de 2026, 7:30 PM",
-      "timestamp": 1796689800,
-      "summary": "Barcelona hizo respetar su casa ante Manchester City por la fecha 6 de la fase liga de la Champions League."
-    },
-    {
       "id": "internacional-8-BBC_Mundo_Es_realmente_em",
       "title": "\"Es realmente emocionante\": la NASA publica las primeras imágenes del universo captadas por su nuevo telescopio espacial",
       "category": "internacional",
@@ -1060,21 +1105,6 @@
       "date_full": "7 de Diciembre de 2026, 7:04 PM",
       "timestamp": 1796688295,
       "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA."
-    },
-    {
-      "id": "internacional-7-BBC_Mundo_Tengo_21_anos_y",
-      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2b21/live/d90ee810-f234-11f1-9cef-c73695e27e64.png",
-      "local_image": "images/today/2026-12-08_BBC_Mundo_Tengo_21_anos_y_me_diagnosticaron.jpg",
-      "date": "Mon, 07 Dec 2026 19:31:19 GMT",
-      "date_formatted": "7 Dic • 2:31 PM",
-      "date_full": "7 de Diciembre de 2026, 2:31 PM",
-      "timestamp": 1796671879,
-      "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino."
     }
   ]
 }
