@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-10",
-  "updated_at": "10 de Diciembre de 2026 a las 12:59 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-10T00:59:20.740018-05:00",
+  "updated_at": "10 de Diciembre de 2026 a las 2:44 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-10T02:44:27.321190-05:00",
   "stats": {
-    "total": 65,
+    "total": 58,
     "portadas": 1,
-    "regional": 24,
+    "regional": 16,
     "nacional": 19,
-    "internacional": 21
+    "internacional": 22
   },
   "media": [
     {
@@ -23,11 +23,41 @@
       "date": "2026-12-10",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 10 de Diciembre de 2026",
-      "timestamp": 1796882360,
+      "timestamp": 1796888667,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 10 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Al_estilo_At",
+      "id": "internacional-1-France_24_en_Espanol_En_d",
+      "title": "En directo: el Parlamento israelí decide si Eisenkot sustituye a Netanyahu como primer ministro",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/medio-oriente/20261210-en-directo-el-parlamento-israel%C3%AD-decide-si-eisenkot-sustituye-a-netanyahu-como-primer-ministro",
+      "image_url": "https://s.france24.com/media/display/ee8c3a5e-f3d2-11f1-b750-efe0e62d6892/w:1024/p:16x9/2026-12-09T081139Z-67317584-RC28BOAA0JU7-RTRMADP-3-ISRAEL-POLITICS.jpg",
+      "local_image": "images/today/2026-12-10_France_24_en_Espanol_En_directo_el_Parlamento_israeli_d.jpg",
+      "date": "Thu, 10 Dec 2026 07:24:10 GMT",
+      "date_formatted": "Hoy • 2:24 AM",
+      "date_full": "10 de Diciembre de 2026, 2:24 AM",
+      "timestamp": 1796887450,
+      "summary": "La Knesset votará este jueves el Gobierno minoritario propuesto por Gadi Eisenkot, quien busca sustituir a Benjamin Netanyahu con una frágil coalición de derecha, centro, izquierda y ultraortodoxos, respaldada desde fuer..."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Nvid",
+      "title": "Nvidia rebaja el sueldo de Huang a un dólar y reconoce que podría enfrentar sanciones",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261210-nvidia-rebaja-el-sueldo-de-huang-a-un-d%C3%B3lar-y-advierte-de-investigaciones-y-posibles-sanciones",
+      "image_url": "https://s.france24.com/media/display/a3d7b870-ef41-11f1-94d1-bb901a9e300d/w:1024/p:16x9/2026-12-03T152347Z-442663432-RC2F0PAYA47T-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg",
+      "local_image": "images/today/2026-12-10_France_24_en_Espanol_Nvidia_rebaja_el_sueldo_de_Huang_a.jpg",
+      "date": "Thu, 10 Dec 2026 06:25:08 GMT",
+      "date_formatted": "Hoy • 1:25 AM",
+      "date_full": "10 de Diciembre de 2026, 1:25 AM",
+      "timestamp": 1796883908,
+      "summary": "Nvidia redujo el salario de su director ejecutivo, Jensen Huang, a un dólar anual y detalló los numerosos riesgos que enfrenta el fabricante de chips, desde investigaciones gubernamentales hasta demandas de accionistas y..."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Al_estilo_At",
       "title": "Al estilo 'Atrápame si puedes': se hizo pasar por piloto, consiguió cientos de vuelos gratis y ahora pasará seis meses en prisión",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -42,7 +72,7 @@
       "summary": "Un exauxiliar de vuelo canadiense fue condenado en Estados Unidos tras usar una identificación falsa durante cuatro años para viajar sin costo a 17 destinos internacionales."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Vecinos_invi",
+      "id": "nacional-5-RPP_Noticias_Vecinos_invi",
       "title": "Vecinos invierten miles de soles en decoración navideña de fachadas y edificios en Surco [VIDEO]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -73,7 +103,7 @@
     },
     {
       "id": "nacional-2-RPP_Noticias_Cual_fue_el_",
-      "title": "Cúal fue el último temblor en México hoy 9 de diciembre según SSN",
+      "title": "Cúal fue el último temblor en México hoy 10 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
@@ -84,10 +114,10 @@
       "date_formatted": "9 Dic • 11:48 PM",
       "date_full": "9 de Diciembre de 2026, 11:48 PM",
       "timestamp": 1796878115,
-      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 9 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 10 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Fin_de_ano_c",
+      "id": "nacional-6-RPP_Noticias_Fin_de_ano_c",
       "title": "¿Fin de año con lluvias en Lima?: Senamhi no descarta precipitaciones fuertes en la capital desde última semana de diciembre",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -102,7 +132,22 @@
       "summary": "Ericson Rojas, specialista del Senamhi estimó en La Rotativa del Aire de RPP acumulados de entre 15 y 20 milímetros en Lima."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Cajamarca_su",
+      "id": "internacional-6-El_Pais_Internacional_Mas",
+      "title": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/TYTEBHKTCVERPAV7ZDLVM22UVE.jpg?auth=bebeaadc71862c54302af0816c4fd91bf73ec7b8b52a7b70dedcfb0368479336",
+      "local_image": "images/today/2026-12-10_El_Pais_Internacional_Mas_hondurenos_que_ecuatorianos_y_m.jpg",
+      "date": "Thu, 10 Dec 2026 04:45:00 GMT",
+      "date_formatted": "9 Dic • 11:45 PM",
+      "date_full": "9 de Diciembre de 2026, 11:45 PM",
+      "timestamp": 1796877900,
+      "summary": "Latinoamérica se acerca al millón y medio de cotizantes y aumenta la distancia respecto a los europeos, mientras que los africanos sobrepasan por primera vez los 700.000"
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Cajamarca_su",
       "title": "Cajamarca: sujeto asesina a una adulta mayor tras atacarla con un cuchillo en Jaén",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -153,8 +198,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/VYFLU7J5WFNNHB7CFZVCNGXJVQ.jpg?auth=a6c8082b641fdf2893290791e0c3841f3404ab8514eeb62da1de3fa2fa0340bc",
-      "local_image": "images/today/2026-12-10_El_Pais_Internacional_Alemania_busca_a_los_cinco_traidor.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261209/1247674_144643_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261209/1247674_144643_video_1800.mp4",
       "date": "Thu, 10 Dec 2026 04:30:01 GMT",
       "date_formatted": "9 Dic • 11:30 PM",
       "date_full": "9 de Diciembre de 2026, 11:30 PM",
@@ -177,21 +222,6 @@
       "summary": "La pequeña formación ha sido crucial para abrir las puertas del poder a AfD en Sajonia-Anhalt, el primer Gobierno de extrema derecha en el país desde 1945"
     },
     {
-      "id": "internacional-6-El_Pais_Internacional_La_",
-      "title": "La nómina de Louzán como presidente de la empresa Novanet: 7.514,90 euros netos al mes de sobresueldo",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/deportes/futbol/2026-12-11/la-nomina-de-louzan-como-presidente-de-la-empresa-novanet-751490-euros-netos-al-mes-de-sobresueldo.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/RV23M34LXRARPP72DSIMKK5URA.jpg?auth=4da95b0124638f309fb98810c16ac242f6e6b891d78d0e6be9dd7a973120440c",
-      "local_image": "images/today/2026-12-10_El_Pais_Internacional_La_nomina_de_Louzan_como_presidente.jpg",
-      "date": "Thu, 10 Dec 2026 04:30:00 GMT",
-      "date_formatted": "9 Dic • 11:30 PM",
-      "date_full": "9 de Diciembre de 2026, 11:30 PM",
-      "timestamp": 1796877000,
-      "summary": "El máximo mandatario de la RFEF dejó de ser el presidente de la sociedad el pasado 2 de diciembre, hace solo una semana. “Se están buscando perfiles técnicos”, aseguran fuentes de la federación"
-    },
-    {
       "id": "nacional-1-Agencia_Andina_Marco_Rubi",
       "title": "Marco Rubio condena ataque contra presidente de Colombia, Abelardo de la Espriella",
       "category": "nacional",
@@ -207,7 +237,7 @@
       "summary": "El secretario de Estado de Estados Unidos, Marco Rubio, condenó este miércoles el ataque contra el presidente de Colombia, Abelardo de la Espriella, quien también tiene la nacionalidad estadounidense, y aseguró que el he..."
     },
     {
-      "id": "nacional-2-Agencia_Andina_Presidenta",
+      "id": "nacional-3-Agencia_Andina_Presidenta",
       "title": "Presidenta entregará “Palmas Magisteriales” a destacados maestros por aporte a educación",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -222,7 +252,7 @@
       "summary": "La presidenta de la república, Keiko Fujimori, liderará mañana jueves la ceremonia de entrega de Palmas Magisteriales, edición 2025, a 12 profesionales de la educación, en reconocimiento a su destacada trayectoria, vocac..."
     },
     {
-      "id": "nacional-3-Agencia_Andina_El_Nino_de",
+      "id": "nacional-2-Agencia_Andina_El_Nino_de",
       "title": "El Niño: despliegan grupos de intervención rápida para emergencias y desastres al norte",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -252,7 +282,7 @@
       "summary": "El candidato del Movimiento Regional Amazonense Unidos al Campo, Segundo Quiterio Hernández Vásquez, se perfila como virtual gobernador regional de Amazonas para el periodo 2027-2030, tras imponerse con una amplia ventaj..."
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_La_s",
+      "id": "internacional-3-France_24_en_Espanol_La_s",
       "title": "La sombra de Pinochet planea en Chile tras 20 años de su muerte",
       "category": "internacional",
       "category_label": "Internacional",
@@ -267,7 +297,7 @@
       "summary": "Hace 53 años se impuso una dictadura en Chile y este 10 de diciembre se cumplen 20 desde que murió Augusto Pinochet, sin haber recibido ninguna condena por acciones calificadas como crímenes de lesa humanidad. El saldo: ..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Controversia",
+      "id": "nacional-8-RPP_Noticias_Controversia",
       "title": "Controversia por remoción en el INEI: lo que declaró el exjefe del organismo y la respuesta de la PCM",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -297,7 +327,7 @@
       "summary": "Obras en Puno incluyen seis inauguraciones y 11 proyectos pendientes que Javier Ponce dejará a la próxima gestión municipal"
     },
     {
-      "id": "nacional-8-RPP_Noticias_Partidos_de_",
+      "id": "nacional-9-RPP_Noticias_Partidos_de_",
       "title": "Partidos de HOY, jueves 10 de diciembre: horarios y canales de TV para ver EN VIVO Europa League",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -387,21 +417,6 @@
       "summary": "Un nuevo ataque con drones cargados de explosivos en la convulsa región colombiana del Catatumbo (noreste) dejó varios muertos y heridos en esta zona ubicada en el departamento de Norte de Santander, informaron las autor..."
     },
     {
-      "id": "nacional-9-RPP_Noticias_Fed_aumenta_",
-      "title": "Fed aumenta tasas de interés en un cuarto de punto porcentual para frenar la inflación en Estados Unidos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/estados-unidos/fed-aumenta-tasas-de-interes-en-un-cuarto-de-punto-porcentual-para-frenar-la-inflacion-en-estados-unidos-noticia-1722058",
-      "image_url": "https://f.rpp-noticias.io/2026/12/09/065306_1937900.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-10_RPP_Noticias_Fed_aumenta_tasas_de_interes_en_un.jpg",
-      "date": "Wed, 09 Dec 2026 22:06:28 -0500",
-      "date_formatted": "9 Dic • 10:06 PM",
-      "date_full": "9 de Diciembre de 2026, 10:06 PM",
-      "timestamp": 1796871988,
-      "summary": "Donald Trump, se quejó por esta decisión de la Reserva Federal y aseguró que \"tienen una especie de 'pánico' a la inflación\"."
-    },
-    {
       "id": "regional-4-Pachamama_Radio_Puno_Exig",
       "title": "Exigen operativos a migraciones frente a llegada de extranjeros agresivos",
       "category": "regional",
@@ -432,7 +447,7 @@
       "summary": "El ministro de Cultura, Alberto Beingolea Delgado, participó en la ceremonia central por el 202.º aniversario de la Batalla de Ayacucho, realizada en la histórica Pampa de la Quinua, escenario donde, el 9 de diciembre de..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Por_",
+      "id": "internacional-4-France_24_en_Espanol_Por_",
       "title": "¿Por qué la CIA comparte secretos comerciales con empresas de IA de EE. UU.?",
       "category": "internacional",
       "category_label": "Internacional",
@@ -507,7 +522,7 @@
       "summary": "Con el propósito de mejorar la visibilidad y reducir el riesgo de accidentes durante las noches, la Municipalidad Distrital de Chongoyape instaló cuatro reflectores en el badén Juana Ríos, uno de los puntos de conexión v..."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Info",
+      "id": "internacional-5-France_24_en_Espanol_Info",
       "title": "Informe desde Washington: la Fed vuelve a subir las tasas y desata críticas de Trump",
       "category": "internacional",
       "category_label": "Internacional",
@@ -522,7 +537,7 @@
       "summary": "La Reserva Federal de Estados Unidos elevó nuevamente las tasas de interés y las situó entre 4 % y 4,25 %, una decisión que provocó críticas del presidente Donald Trump. El jefe de la Fed, Kevin Warsh, defendió la medida..."
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Pued",
+      "id": "internacional-6-France_24_en_Espanol_Pued",
       "title": "¿Puede el documental 'Naza' cambiar la percepción internacional sobre la guerra en Gaza?",
       "category": "internacional",
       "category_label": "Internacional",
@@ -567,7 +582,7 @@
       "summary": "Perú fija un salario mínimo de US$ 355 al mes, por debajo del promedio de 20 países de Latinoamérica según datos vigentes a noviembre de 2026"
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Que_",
+      "id": "internacional-7-France_24_en_Espanol_Que_",
       "title": "Qué esconde el “vestido de la venganza” de la princesa Diana, subastado ahora en 7,2 millones de dólares",
       "category": "internacional",
       "category_label": "Internacional",
@@ -612,7 +627,7 @@
       "summary": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Eise",
+      "id": "internacional-8-France_24_en_Espanol_Eise",
       "title": "Eisenkot: el antiguo halcón marcado por la guerra en Gaza que sacudió el poder de Netanyahu",
       "category": "internacional",
       "category_label": "Internacional",
@@ -627,19 +642,19 @@
       "summary": "El líder de Yashar está encaminado a acabar con la larga hegemonía de Benjamin Netanyahu y marcar una diferencia con respecto a la polémica gestión del primer ministro. Sin embargo, su agenda coincide en muchos aspectos:..."
     },
     {
-      "id": "internacional-7-France_24_en_Espanol_EE_U",
-      "title": "EE. UU.: fracasa una votación clave en el Senado para evitar un cierre de gobierno",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261210-ee-uu-fracasa-una-votaci%C3%B3n-clave-en-el-senado-para-evitar-un-cierre-de-gobierno",
-      "image_url": "https://s.france24.com/media/display/0ae920e0-9e9d-11f0-8cf2-005056bf30b7/w:1024/p:16x9/024bfdeafbae4b06bcd0d5f221b34266ae711e57w.jpg",
-      "local_image": "images/today/2026-12-10_France_24_en_Espanol_EE_UU_fracasa_una_votacion_clave.jpg",
-      "date": "Thu, 10 Dec 2026 00:14:44 GMT",
-      "date_formatted": "9 Dic • 7:14 PM",
-      "date_full": "9 de Diciembre de 2026, 7:14 PM",
-      "timestamp": 1796861684,
-      "summary": "El Senado de Estados Unidos, controlado por ahora por los republicanos, no logró una luz verde este miércoles 9 de diciembre a un megaproyecto de ley que evitaría un cierre del gobierno a finales de esta semana."
+      "id": "nacional-1-RPP_Noticias_Temblor_en_P",
+      "title": "Temblor en Perú, hoy 9 de diciembre: magnitud y epicentro del sismo según IGP",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-9-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3752",
+      "image_url": "https://f.rpp-noticias.io/2024/11/04/372237_1665153.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-10_RPP_Noticias_Temblor_en_Peru_hoy_9_de_diciembre.jpg",
+      "date": "Wed, 09 Dec 2026 19:24:58 -0500",
+      "date_formatted": "9 Dic • 7:24 PM",
+      "date_full": "9 de Diciembre de 2026, 7:24 PM",
+      "timestamp": 1796862298,
+      "summary": "Actualización EN VIVO del último sismo en Perú hoy, miércoles 9 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP"
     },
     {
       "id": "internacional-5-El_Pais_Internacional_El_",
@@ -747,21 +762,6 @@
       "summary": "Mineros artesanales bloquearon varios tramos de la Panamericana Sur en Ica y Arequipa para exigir la ampliación del Registro Integral de Formalización"
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Per",
-      "title": "Perú vs. Panamá en Cusco: hora, canal y dónde ver el último amistoso de la Bicolor en 2026",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/peru-vs-panama-en-cusco-hora-canal-y-donde-ver-el-ultimo-amistoso-de-la-bicolor-en-2026/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-60.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Peru_vs_Panama_en_Cusco_hora_can.jpg",
-      "date": "2026-12-09T15:11:39",
-      "date_formatted": "9 Dic • 3:11 PM",
-      "date_full": "9 de Diciembre de 2026, 3:11 PM",
-      "timestamp": 1796847099,
-      "summary": "La selección peruana de fútbol enfrentará a Panamá este miércoles 9 de diciembre en un partido amistoso internacional que se disputará en el estadio Inca Garcilaso de la Vega, en Cusco. El compromiso comenzará a las 6:00..."
-    },
-    {
       "id": "internacional-7-BBC_Mundo_Por_que_los_dos",
       "title": "Por qué los dos adolescentes acusados de matar a golpes a un chef chino en el metro de Nueva York se enfrentan a castigos muy diferentes",
       "category": "internacional",
@@ -792,66 +792,6 @@
       "summary": "Un nuevo hecho es materia de investigación en el penal de Mujeres de Pocollay, luego de confirmarse que una interna de 28"
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Atl",
-      "title": "Atleta puneño Anghelo Calcina se corona campeón nacional U16",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/atleta-puneno-anghelo-calcina-se-corona-campeon-nacional-u16/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-14.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Atleta_puneno_Anghelo_Calcina_se_co.jpg",
-      "date": "2026-12-09T14:51:55",
-      "date_formatted": "9 Dic • 2:51 PM",
-      "date_full": "9 de Diciembre de 2026, 2:51 PM",
-      "timestamp": 1796845915,
-      "summary": "El atleta puneño Anghelo Dustin Calcina Morales consiguió el título de campeón nacional infantil U16 en la prueba de 5000 metros marcha, con un registro de 24:41.26. El resultado fue difundido por Atletismo Peruano tras ..."
-    },
-    {
-      "id": "regional-3-Diario_Los_Andes_Puno_Jov",
-      "title": "Joven de 20 años muere ahogado tras volcar bote en la laguna Lagunillas",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/joven-de-20-anos-muere-ahogado-tras-volcar-bote-en-la-laguna-lagunillas/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-13.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Joven_de_20_anos_muere_ahogado_tras.jpg",
-      "date": "2026-12-09T14:40:48",
-      "date_formatted": "9 Dic • 2:40 PM",
-      "date_full": "9 de Diciembre de 2026, 2:40 PM",
-      "timestamp": 1796845248,
-      "summary": "El cuerpo sin vida de Juan José H.H. (20) fue hallado cerca de la orilla de la laguna Lagunillas, en el sector Ucarilla, distrito de Santa Lucía (Lampa). El joven habría caído al agua luego de que la embarcación en la qu..."
-    },
-    {
-      "id": "regional-4-Diario_Los_Andes_Puno_Cub",
-      "title": "Cuba: joven muere de un disparo durante el servicio militar y autoridades no esclarecen el caso",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/cuba-joven-muere-de-un-disparo-durante-el-servicio-militar-y-autoridades-no-esclarecen-el-caso/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-59.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Cuba_joven_muere_de_un_disparo_dur.jpg",
-      "date": "2026-12-09T14:40:40",
-      "date_formatted": "9 Dic • 2:40 PM",
-      "date_full": "9 de Diciembre de 2026, 2:40 PM",
-      "timestamp": 1796845240,
-      "summary": "Un joven identificado como Misael Romero, residente de San Antonio de los Baños, en la provincia cubana de Artemisa, falleció tras recibir un disparo mientras cumplía el Servicio Militar Activo. El hecho ocurrió durante ..."
-    },
-    {
-      "id": "regional-5-Diario_Los_Andes_Puno_Are",
-      "title": "Arequipa: Chivay se viste de fe y tradición en la gran Wititiada",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/arequipa-chivay-se-viste-de-fe-y-tradicion-en-la-gran-wititiada/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-58.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Arequipa_Chivay_se_viste_de_fe_y_t.jpg",
-      "date": "2026-12-09T14:35:58",
-      "date_formatted": "9 Dic • 2:35 PM",
-      "date_full": "9 de Diciembre de 2026, 2:35 PM",
-      "timestamp": 1796844958,
-      "summary": "Chivay se viste de fe y tradición con el armado de altares en las esquinas de su plaza principal, como parte de las celebraciones en honor a la Virgen Inmaculada Concepción. Esta expresión cultural reúne a las parcialida..."
-    },
-    {
       "id": "internacional-6-BBC_Mundo_Tememos_por_nue",
       "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
       "category": "internacional",
@@ -865,21 +805,6 @@
       "date_full": "9 de Diciembre de 2026, 2:29 PM",
       "timestamp": 1796844587,
       "summary": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\"."
-    },
-    {
-      "id": "regional-6-Diario_Los_Andes_Puno_Are",
-      "title": "Arequipa: hijo no puede sepultar a su madre por falta de antropólogo forense en Medicina Legal",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/arequipa-hijo-no-puede-sepultar-a-su-madre-por-falta-de-antropologo-forense-en-medicina-legal/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-57.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Arequipa_hijo_no_puede_sepultar_a.jpg",
-      "date": "2026-12-09T14:25:51",
-      "date_formatted": "9 Dic • 2:25 PM",
-      "date_full": "9 de Diciembre de 2026, 2:25 PM",
-      "timestamp": 1796844351,
-      "summary": "Al dolor de perder a un familiar se suma la angustia de no poder despedirlo. Esta es la situación que atraviesa la familia de María Victoria Reymer Miranda, de 69 años, una de las víctimas del accidente de tránsito ocurr..."
     },
     {
       "id": "regional-7-Pachamama_Radio_Puno_Veci",
@@ -912,36 +837,6 @@
       "summary": "Un total de 32 muestras de germoplasma de quinua fueron enviadas a la Estación Espacial China a bordo de la nave tripulada Shenzhou-24, como parte de un experimento científico que…"
     },
     {
-      "id": "regional-7-Diario_Los_Andes_Puno_Jau",
-      "title": "Jauja despide a docente que murió en accidente cuando viajaba a cumplir funciones electorales",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/jauja-despide-a-docente-que-murio-en-accidente-cuando-viajaba-a-cumplir-funciones-electorales/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-56.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Jauja_despide_a_docente_que_murio_e.jpg",
-      "date": "2026-12-09T14:18:07",
-      "date_formatted": "9 Dic • 2:18 PM",
-      "date_full": "9 de Diciembre de 2026, 2:18 PM",
-      "timestamp": 1796843887,
-      "summary": "La comunidad educativa de Jauja despide al docente Aldo Antony Aylas Ángeles, quien falleció en un accidente de tránsito ocurrido en la Selva Central. El profesor viajaba para cumplir sus funciones como presidente de mes..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Cho",
-      "title": "Choque entre automóvil y bus deja daños materiales en Juliaca",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/choque-entre-automovil-y-bus-deja-danos-materiales-en-juliaca/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-12-1.jpg",
-      "local_image": "images/today/2026-12-10_Diario_Los_Andes_Puno_Choque_entre_automovil_y_bus_deja_d.jpg",
-      "date": "2026-12-09T14:16:18",
-      "date_formatted": "9 Dic • 2:16 PM",
-      "date_full": "9 de Diciembre de 2026, 2:16 PM",
-      "timestamp": 1796843778,
-      "summary": "Un accidente de tránsito protagonizado por un automóvil Toyota Yaris Cross, de placa VEA-419, y un ómnibus de la empresa de transportes Caracol de placa D6B-378 se registró en la intersección de la avenida Tacna con Márt..."
-    },
-    {
       "id": "internacional-4-BBC_Mundo_Mi_hijo_murio_p",
       "title": "Mi hijo murió por los consejos de ChatGPT: la preocupación de padres y médicos por el uso de la IA para diagnósticos de salud",
       "category": "internacional",
@@ -972,19 +867,19 @@
       "summary": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Temblor_en_C",
-      "title": "Temblor en Chile hoy 9 de diciembre: Epicentro del sismo según CSN",
+      "id": "nacional-3-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 10 de diciembre: Epicentro del sismo según CSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
       "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-8-de-diciembre-epicentro-del-sismo-segun-csn-live-3751",
       "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-10_RPP_Noticias_Temblor_en_Chile_hoy_9_de_diciembre.jpg",
+      "local_image": "images/today/2026-12-10_RPP_Noticias_Temblor_en_Chile_hoy_10_de_diciembr.jpg",
       "date": "Tue, 08 Dec 2026 23:09:45 -0500",
       "date_formatted": "8 Dic • 11:09 PM",
       "date_full": "8 de Diciembre de 2026, 11:09 PM",
       "timestamp": 1796789385,
-      "summary": "¿Cuál fue el último Temblor en Chile hoy 9 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 10 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     }
   ]
 }
