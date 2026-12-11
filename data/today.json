@@ -1,8 +1,8 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-11",
-  "updated_at": "11 de Diciembre de 2026 a las 1:44 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-11T01:44:34.202679-05:00",
+  "updated_at": "11 de Diciembre de 2026 a las 2:50 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-11T02:50:36.343551-05:00",
   "stats": {
     "total": 67,
     "portadas": 1,
@@ -23,8 +23,23 @@
       "date": "2026-12-11",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 11 de Diciembre de 2026",
-      "timestamp": 1796971474,
+      "timestamp": 1796975436,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 11 de Diciembre de 2026."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 11 de diciembre: Epicentro del sismo según CSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-11-de-diciembre-epicentro-del-sismo-segun-csn-live-3755",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-11_RPP_Noticias_Temblor_en_Chile_hoy_11_de_diciembr.jpg",
+      "date": "Fri, 11 Dec 2026 02:09:45 -0500",
+      "date_formatted": "Hoy • 2:09 AM",
+      "date_full": "11 de Diciembre de 2026, 2:09 AM",
+      "timestamp": 1796972985,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 11 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     },
     {
       "id": "regional-1-Diario_Los_Andes_Puno_DIA",
@@ -147,7 +162,7 @@
       "summary": "Quizá algunas de las líneas de las que me siento más orgulloso las escribí para evitar reflexionar sobre aquello sobre lo que escribía"
     },
     {
-      "id": "nacional-3-RPP_Noticias_Liga_MX_Cruz",
+      "id": "nacional-4-RPP_Noticias_Liga_MX_Cruz",
       "title": "Liga MX: Cruz Azul ganó y se ilusiona con el campeonato",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -207,7 +222,7 @@
       "summary": "El Ministerio de Desarrollo e Inclusión Social (Midis) adquirirá 114,893 canastas de alimentos para ser distribuidas, por única vez, a los hogares de estudiantes de educación inicial y primaria usuarios del Programa de A..."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Partidos_de_",
+      "id": "nacional-3-RPP_Noticias_Partidos_de_",
       "title": "Partidos de HOY, viernes 11 de diciembre: horarios y canales de TV para ver EN VIVO LaLiga y Serie A",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -282,7 +297,7 @@
       "summary": "En estas fiestas de Navidad y Año Nuevo, la participación ciudadana es fundamental para prevenir la delincuencia. Por ello, el Ministerio del Interior (Mininter) recuerda que la población cuenta con la Central Única de D..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Lambayeque_l",
+      "id": "nacional-8-RPP_Noticias_Lambayeque_l",
       "title": "Lambayeque: lluvias intensas se registran esta noche en Olmos y Motupe [VIDEO]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -297,7 +312,7 @@
       "summary": "Calles y avenidas quedaron inundadas en apenas unas horas de lluvia en Lambayeque. También se dieron tormentas eléctricas que alertaron a la población."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Senamhi_advi",
+      "id": "nacional-7-RPP_Noticias_Senamhi_advi",
       "title": "Senamhi advierte que lluvias en Piura podrían superar los 140 milímetros hasta la madrugada",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -312,7 +327,7 @@
       "summary": "El especialista en meteorología Nelson Quispe informó que las precipitaciones ya superaban los 60 milímetros en algunos puntos de Piura y los 80 milímetros en Sullana. Además, advirtió que las lluvias más intensas se pre..."
     },
     {
-      "id": "nacional-8-RPP_Noticias_Atencion_Spo",
+      "id": "nacional-9-RPP_Noticias_Atencion_Spo",
       "title": "Atención, Sporting Cristal: Conmebol anunció la fecha del sorteo de la fase preliminar de la Copa Sudamericana 2027",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -327,7 +342,7 @@
       "summary": "Deportivo Garcilaso, Sporting Cristal, Cusco FC y Cienciano son los representantes peruanos a la Copa Sudamericana"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Lluvias_inte",
+      "id": "nacional-5-RPP_Noticias_Lluvias_inte",
       "title": "Lluvias intensas golpean a Piura con tormenta eléctrica y se prevé nueva precipitación fuerte durante la madrugada",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -372,7 +387,7 @@
       "summary": "Con el objetivo de que más personas puedan recuperar la visión, retomar sus actividades cotidianas y mejorar su calidad de vida, el Ministerio de Salud (Minsa), a través del Instituto Nacional de Oftalmología (INO), inic..."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Piura_soport",
+      "id": "nacional-6-RPP_Noticias_Piura_soport",
       "title": "Piura soporta \"por lejos\" su lluvia más intensa, alerta el ministro de Defensa",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -400,21 +415,6 @@
       "date_full": "10 de Diciembre de 2026, 10:11 PM",
       "timestamp": 1796958691,
       "summary": "El Ministerio de la Producción entregó hoy 122 millones de dólares al Programa Nacional de Innovación y Desarrollo Productivo (ProInnóvate), gracias al financiamiento recibido del Banco Interamericano de Desarrollo (BID)..."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_Lluvias_torr",
-      "title": "Lluvias torrenciales inundan calles de Piura, Sullana y Catacaos [VIDEO]",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/piura/lluvias-torrenciales-inundan-calles-de-piura-sullana-y-catacaos-video-noticia-1722237",
-      "image_url": "https://f.rpp-noticias.io/2026/12/10/atsapp-video-2026-12-10-at-91652-pm-1938254mp4_1938255.jpg",
-      "local_image": "images/today/2026-12-11_RPP_Noticias_Lluvias_torrenciales_inundan_calles.jpg",
-      "date": "Thu, 10 Dec 2026 22:03:56 -0500",
-      "date_formatted": "10 Dic • 10:03 PM",
-      "date_full": "10 de Diciembre de 2026, 10:03 PM",
-      "timestamp": 1796958236,
-      "summary": "Las intensas precipitaciones provocaron anegamientos en varios sectores de la región. El Senamhi advirtió que las lluvias continuarían durante la noche y que en algunos puntos podrían superar los 140 milímetros."
     },
     {
       "id": "nacional-9-Agencia_Andina_Reciclina_",
@@ -1003,7 +1003,7 @@
     },
     {
       "id": "nacional-1-RPP_Noticias_Cual_fue_el_",
-      "title": "Cúal fue el último temblor en México hoy 10 de diciembre según SSN",
+      "title": "Cúal fue el último temblor en México hoy 11 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
@@ -1014,7 +1014,7 @@
       "date_formatted": "9 Dic • 11:48 PM",
       "date_full": "9 de Diciembre de 2026, 11:48 PM",
       "timestamp": 1796878115,
-      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 10 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 11 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     }
   ]
 }
