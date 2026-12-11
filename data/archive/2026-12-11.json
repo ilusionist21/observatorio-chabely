@@ -1,16 +1,76 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-11",
-  "updated_at": "11 de Diciembre de 2026 a las 12:09 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-11T00:09:14.472375-05:00",
+  "updated_at": "11 de Diciembre de 2026 a las 1:44 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-11T01:44:34.202679-05:00",
   "stats": {
-    "total": 57,
-    "portadas": 0,
-    "regional": 16,
+    "total": 67,
+    "portadas": 1,
+    "regional": 24,
     "nacional": 19,
-    "internacional": 22
+    "internacional": 23
   },
   "media": [
+    {
+      "id": "portada-1-Portada_El_Pais_Espa",
+      "title": "Portada del Día: El País (España / Global)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "El País (España / Global)",
+      "url": "https://elpais.com",
+      "image_url": "https://img.kiosko.net/2026/12/11/es/elpais.750.jpg",
+      "local_image": "images/today/2026-12-11_Portada_El_Pais_Espana_Global.jpg",
+      "date": "2026-12-11",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 11 de Diciembre de 2026",
+      "timestamp": 1796971474,
+      "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 11 de Diciembre de 2026."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES PUNO: 11/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-puno-11-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-9-scaled.jpg",
+      "local_image": "images/today/2026-12-11_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_11_12_26.jpg",
+      "date": "2026-12-11T00:27:07",
+      "date_formatted": "Hoy • 12:27 AM",
+      "date_full": "11 de Diciembre de 2026, 12:27 AM",
+      "timestamp": 1796966827,
+      "summary": "DIARIO LOS ANDES PUNO: 11/12/26"
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES AREQUIPA: 11/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-arequipa-11-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-9-scaled.jpg",
+      "local_image": "images/today/2026-12-11_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_11_12_26.jpg",
+      "date": "2026-12-11T00:26:54",
+      "date_formatted": "Hoy • 12:26 AM",
+      "date_full": "11 de Diciembre de 2026, 12:26 AM",
+      "timestamp": 1796966814,
+      "summary": "DIARIO LOS ANDES AREQUIPA: 11/12/26"
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Congreso suspende por 120 días al diputado Julián Pérez Mallqui por denuncia de presunta agresión a su expareja",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/11/congreso-suspende-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-presunta-agresion-a-su-expareja/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-11T001350.494.jpg",
+      "local_image": "images/today/2026-12-11_Diario_Sin_Fronteras_Puno_Congreso_suspende_por_120_dias_al.jpg",
+      "date": "2026-12-11T00:14:21",
+      "date_formatted": "Hoy • 12:14 AM",
+      "date_full": "11 de Diciembre de 2026, 12:14 AM",
+      "timestamp": 1796966061,
+      "summary": "El Pleno de la Cámara de Diputados aprobó suspender por 120 días y sin goce de haber al parlamentario Julián Pérez Mallqui,"
+    },
     {
       "id": "internacional-1-BBC_Mundo_Gadi_Eisenkot_e",
       "title": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
@@ -27,7 +87,22 @@
       "summary": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?"
     },
     {
-      "id": "internacional-1-El_Pais_Internacional_Alv",
+      "id": "internacional-1-El_Pais_Internacional_PP_",
+      "title": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f",
+      "local_image": "images/today/2026-12-11_El_Pais_Internacional_PP_y_Vox_avanzan_en_la_negociacion.jpg",
+      "date": "Fri, 11 Dec 2026 04:30:01 GMT",
+      "date_formatted": "10 Dic • 11:30 PM",
+      "date_full": "10 de Diciembre de 2026, 11:30 PM",
+      "timestamp": 1796963401,
+      "summary": "La extrema derecha reprocha al PP sus acuerdos con los socialistas en Bruselas y aprieta a Ayuso y a Moreno. Las conversaciones fluyen “en la línea correcta” bajo los focos"
+    },
+    {
+      "id": "internacional-2-El_Pais_Internacional_Alv",
       "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
       "category": "internacional",
       "category_label": "Internacional",
@@ -42,7 +117,7 @@
       "summary": "La diputada del PP multiplica su presencia en medios extranjeros en los que sostiene que España cumplirá con la OTAN y se refiere a Israel como una “democracia hermana”"
     },
     {
-      "id": "internacional-5-El_Pais_Internacional_La_",
+      "id": "internacional-6-El_Pais_Internacional_La_",
       "title": "La política exterior y el Gobierno que viene",
       "category": "internacional",
       "category_label": "Internacional",
@@ -57,7 +132,7 @@
       "summary": "El cambio en el Ejecutivo exige algo más complejo que deshacer lo hecho por el anterior; requiere comprender que el interés nacional español es indisociable de la fortaleza y la cohesión de la UE"
     },
     {
-      "id": "internacional-6-El_Pais_Internacional_El_",
+      "id": "internacional-7-El_Pais_Internacional_El_",
       "title": "El arte de no meditar",
       "category": "internacional",
       "category_label": "Internacional",
@@ -72,7 +147,7 @@
       "summary": "Quizá algunas de las líneas de las que me siento más orgulloso las escribí para evitar reflexionar sobre aquello sobre lo que escribía"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Liga_MX_Cruz",
+      "id": "nacional-3-RPP_Noticias_Liga_MX_Cruz",
       "title": "Liga MX: Cruz Azul ganó y se ilusiona con el campeonato",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,7 +207,7 @@
       "summary": "El Ministerio de Desarrollo e Inclusión Social (Midis) adquirirá 114,893 canastas de alimentos para ser distribuidas, por única vez, a los hogares de estudiantes de educación inicial y primaria usuarios del Programa de A..."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Partidos_de_",
+      "id": "nacional-2-RPP_Noticias_Partidos_de_",
       "title": "Partidos de HOY, viernes 11 de diciembre: horarios y canales de TV para ver EN VIVO LaLiga y Serie A",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -147,7 +222,7 @@
       "summary": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY viernes 11 de diciembre del 2026."
     },
     {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "JNJ destituyó a Richard Concepción Carhuancho por cantar ‘Triciclo Perú’ y dar clases en institutos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -252,7 +327,7 @@
       "summary": "Deportivo Garcilaso, Sporting Cristal, Cusco FC y Cienciano son los representantes peruanos a la Copa Sudamericana"
     },
     {
-      "id": "nacional-3-RPP_Noticias_Lluvias_inte",
+      "id": "nacional-4-RPP_Noticias_Lluvias_inte",
       "title": "Lluvias intensas golpean a Piura con tormenta eléctrica y se prevé nueva precipitación fuerte durante la madrugada",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -267,7 +342,7 @@
       "summary": "Las lluvias de fuerte intensidad registradas en varios distritos de la región Piura provocaron inundaciones en calles de Sullana, Catacaos y la ciudad de Piura, donde también se reportaron truenos y relámpagos."
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "60% desaprueba gestión de Keiko Fujimori frente a El Niño",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -297,7 +372,7 @@
       "summary": "Con el objetivo de que más personas puedan recuperar la visión, retomar sus actividades cotidianas y mejorar su calidad de vida, el Ministerio de Salud (Minsa), a través del Instituto Nacional de Oftalmología (INO), inic..."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Piura_soport",
+      "id": "nacional-5-RPP_Noticias_Piura_soport",
       "title": "Piura soporta \"por lejos\" su lluvia más intensa, alerta el ministro de Defensa",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -372,7 +447,7 @@
       "summary": "El Ministerio de Salud (Minsa) ejecutó una intervención técnica y operativa en Ica, con el objetivo de contener la propagación del dengue, reforzar el control del zancudo transmisor \"Aedes aegypti\" y fortalecer la capaci..."
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Mineros acuerdan permanecer en Juliaca y anuncian jornada de protesta",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -492,7 +567,7 @@
       "summary": "La llegada de Gadi Eisenkot al poder abre interrogantes sobre cuánto cambiará realmente la política israelí tras la salida de Benjamin Netanyahu. El nuevo gobierno podría marcar diferencias en asuntos internos, especialm..."
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Mineros informales: “Si no hay minería para pequeños, tampoco habrá para la gran minería”",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -507,7 +582,7 @@
       "summary": "A pesar de los bloqueos carreteros en cinco puntos del país y protestas en el frontis del Congreso de la República, hoy"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Mineros descartan movilización a Puno y mantendrán protesta en Juliaca",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -567,7 +642,7 @@
       "summary": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel."
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Miles de mineros marcharán hacia Puno en protesta por el Reinfo y la Ley Mape",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -582,7 +657,7 @@
       "summary": "Más de 25 mil mineros llegarán este viernes 11 de diciembre a la ciudad de Puno en una movilización de protesta centrada"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Frutas y verduras suben de precio por bloqueos del paro minero en Tacna",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -597,7 +672,7 @@
       "summary": "Los precios de frutas y verduras registran incrementos en el mercado Grau de Tacna debido a las dificultades de abastecimiento ocasionadas por"
     },
     {
-      "id": "internacional-4-El_Pais_Internacional_Jul",
+      "id": "internacional-5-El_Pais_Internacional_Jul",
       "title": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
       "category": "internacional",
       "category_label": "Internacional",
@@ -612,19 +687,19 @@
       "summary": "El hospital La Paz de Madrid realiza una nueva proeza al trasplantar estos órganos de un bebé de apenas tres días a otro de casi seis meses"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Bloqueos por paro minero generan demoras en viajes desde Tacna",
+      "id": "regional-1-Pachamama_Radio_Puno_Puno",
+      "title": "Puno: Lanzamiento de feria navideña Wawa Q’atu se realizará este 16 de diciembre",
       "category": "regional",
       "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/10/bloqueos-por-paro-minero-generan-demoras-en-viajes-desde-tacna/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-5.43.42-PM.jpeg",
-      "local_image": "images/today/2026-12-11_Diario_Sin_Fronteras_Puno_Bloqueos_por_paro_minero_generan_d.jpg",
-      "date": "2026-12-10T17:55:22",
-      "date_formatted": "10 Dic • 5:55 PM",
-      "date_full": "10 de Diciembre de 2026, 5:55 PM",
-      "timestamp": 1796943322,
-      "summary": "Los viajes interprovinciales desde Tacna hacia Lima e Ica continúan registrando dificultades debido a los bloqueos de carreteras protagonizados por mineros artesanales,"
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/puno-lanzamiento-de-feria-navidena-wawa-qatu-se-realizara-este-16-de-diciembre/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Lanzamiento-de-feria-navidena-Wawa-Qatu-DF.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Puno_Lanzamiento_de_feria_navidena.jpg",
+      "date": "2026-12-10T17:59:58",
+      "date_formatted": "10 Dic • 5:59 PM",
+      "date_full": "10 de Diciembre de 2026, 5:59 PM",
+      "timestamp": 1796943598,
+      "summary": "La feria navideña Wawa Q’atu será presentada oficialmente este 16 de diciembre en la avenida Floral de Puno, con participación de comerciantes"
     },
     {
       "id": "internacional-5-BBC_Mundo_El_millonario_c",
@@ -642,7 +717,7 @@
       "summary": "El comprador planea exhibir el icónico vestido que la princesa Diana lució en 1994 como parte de una exposición en París el próximo año."
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Ren",
+      "id": "regional-3-Diario_Los_Andes_Puno_Ren",
       "title": "Reniec habilita DNI digital gratuito: conoce los requisitos para llevarlo en tu celular",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +732,7 @@
       "summary": "El Registro Nacional de Identificación y Estado Civil (Reniec) habilitó la emisión del Documento Nacional de Identidad Digital (DNId), una alternativa que permite a los ciudadanos llevar su identificación en el teléfono ..."
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Doc",
+      "id": "regional-4-Diario_Los_Andes_Puno_Doc",
       "title": "Documentos desclasificados revelan crímenes de exagente de Pinochet que comparece en Miami",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -687,7 +762,7 @@
       "summary": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
     },
     {
-      "id": "regional-3-Diario_Los_Andes_Puno_Cib",
+      "id": "regional-5-Diario_Los_Andes_Puno_Cib",
       "title": "Ciberataques con inteligencia artificial golpean sistemas de desempleo en 17 estados de EE. UU.",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -702,7 +777,7 @@
       "summary": "Al menos 17 estados de Estados Unidos fueron afectados por ciberataques asistidos por inteligencia artificial (IA) contra sus sistemas de seguro por desempleo. Los incidentes comenzaron el viernes 4 de diciembre y obliga..."
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_Put",
+      "id": "regional-6-Diario_Los_Andes_Puno_Put",
       "title": "Putin presume superioridad nuclear rusa frente a la OTAN y anuncia refuerzo militar en Kaliningrado",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -717,7 +792,7 @@
       "summary": "El presidente de Rusia, Vladímir Putin, afirmó que su país dispone de un arsenal nuclear «varias veces superior» al potencial acumulado de los integrantes de la Organización del Tratado del Atlántico Norte (OTAN). La dec..."
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_Par",
+      "id": "regional-7-Diario_Los_Andes_Puno_Par",
       "title": "Paro minero: joven ingeniera fallece durante traslado de emergencia por bloqueo de carretera en La Libertad",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -732,7 +807,7 @@
       "summary": "Una joven ingeniera industrial y docente falleció durante la madrugada del miércoles 9 de diciembre, cuando era trasladada de emergencia hacia un establecimiento de salud en Huamachuco, región La Libertad. El hecho ocurr..."
     },
     {
-      "id": "regional-6-Diario_Los_Andes_Puno_Cho",
+      "id": "regional-8-Diario_Los_Andes_Puno_Cho",
       "title": "Chosica: delincuentes envenenan a tres perros para intentar robar taller y se enfrentan a la Policía",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -747,37 +822,7 @@
       "summary": "Un grupo de cinco sujetos intentó perpetrar un robo en un establecimiento de maquinaria pesada del distrito de Lurigancho-Chosica, en Lima. Para ingresar al inmueble, los presuntos delincuentes arrojaron carne mezclada c..."
     },
     {
-      "id": "regional-7-Diario_Los_Andes_Puno_Tra",
-      "title": "Transportistas del sur exigen al Gobierno liberar carreteras bloqueadas por paro minero",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/transportistas-del-sur-exigen-al-gobierno-liberar-carreteras-bloqueadas-por-paro-minero/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-63.jpg",
-      "local_image": "images/today/2026-12-11_Diario_Los_Andes_Puno_Transportistas_del_sur_exigen_al_Go.jpg",
-      "date": "2026-12-10T17:12:23",
-      "date_formatted": "10 Dic • 5:12 PM",
-      "date_full": "10 de Diciembre de 2026, 5:12 PM",
-      "timestamp": 1796940743,
-      "summary": "Transportistas de la Macrorregión Sur exigieron al Gobierno Central el desbloqueo inmediato y permanente de las carreteras afectadas por el paro de mineros artesanales e informales. Mediante un comunicado difundido este ..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Hos",
-      "title": "Hospital Honorio Delgado colapsa: atiende hasta 260 pacientes diarios y coloca camillas en pasillos",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/hospital-honorio-delgado-colapsa-atiende-hasta-260-pacientes-diarios-y-coloca-camillas-en-pasillos/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-62.jpg",
-      "local_image": "images/today/2026-12-11_Diario_Los_Andes_Puno_Hospital_Honorio_Delgado_colapsa_a.jpg",
-      "date": "2026-12-10T17:05:01",
-      "date_formatted": "10 Dic • 5:05 PM",
-      "date_full": "10 de Diciembre de 2026, 5:05 PM",
-      "timestamp": 1796940301,
-      "summary": "El servicio de Emergencia del hospital regional Honorio Delgado Espinoza, en Arequipa, enfrenta una situación de saturación debido al incremento del 50 % en la demanda de pacientes desde noviembre. La falta de espacio ob..."
-    },
-    {
-      "id": "internacional-3-El_Pais_Internacional_La_",
+      "id": "internacional-4-El_Pais_Internacional_La_",
       "title": "La caída de Netanyahu",
       "category": "internacional",
       "category_label": "Internacional",
@@ -807,7 +852,7 @@
       "summary": "Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro."
     },
     {
-      "id": "internacional-2-El_Pais_Internacional_Gad",
+      "id": "internacional-3-El_Pais_Internacional_Gad",
       "title": "Gadi Eisenkot, un general pragmático para reconducir Israel",
       "category": "internacional",
       "category_label": "Internacional",
@@ -820,6 +865,51 @@
       "date_full": "10 de Diciembre de 2026, 3:20 PM",
       "timestamp": 1796934007,
       "summary": "El exjefe del Estado Mayor llega al poder con mucho más bagaje militar que político y con la intención de “sanar” el país gracias a su imagen de temple y diálogo"
+    },
+    {
+      "id": "regional-2-Pachamama_Radio_Puno_Veci",
+      "title": "Vecinos de Zarumilla recuerdan cinco años de defensa de terrenos del cuartel",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/vecinos-de-zarumilla-recuerdan-cinco-anos-de-defensa-de-terrenos-del-cuartel/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Marcelino-Mamani-Lima-CPR.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Vecinos_de_Zarumilla_recuerdan_cinc.jpg",
+      "date": "2026-12-10T14:07:40",
+      "date_formatted": "10 Dic • 2:07 PM",
+      "date_full": "10 de Diciembre de 2026, 2:07 PM",
+      "timestamp": 1796929660,
+      "summary": "Terrenos del cuartel de Juliaca serían destinados a recreación; vecinos de Zarumilla piden a Max Lanza y Eduardo Quispe impulsar el proyecto"
+    },
+    {
+      "id": "regional-3-Pachamama_Radio_Puno_Marc",
+      "title": "Marcelino Tonconi anuncia continuidad de proyecto político y vigilancia a gestión de Eduardo Quispe en Puno",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/marcelino-tonconi-anuncia-continuidad-de-proyecto-politico-y-vigilancia-a-gestion-de-eduardo-quispe-en-puno/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Marcelino-Tonconi-Quispe-CPR.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Marcelino_Tonconi_anuncia_continuid.jpg",
+      "date": "2026-12-10T13:43:03",
+      "date_formatted": "10 Dic • 1:43 PM",
+      "date_full": "10 de Diciembre de 2026, 1:43 PM",
+      "timestamp": 1796928183,
+      "summary": "El excandidato agradeció a los más de 267.000 electores que respaldaron su candidatura por Juntos por el Perú y reconoció el triunfo de Ahora Nación"
+    },
+    {
+      "id": "regional-4-Pachamama_Radio_Puno_Sara",
+      "title": "Sara Calla: dirigentes cuestionan condena a sicario, y exigen investigar a autores intelectuales en Juliaca",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/sara-calla-dirigentes-cuestionan-condena-a-sicario-y-exigen-investigar-a-autores-intelectuales-en-juliaca/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/dirigentes-cuestionan-condena-a-sicario-CPR.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Sara_Calla_dirigentes_cuestionan_c.jpg",
+      "date": "2026-12-10T13:22:22",
+      "date_formatted": "10 Dic • 1:22 PM",
+      "date_full": "10 de Diciembre de 2026, 1:22 PM",
+      "timestamp": 1796926942,
+      "summary": "Sara Calla fue asesinada y dirigentes de Juliaca rechazan la condena de 20 años al autor material y exigen investigar a quienes ordenaron el crimen"
     },
     {
       "id": "internacional-3-BBC_Mundo_Medio_millon_de",
@@ -837,6 +927,66 @@
       "summary": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
     },
     {
+      "id": "regional-5-Pachamama_Radio_Puno_Max_",
+      "title": "Max Lanza anuncia presión al Gobierno de Keiko Fujimori para exigir obras para Juliaca",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/max-lanza-anuncia-presion-al-gobierno-de-keiko-fujimori-para-exigir-obras-para-juliaca/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Maximo-Lanza-Umina-CPR.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Max_Lanza_anuncia_presion_al_Gobier.jpg",
+      "date": "2026-12-10T12:46:01",
+      "date_formatted": "10 Dic • 12:46 PM",
+      "date_full": "10 de Diciembre de 2026, 12:46 PM",
+      "timestamp": 1796924761,
+      "summary": "Maximo Lanza exigirá al Gobierno ejecutar obras en Juliaca, como drenaje pluvial, planta de tratamiento y túneles, sin más postergaciones"
+    },
+    {
+      "id": "regional-6-Pachamama_Radio_Puno_Keik",
+      "title": "Keiko Fujimori homenajeó a héroes de Ayacucho, pero no asistió a la escenificación",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/keiko-fujimori-homenajeo-a-heroes-de-ayacucho-pero-no-asistio-a-la-escenificacion/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/10-12-Keiko-Fujimori-homenajeo-a-heroes-de-Ayacucho-pero-no-asistio-a-la-escenificacion.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Keiko_Fujimori_homenajeo_a_heroes_d.jpg",
+      "date": "2026-12-10T12:34:59",
+      "date_formatted": "10 Dic • 12:34 PM",
+      "date_full": "10 de Diciembre de 2026, 12:34 PM",
+      "timestamp": 1796924099,
+      "summary": "La presidenta Keiko Fujimori rindió homenaje a los héroes de la Batalla de Ayacucho y a los integrantes de las Fuerzas Armadas durante una ceremonia oficial que reunió a las…"
+    },
+    {
+      "id": "regional-7-Pachamama_Radio_Puno_Huan",
+      "title": "Huancayo: Sospechan que alguien manipuló equipo de seguridad antes de la inclinación de vigas del Puente Arequipa",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/huancayo-sospechan-que-alguien-manipulo-equipo-de-seguridad-antes-de-la-inclinacion-de-vigas-del-puente-arequipa/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Responsanbles-de-la-construccion-del-puente-Arequipa-dicen-que-sospechan-que-un-agente-extrano-manipulo-la-seguridad-de-las-estructuras-en-el-cambio-de-cuadrilla-de-trabajdores.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Huancayo_Sospechan_que_alguien_man.jpg",
+      "date": "2026-12-10T12:31:06",
+      "date_formatted": "10 Dic • 12:31 PM",
+      "date_full": "10 de Diciembre de 2026, 12:31 PM",
+      "timestamp": 1796923866,
+      "summary": "La empresa contratista y la supervisión de la obra del puente Arequipa sospechan que una persona ajena al proyecto manipuló uno de los equipos que sujetaban las vigas metálicas, lo…"
+    },
+    {
+      "id": "regional-8-Pachamama_Radio_Puno_Jaen",
+      "title": "Jaén: ciudadano denuncia a policías por presunto robo de 345 mil soles y oro",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/jaen-ciudadano-denuncia-a-policias-por-presunto-robo-de-345-mil-soles-y-oro/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Copia-de-POST-50-ANOS-2026-12-10T094500.053.avif",
+      "local_image": "images/today/2026-12-11_Pachamama_Radio_Puno_Jaen_ciudadano_denuncia_a_policias.jpg",
+      "date": "2026-12-10T12:26:59",
+      "date_formatted": "10 Dic • 12:26 PM",
+      "date_full": "10 de Diciembre de 2026, 12:26 PM",
+      "timestamp": 1796923619,
+      "summary": "Un grave caso que involucra a efectivos de la Policía Nacional del Perú es investigado en Jaén, luego de que un ciudadano de 26 años denunciara ante la División de…"
+    },
+    {
       "id": "internacional-8-BBC_Mundo_La_critica_de_l",
       "title": "La crítica de la BBC de \"Dune: Parte 3\": la última entrega de la trilogía es un éxito de taquilla \"sorprendentemente sombrío\" y \"superficial\"",
       "category": "internacional",
@@ -852,7 +1002,7 @@
       "summary": "\"Dune: Parte 3\" no trata de héroes y villanos, sino de villanos y de villanos aún peores, una apuesta arriesgada para una película tan colosalmente costosa."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Cual_fue_el_",
+      "id": "nacional-1-RPP_Noticias_Cual_fue_el_",
       "title": "Cúal fue el último temblor en México hoy 10 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
