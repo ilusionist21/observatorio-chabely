@@ -1,18 +1,33 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-12",
-  "updated_at": "12 de Diciembre de 2026 a las 1:41 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-12T01:41:45.386515-05:00",
+  "updated_at": "12 de Diciembre de 2026 a las 2:55 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-12T02:55:04.152451-05:00",
   "stats": {
-    "total": 56,
-    "portadas": 1,
+    "total": 58,
+    "portadas": 2,
     "regional": 24,
     "nacional": 9,
-    "internacional": 22
+    "internacional": 23
   },
   "media": [
     {
-      "id": "portada-1-Portada_El_Pais_Espa",
+      "id": "portada-1-Portada_La_Republica",
+      "title": "Portada del Día: La República (Perú)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "La República (Perú)",
+      "url": "https://larepublica.pe",
+      "image_url": "https://img.kiosko.net/2026/12/12/pe/pe_republica.750.jpg",
+      "local_image": "images/today/2026-12-12_Portada_La_Republica_Peru.jpg",
+      "date": "2026-12-12",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 12 de Diciembre de 2026",
+      "timestamp": 1797062104,
+      "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 12 de Diciembre de 2026."
+    },
+    {
+      "id": "portada-2-Portada_El_Pais_Espa",
       "title": "Portada del Día: El País (España / Global)",
       "category": "portadas",
       "category_label": "Portadas de Diarios",
@@ -23,11 +38,26 @@
       "date": "2026-12-12",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 12 de Diciembre de 2026",
-      "timestamp": 1797057705,
+      "timestamp": 1797062104,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 12 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Serie_A_Por_",
+      "id": "internacional-4-El_Pais_Internacional_Ult",
+      "title": "Última hora del regreso de Carles Puigdemont a España y de la actualidad política, en directo | El vuelo del expresidente ha salido ya de Bruselas",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/espana/2026-12-12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-y-de-la-actualidad-politica-en-directo.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/EGWZWMJEBZGJNNNWOIDEATJ2JM.jpg?auth=fbff85f79115d127b60ef6e79b9c56c6598a66e4ecacf4fb5abaa06577ef35ad",
+      "local_image": "images/today/2026-12-12_El_Pais_Internacional_Ultima_hora_del_regreso_de_Carles_P.jpg",
+      "date": "Sat, 12 Dec 2026 07:46:18 GMT",
+      "date_formatted": "Hoy • 2:46 AM",
+      "date_full": "12 de Diciembre de 2026, 2:46 AM",
+      "timestamp": 1797061578,
+      "summary": "El presidente del Parlament, Josep Rull, lo recibirá en la Cámara catalana"
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Serie_A_Por_",
       "title": "Serie A: Por una nueva edición de el \"Derby Della Capitale\", Lazio recibe a Roma",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,7 +162,7 @@
       "summary": "Torneo regional de ajedrez convocará a 150 participantes en Puno con categorías desde sub-8 hasta libre y premios superiores a S/3 mil"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Puno_Poder_J",
+      "id": "nacional-3-RPP_Noticias_Puno_Poder_J",
       "title": "Puno: Poder Judicial condenó a dos hombres por ocultar 1,5 kilos de oro de procedencia ilegal",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -222,7 +252,7 @@
       "summary": "Videocines en Juliaca: solo el 5% de más de 200 locales tendría autorización municipal y afrontaría nuevas fiscalizaciones"
     },
     {
-      "id": "nacional-3-RPP_Noticias_EE_UU_analiz",
+      "id": "nacional-4-RPP_Noticias_EE_UU_analiz",
       "title": "EE. UU. analiza plan para operación militar que cambie el poder en Cuba, según The Atlantic",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -282,22 +312,37 @@
       "summary": "La decisión pondría en riesgo el resto de medidas contra responsables venezolanos"
     },
     {
-      "id": "internacional-4-El_Pais_Internacional_El_",
-      "title": "El jurado literario de ‘Babelia’ en 2026",
+      "id": "internacional-5-El_Pais_Internacional_El_",
+      "title": "El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "El País Internacional",
-      "url": "https://elpais.com/babelia/2026-12-12/el-jurado-literario-de-babelia-en-2026.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/NSWDOLNISJEV3NXFHISOYPVBNA.jpg?auth=8755b5fbacb4b87e80d98f6fd1c78e8b823b9aa08eb881b4b262b27eb2651cf6",
-      "local_image": "images/today/2026-12-12_El_Pais_Internacional_El_jurado_literario_de_Babelia_en.jpg",
+      "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html",
+      "image_url": "https://www.youtube.com/watch?v=bz6CncksPNY",
+      "local_image": "https://www.youtube.com/watch?v=bz6CncksPNY",
       "date": "Sat, 12 Dec 2026 04:30:01 GMT",
       "date_formatted": "11 Dic • 11:30 PM",
       "date_full": "11 de Diciembre de 2026, 11:30 PM",
       "timestamp": 1797049801,
-      "summary": "La selección de los mejores libros de este año ha contado con la participación de un panel de 90 expertos: escritores y críticos, profesores universitarios y periodistas culturales. Estos son sus integrantes"
+      "summary": "El ‘expresident’ vuelve este sábado a una comunidad donde la vivienda, la inmigración y los servicios públicos han desplazado al conflicto territorial como principales preocupaciones ciudadanas"
     },
     {
-      "id": "internacional-5-El_Pais_Internacional_Los",
+      "id": "internacional-6-El_Pais_Internacional_Tod",
+      "title": "Todo lo que puede pasar con la vuelta de Puigdemont a Cataluña",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/videos/2026-12-12/todo-lo-que-puede-pasar-con-la-vuelta-de-puigdemont-a-cataluna.html",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261211/1248579_152647_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261211/1248579_152647_video_1800.mp4",
+      "date": "Sat, 12 Dec 2026 04:30:01 GMT",
+      "date_formatted": "11 Dic • 11:30 PM",
+      "date_full": "11 de Diciembre de 2026, 11:30 PM",
+      "timestamp": 1797049801,
+      "summary": "El expresidente regresa desde Bélgica con un partido a la baja, el crecimiento de la extrema derecha independentista en Cataluña y un cambio de ciclo político en España"
+    },
+    {
+      "id": "internacional-7-El_Pais_Internacional_Los",
       "title": "Los títulos que este 2026 han impactado a Aitana Sánchez Gijón, Enrique Vila-Matas, Judeline y otros protagonistas del año cultural",
       "category": "internacional",
       "category_label": "Internacional",
@@ -310,21 +355,6 @@
       "date_full": "11 de Diciembre de 2026, 11:30 PM",
       "timestamp": 1797049801,
       "summary": "La ganadora del Premio Cervantes Cristina Fernández Cubas, el dramaturgo Alberto Conejero o la directora premiada con el Goya Alauda Ruiz de Azúa descubren su mejor lectura de este año"
-    },
-    {
-      "id": "internacional-6-El_Pais_Internacional_Cua",
-      "title": "Cuando mueren los últimos",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/opinion/2026-12-12/cuando-mueren-los-ultimos.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/JMHJ5R73IRBUBEXI2KRCNZ4RP4.jpg?auth=81d1646643b30f98a8da1e86a5c0cbb21a47081967f78b6d0ff6737e3e125fca",
-      "local_image": "images/today/2026-12-12_El_Pais_Internacional_Cuando_mueren_los_ultimos.jpg",
-      "date": "Sat, 12 Dec 2026 04:30:01 GMT",
-      "date_formatted": "11 Dic • 11:30 PM",
-      "date_full": "11 de Diciembre de 2026, 11:30 PM",
-      "timestamp": 1797049801,
-      "summary": "El fascismo vuelve a Europa cuando no quedan testigos que puedan denunciarlo"
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
@@ -342,7 +372,7 @@
       "summary": "Un comerciante denunció haber sido víctima de un robo bajo la modalidad del «cambiazo» en un negocio de la ciudad de Puno."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Defensor_del",
+      "id": "nacional-6-RPP_Noticias_Defensor_del",
       "title": "Defensor del Pueblo sobre bloqueo de carreteras por mineros informales: \"Estamos en contra de eso y lo condenamos\"",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -432,7 +462,7 @@
       "summary": "La 'U' afrontará una nueva definición ante su clásico rival con el desafío de conseguir un triunfo contundente en el estadio Alejandro Villanueva. ¿Los antecedentes oficiales en Matute alimentan la ilusión crema?"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Incendio_con",
+      "id": "nacional-5-RPP_Noticias_Incendio_con",
       "title": "Incendio consumió inmueble en el Cercado de Lima: 17 unidades de bomberos atendieron la emergencia [VIDEO]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -822,19 +852,19 @@
       "summary": "Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Temblor_en_C",
-      "title": "Temblor en Chile hoy 11 de diciembre: Epicentro del sismo según CSN",
+      "id": "nacional-1-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 12 de diciembre: Epicentro del sismo según CSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
       "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-11-de-diciembre-epicentro-del-sismo-segun-csn-live-3755",
       "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-12_RPP_Noticias_Temblor_en_Chile_hoy_11_de_diciembr.jpg",
+      "local_image": "images/today/2026-12-12_RPP_Noticias_Temblor_en_Chile_hoy_12_de_diciembr.jpg",
       "date": "Fri, 11 Dec 2026 02:09:45 -0500",
       "date_formatted": "11 Dic • 2:09 AM",
       "date_full": "11 de Diciembre de 2026, 2:09 AM",
       "timestamp": 1796972985,
-      "summary": "¿Cuál fue el último Temblor en Chile hoy 11 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 12 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     },
     {
       "id": "internacional-2-El_Pais_Internacional_Aud",
