@@ -1,18 +1,48 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-13",
-  "updated_at": "13 de Diciembre de 2026 a las 12:20 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-13T00:20:15.286965-05:00",
+  "updated_at": "13 de Diciembre de 2026 a las 1:08 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-13T01:08:16.633314-05:00",
   "stats": {
-    "total": 54,
-    "portadas": 0,
+    "total": 56,
+    "portadas": 1,
     "regional": 24,
     "nacional": 8,
-    "internacional": 22
+    "internacional": 23
   },
   "media": [
     {
-      "id": "nacional-1-RPP_Noticias_Javier_Milei",
+      "id": "portada-1-Portada_El_Pais_Espa",
+      "title": "Portada del Día: El País (España / Global)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "El País (España / Global)",
+      "url": "https://elpais.com",
+      "image_url": "https://img.kiosko.net/2026/12/13/es/elpais.750.jpg",
+      "local_image": "images/today/2026-12-13_Portada_El_Pais_Espana_Global.jpg",
+      "date": "2026-12-13",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 13 de Diciembre de 2026",
+      "timestamp": 1797142096,
+      "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 13 de Diciembre de 2026."
+    },
+    {
+      "id": "internacional-1-BBC_Mundo_Nicosia_la_ulti",
+      "title": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1a7a/live/8ba5ef80-da2c-11f1-ab60-69d917fc430c.jpg",
+      "local_image": "images/today/2026-12-13_BBC_Mundo_Nicosia_la_ultima_capital_del_mund.jpg",
+      "date": "Sun, 13 Dec 2026 05:19:41 GMT",
+      "date_formatted": "Hoy • 12:19 AM",
+      "date_full": "13 de Diciembre de 2026, 12:19 AM",
+      "timestamp": 1797139181,
+      "summary": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?"
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Javier_Milei",
       "title": "Javier Milei viaja a EE. UU. para participar en la cumbre del G20 y reencontrarse con Trump",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -27,7 +57,7 @@
       "summary": "Esta será la vigésimo primera visita del presidente argentino a Estados Unidos desde que asumió su mandato en diciembre de 2023."
     },
     {
-      "id": "nacional-2-RPP_Noticias_ONPE_anuncio",
+      "id": "nacional-3-RPP_Noticias_ONPE_anuncio",
       "title": "ONPE anunció que concluyó el procesamiento del 100 % de las actas de la segunda elección regional",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -42,7 +72,7 @@
       "summary": "La institución indicó que han recibido las actas de los lugares más distantes y de aquellos que han tenido vías interrumpidas debido a las consecuencias del fenómeno de El Niño."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Cual_fue_el_",
+      "id": "nacional-1-RPP_Noticias_Cual_fue_el_",
       "title": "Cúal fue el último temblor en México hoy 12 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -117,22 +147,37 @@
       "summary": "España, una de las economías europeas que más crece, no encuentra la fórmula para combatir la pobreza. Las historias de Carlos Andrés, Carmen, Katherine y Ainhoa demuestran que un empleo ya no garantiza tener lo básico c..."
     },
     {
-      "id": "internacional-7-El_Pais_Internacional_Tus",
-      "title": "Tus libros, videojuegos o discos digitales no te pertenecen: la trampa mundial de comprar cultura ‘online’",
+      "id": "internacional-7-El_Pais_Internacional_Pui",
+      "title": "Puig, cuestión de olfato",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "El País Internacional",
-      "url": "https://elpais.com/cultura/2026-12-13/tus-libros-videojuegos-o-discos-digitales-no-te-pertenecen-la-trampa-mundial-de-comprar-cultura-online.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/4RWSMQ4HCRJU3IZM34RNOYKQOA.jpg?auth=e2098e8341ad01451d74d504ba1386244bc08e17adf7e38e5680793f9ee0c445",
-      "local_image": "images/today/2026-12-13_El_Pais_Internacional_Tus_libros_videojuegos_o_discos_di.jpg",
-      "date": "Sun, 13 Dec 2026 04:30:01 GMT",
+      "url": "https://elpais.com/eps/2026-12-13/puig-cuestion-de-olfato.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/P5ORX2ZHZRDL5HRLVX423Y7CNI.JPG?auth=c3500663f25484f1a5ffde0a833f5d6be0af310ae1ed3f5943fbb7a058a87f70",
+      "local_image": "images/today/2026-12-13_El_Pais_Internacional_Puig_cuestion_de_olfato.jpg",
+      "date": "Sun, 13 Dec 2026 04:30:00 GMT",
       "date_formatted": "12 Dic • 11:30 PM",
       "date_full": "12 de Diciembre de 2026, 11:30 PM",
-      "timestamp": 1797136201,
-      "summary": "El lanzamiento de ‘GTA VI’ sin el formato físico pone en evidencia cómo las compañías han ido privando a los usuarios de derechos sobre sus obras favoritas sustituyendo la propiedad por una licencia de uso"
+      "timestamp": 1797136200,
+      "summary": "Nos adentramos en fábricas, estudios, desfiles y oficinas de la empresa de belleza prémium que más ha crecido en el mundo en los últimos cinco años. De Nueva York a París a Barcelona, así se piensan y diseñan los product..."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Poder_Judici",
+      "id": "internacional-8-El_Pais_Internacional_Leo",
+      "title": "Léonie Cassel, hija de Monica Bellucci: sueño de una noche siciliana",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/smoda/moda/2026-12-13/leonie-cassel-hija-de-monica-bellucci-sueno-de-una-noche-siciliana.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/CDBDM5Z4MJDWBFC4UDIWCKVY6A.jpg?auth=5f3ebdc37b43ad323d40159501c7b4489bbbc21bf957022328af2a168d2069f4",
+      "local_image": "images/today/2026-12-13_El_Pais_Internacional_Leonie_Cassel_hija_de_Monica_Bellu.jpg",
+      "date": "Sun, 13 Dec 2026 04:30:00 GMT",
+      "date_formatted": "12 Dic • 11:30 PM",
+      "date_full": "12 de Diciembre de 2026, 11:30 PM",
+      "timestamp": 1797136200,
+      "summary": "La incipiente modelo debutó en el desfile de Alta Moda de Dolce & Gabbana: la sorpresa estaba servida, el mensaje del peso del legado también"
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Poder_Judici",
       "title": "Poder Judicial rechazó prisión preventiva de 18 meses para Pedro Mo, pero la impuso a David Tapullima",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -507,7 +552,7 @@
       "summary": "En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado."
     },
     {
-      "id": "internacional-2-BBC_Mundo_Es_una_catastro",
+      "id": "internacional-3-BBC_Mundo_Es_una_catastro",
       "title": "\"Es una catástrofe\": al menos 11 muertos y más de 1.700 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
       "category": "internacional",
       "category_label": "Internacional",
@@ -642,7 +687,7 @@
       "summary": "Tres hombres fueron detenidos y seis mujeres fueron rescatadas durante un operativo policial contra la presunta trata de personas en el establecimiento"
     },
     {
-      "id": "internacional-1-BBC_Mundo_Es_mas_facil_im",
+      "id": "internacional-2-BBC_Mundo_Es_mas_facil_im",
       "title": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
       "category": "internacional",
       "category_label": "Internacional",
@@ -672,7 +717,7 @@
       "summary": "Una serie de potentes explosiones en una fábrica de explosivos de Serbia dejó al menos 11 personas fallecidas y 1.642 heridas. La emergencia ocurrió en el complejo industrial Prva Iskra-Namenska Proizvodnja, ubicado en B..."
     },
     {
-      "id": "internacional-6-BBC_Mundo_El_sextante_el_",
+      "id": "internacional-7-BBC_Mundo_El_sextante_el_",
       "title": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
       "category": "internacional",
       "category_label": "Internacional",
@@ -687,7 +732,7 @@
       "summary": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas."
     },
     {
-      "id": "internacional-3-BBC_Mundo_Giana_Monami_la",
+      "id": "internacional-6-BBC_Mundo_Giana_Monami_la",
       "title": "Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes",
       "category": "internacional",
       "category_label": "Internacional",
@@ -792,7 +837,7 @@
       "summary": "Torneo regional de ajedrez convocará a 150 participantes en Puno con categorías desde sub-8 hasta libre y premios superiores a S/3 mil"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Esta_psiquiatra",
+      "id": "internacional-8-BBC_Mundo_Esta_psiquiatra",
       "title": "Esta psiquiatra condenada por asesinato escapó de prisión haciéndose pasar por su hija... después desapareció",
       "category": "internacional",
       "category_label": "Internacional",
@@ -805,21 +850,6 @@
       "date_full": "11 de Diciembre de 2026, 8:23 PM",
       "timestamp": 1797038618,
       "summary": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su marido en 2019."
-    },
-    {
-      "id": "internacional-8-BBC_Mundo_El_dia_que_muri",
-      "title": "\"El día que murió la música\": el verdadero significado de \"American Pie\", la críptica canción del fallecido Don McLean",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f426/live/6a305080-f5ab-11f1-b1fa-855fe9a6a465.jpg",
-      "local_image": "images/today/2026-12-13_BBC_Mundo_El_dia_que_murio_la_musica_el_ve.jpg",
-      "date": "Fri, 11 Dec 2026 21:28:02 GMT",
-      "date_formatted": "11 Dic • 4:28 PM",
-      "date_full": "11 de Diciembre de 2026, 4:28 PM",
-      "timestamp": 1797024482,
-      "summary": "La letra de la canción desató una intensa especulación, pero McLean reveló sus secretos hace varios años"
     }
   ]
 }
