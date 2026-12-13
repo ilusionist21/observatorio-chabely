@@ -1,8 +1,8 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-13",
-  "updated_at": "13 de Diciembre de 2026 a las 1:08 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-13T01:08:16.633314-05:00",
+  "updated_at": "13 de Diciembre de 2026 a las 2:38 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-13T02:38:54.169992-05:00",
   "stats": {
     "total": 56,
     "portadas": 1,
@@ -23,8 +23,53 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797142096,
+      "timestamp": 1797147534,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 13 de Diciembre de 2026."
+    },
+    {
+      "id": "internacional-3-BBC_Mundo_Es_una_catastro",
+      "title": "\"Es una catástrofe\": al menos 11 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4c8f/live/e6dbfed0-f606-11f1-a177-cdd300155b36.png",
+      "local_image": "images/today/2026-12-13_BBC_Mundo_Es_una_catastrofe_al_menos_11_mu.jpg",
+      "date": "Sun, 13 Dec 2026 07:11:28 GMT",
+      "date_formatted": "Hoy • 2:11 AM",
+      "date_full": "13 de Diciembre de 2026, 2:11 AM",
+      "timestamp": 1797145888,
+      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES PUNO: 13/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-puno-13-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-11-scaled.jpg",
+      "local_image": "images/today/2026-12-13_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_13_12_26.jpg",
+      "date": "2026-12-13T01:33:29",
+      "date_formatted": "Hoy • 1:33 AM",
+      "date_full": "13 de Diciembre de 2026, 1:33 AM",
+      "timestamp": 1797143609,
+      "summary": "DIARIO LOS ANDES PUNO: 13/12/26"
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES AREQUIPA: 13/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-arequipa-13-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-11-scaled.jpg",
+      "local_image": "images/today/2026-12-13_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_13_12_26.jpg",
+      "date": "2026-12-13T01:33:15",
+      "date_formatted": "Hoy • 1:33 AM",
+      "date_full": "13 de Diciembre de 2026, 1:33 AM",
+      "timestamp": 1797143595,
+      "summary": "DIARIO LOS ANDES AREQUIPA: 13/12/26"
     },
     {
       "id": "internacional-1-BBC_Mundo_Nicosia_la_ulti",
@@ -73,7 +118,7 @@
     },
     {
       "id": "nacional-1-RPP_Noticias_Cual_fue_el_",
-      "title": "Cúal fue el último temblor en México hoy 12 de diciembre según SSN",
+      "title": "Cúal fue el último temblor en México hoy 13 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
@@ -84,7 +129,7 @@
       "date_formatted": "12 Dic • 11:45 PM",
       "date_full": "12 de Diciembre de 2026, 11:45 PM",
       "timestamp": 1797137135,
-      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 12 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 13 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     },
     {
       "id": "internacional-1-El_Pais_Internacional_El_",
@@ -198,8 +243,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/JKXRWIGY45JNNAB2AFTAHO5RMY.jpg?auth=4eaf87343799ca593b54eef396c69caeb0e395524a2232a39e2484d8d487b4f1",
-      "local_image": "images/today/2026-12-13_El_Pais_Internacional_Trump_sobre_una_posible_accion_mili.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1248950_061852_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1248950_061852_video_1800.mp4",
       "date": "Sun, 13 Dec 2026 03:14:13 GMT",
       "date_formatted": "12 Dic • 10:14 PM",
       "date_full": "12 de Diciembre de 2026, 10:14 PM",
@@ -243,8 +288,8 @@
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/BWW73QUUM5FGLGCVTCACNHNPO4.jpg?auth=87aaaecb7777fc5eb9b67a91410009249af763160bebb19dcb9fd2f694598c9e",
-      "local_image": "images/today/2026-12-13_El_Pais_Internacional_Diaz-Canel_ante_el_plan_de_interven.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1248951_062732_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1248951_062732_video_1800.mp4",
       "date": "Sun, 13 Dec 2026 02:48:06 GMT",
       "date_formatted": "12 Dic • 9:48 PM",
       "date_full": "12 de Diciembre de 2026, 9:48 PM",
@@ -552,21 +597,6 @@
       "summary": "En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado."
     },
     {
-      "id": "internacional-3-BBC_Mundo_Es_una_catastro",
-      "title": "\"Es una catástrofe\": al menos 11 muertos y más de 1.700 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4c8f/live/e6dbfed0-f606-11f1-a177-cdd300155b36.png",
-      "local_image": "images/today/2026-12-13_BBC_Mundo_Es_una_catastrofe_al_menos_11_mu.jpg",
-      "date": "Sat, 12 Dec 2026 18:52:58 GMT",
-      "date_formatted": "12 Dic • 1:52 PM",
-      "date_full": "12 de Diciembre de 2026, 1:52 PM",
-      "timestamp": 1797101578,
-      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
-    },
-    {
       "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Arequipa alcanza índice de radiación UV de 15, considerado extremadamente alto",
       "category": "regional",
@@ -582,7 +612,7 @@
       "summary": "Arequipa registró un Índice Ultravioleta (IUV) de 15 este sábado 12 de diciembre, entre las 11:00 a. m. y las 12:00 p."
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Esc",
+      "id": "regional-3-Diario_Los_Andes_Puno_Esc",
       "title": "Escolar de 11 años termina en UCI con grave lesión renal tras caer durante un juego en colegio de Yura",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -597,7 +627,7 @@
       "summary": "Los médicos de EsSalud operaron de emergencia al menor y evalúan la evolución de sus riñones para descartar la necesidad de un futuro trasplante. Estudiante ingresó a Cuidados Intensivos tras sufrir un fuerte golpe en el..."
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Cho",
+      "id": "regional-4-Diario_Los_Andes_Puno_Cho",
       "title": "Choque múltiple en el Cercado de Arequipa deja tres heridos y daños materiales",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -612,7 +642,7 @@
       "summary": "Una miniván perdió el control en la intersección de las calles Jerusalén y San José e impactó contra dos unidades estacionadas. Vehículo de transporte impacta contra dos unidades frente a local comercial Tres personas re..."
     },
     {
-      "id": "regional-3-Diario_Los_Andes_Puno_Vio",
+      "id": "regional-5-Diario_Los_Andes_Puno_Vio",
       "title": "Violento choque en Cayma parte un taxi en tres y deja a su conductor fallecido",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -627,7 +657,7 @@
       "summary": "Una camioneta a excesiva velocidad impactó contra un vehículo de servicio público en la avenida Charcani; la Policía detuvo al chofer sospechoso de conducir ebrio. Exceso de velocidad provoca fatal colisión en la parte a..."
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_Are",
+      "id": "regional-6-Diario_Los_Andes_Puno_Are",
       "title": "Arequipa: Bonito baja a S/13 el kilo tras alcanzar los S/20 en mercados",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -642,7 +672,7 @@
       "summary": "El precio del bonito registró una reducción en los puestos de venta de pescado de Arequipa. Luego de alcanzar entre S/18 y S/20 por kilogramo durante la semana anterior, actualmente se comercializa a S/13. Así lo informó..."
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_Min",
+      "id": "regional-7-Diario_Los_Andes_Puno_Min",
       "title": "Mineros informales radicalizan bloqueos en la Panamericana Sur y dejan pasajeros varados por más de 12 horas",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +687,7 @@
       "summary": "Los manifestantes mantienen cerrado el puente de Ocoña desde la noche del viernes y retoman piquetes en Chala y La Joya. Bloqueo continuo en el puente de Ocoña obliga a viajeros a caminar para hacer transbordos La protes..."
     },
     {
-      "id": "regional-6-Diario_Los_Andes_Puno_Jov",
+      "id": "regional-8-Diario_Los_Andes_Puno_Jov",
       "title": "Joven persigue y retiene a presunto ladrón de celular en avenida Independencia de Arequipa",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -700,21 +730,6 @@
       "date_full": "12 de Diciembre de 2026, 11:21 AM",
       "timestamp": 1797092495,
       "summary": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que ..."
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_Exp",
-      "title": "Explosión en fábrica de explosivos en Serbia deja 11 muertos y 1.642 heridos",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/explosion-en-fabrica-de-explosivos-en-serbia-deja-11-muertos-y-1-642-heridos/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-77.jpg",
-      "local_image": "images/today/2026-12-13_Diario_Los_Andes_Puno_Explosion_en_fabrica_de_explosivos.jpg",
-      "date": "2026-12-12T11:03:50",
-      "date_formatted": "12 Dic • 11:03 AM",
-      "date_full": "12 de Diciembre de 2026, 11:03 AM",
-      "timestamp": 1797091430,
-      "summary": "Una serie de potentes explosiones en una fábrica de explosivos de Serbia dejó al menos 11 personas fallecidas y 1.642 heridas. La emergencia ocurrió en el complejo industrial Prva Iskra-Namenska Proizvodnja, ubicado en B..."
     },
     {
       "id": "internacional-7-BBC_Mundo_El_sextante_el_",
@@ -760,21 +775,6 @@
       "date_full": "12 de Diciembre de 2026, 4:00 AM",
       "timestamp": 1797066045,
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES PUNO: 12/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-puno-12-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-10-scaled.jpg",
-      "local_image": "images/today/2026-12-13_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_12_12_26.jpg",
-      "date": "2026-12-12T01:07:59",
-      "date_formatted": "12 Dic • 1:07 AM",
-      "date_full": "12 de Diciembre de 2026, 1:07 AM",
-      "timestamp": 1797055679,
-      "summary": "DIARIO LOS ANDES PUNO: 12/12/26"
     },
     {
       "id": "regional-5-Pachamama_Radio_Puno_Rola",
