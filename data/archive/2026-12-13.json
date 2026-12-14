@@ -1,12 +1,12 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-13",
-  "updated_at": "13 de Diciembre de 2026 a las 10:04 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-13T22:04:36.496235-05:00",
+  "updated_at": "13 de Diciembre de 2026 a las 11:31 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-13T23:31:30.742641-05:00",
   "stats": {
-    "total": 53,
+    "total": 50,
     "portadas": 5,
-    "regional": 17,
+    "regional": 14,
     "nacional": 9,
     "internacional": 22
   },
@@ -23,7 +23,7 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797217476,
+      "timestamp": 1797222690,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 13 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797217476,
+      "timestamp": 1797222690,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 13 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797217476,
+      "timestamp": 1797222690,
       "summary": "Primera plana y portada oficial del diario La Razón (Perú) correspondiente al 13 de Diciembre de 2026."
     },
     {
@@ -68,7 +68,7 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797217476,
+      "timestamp": 1797222690,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 13 de Diciembre de 2026."
     },
     {
@@ -83,11 +83,101 @@
       "date": "2026-12-13",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 13 de Diciembre de 2026",
-      "timestamp": 1797217476,
+      "timestamp": 1797222690,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 13 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Al_menos_39_",
+      "id": "nacional-1-RPP_Noticias_Suheyn_Cipri",
+      "title": "Suheyn Cipriani es elegida Miss Perú 2027",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/farandula/suheyn-cipriani-es-elegida-miss-peru-2027-noticia-1722678",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/420142_1939257.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Suheyn_Cipriani_es_elegida_Miss_Per.jpg",
+      "date": "Sun, 13 Dec 2026 23:03:41 -0500",
+      "date_formatted": "Hoy • 11:03 PM",
+      "date_full": "13 de Diciembre de 2026, 11:03 PM",
+      "timestamp": 1797221021,
+      "summary": "La modelo de 30 años se conviertió en la sucesora de Luren Márquez en el evento realizado este domingo en el Teatro Municipal del Callao."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_Sem",
+      "title": "Semanario Los Andes 14/12/2026",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/semanario-los-andes-14-12-2026/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PORTADA-1-scaled.jpg",
+      "local_image": "images/today/2026-12-13_Diario_Los_Andes_Puno_Semanario_Los_Andes_14_12_2026.jpg",
+      "date": "2026-12-13T22:59:37",
+      "date_formatted": "Hoy • 10:59 PM",
+      "date_full": "13 de Diciembre de 2026, 10:59 PM",
+      "timestamp": 1797220777,
+      "summary": "Semanario Los Andes 14/12/2026"
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Piura_Equipo",
+      "title": "Piura: Equipos de rescate recuperan cuerpo de adulta mayor sepultada por huaico en el caserío de Sapillica",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/piura/piura-equipos-de-rescate-recuperan-cuerpo-de-adulta-mayor-sepultada-por-huaico-en-el-caserio-de-sapillica-noticia-1722670",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/535453_1939244.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Piura_Equipos_de_rescate_recuperan.jpg",
+      "date": "Sun, 13 Dec 2026 22:38:53 -0500",
+      "date_formatted": "Hoy • 10:38 PM",
+      "date_full": "13 de Diciembre de 2026, 10:38 PM",
+      "timestamp": 1797219533,
+      "summary": "Los encargados de esta tarea laboraron por tres días para recuperar el cadáver. Participaron rescatistas de Piura, policías y ronderos de la zona."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Ancash_subof",
+      "title": "Áncash: suboficial de la PNP falleció en accidente en la Panamericana Norte",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/ancash-suboficial-de-la-pnp-fallecio-en-accidente-en-la-panamericana-norte-noticia-1722669",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/294129_1939238.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Ancash_suboficial_de_la_PNP_fallec.jpg",
+      "date": "Sun, 13 Dec 2026 22:03:47 -0500",
+      "date_formatted": "Hoy • 10:03 PM",
+      "date_full": "13 de Diciembre de 2026, 10:03 PM",
+      "timestamp": 1797217427,
+      "summary": "El agente policial se movilizaba en una motocicleta cuando se produjo el accidente. Los efectivos quedaron a cargo de las diligencias para esclarecer las circunstancias del hecho."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Tiroteo_entr",
+      "title": "Tiroteo entre presuntos barristas dejó cinco heridos de bala en Los Olivos: PNP intensifica búsqueda de responsables",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/policiales/tiroteo-en-los-olivos-deja-cinco-heridos-en-la-av-angelica-gamarra-noticia-1722672",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/505750_1939247.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Tiroteo_entre_presuntos_barristas_d.jpg",
+      "date": "Sun, 13 Dec 2026 22:02:45 -0500",
+      "date_formatted": "Hoy • 10:02 PM",
+      "date_full": "13 de Diciembre de 2026, 10:02 PM",
+      "timestamp": 1797217365,
+      "summary": "El ataque ocurrió alrededor de las 13:30 horas de este domingo, cuando sujetos en motocicleta dispararon contra un grupo de personas en la avenida Angélica Gamarra."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Pablo_Guede_",
+      "title": "Pablo Guede firme en Alianza Lima: \"¿Mi futuro? Estoy muy contento, y yo quiero continuar\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-pablo-guede-firme-en-alianza-mi-futuro-estoy-muy-contento-y-yo-quiero-continuar-noticia-1722668",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/434543_1939239.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Pablo_Guede_firme_en_Alianza_Lima.jpg",
+      "date": "Sun, 13 Dec 2026 22:01:37 -0500",
+      "date_formatted": "Hoy • 10:01 PM",
+      "date_full": "13 de Diciembre de 2026, 10:01 PM",
+      "timestamp": 1797217297,
+      "summary": "Pablo Guede destacó la jerarquía de Paolo Guerrero en la interna del campeón de la Liga 1 2026."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Al_menos_39_",
       "title": "Al menos 39 muertos y 66 heridos provoca sismo de magnitud 5,8 en el noroeste de China",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -100,21 +190,6 @@
       "date_full": "13 de Diciembre de 2026, 9:45 PM",
       "timestamp": 1797216313,
       "summary": "El temblor también provocó derrumbes de viviendas y dejó personas atrapadas bajo los escombros, mientras los equipos de rescate trabajan en las zonas afectadas."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_Entre_hombro",
-      "title": "¡Entre hombros! Paolo Guerrero fue alzado por sus compañeros tras consagrarse campeón de la Liga1",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/ver-celebracion-paolo-guerrero-tras-consagrarse-campeon-de-la-liga-1-video-tras-victoria-en-penales-ante-universitario-noticia-1722656",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/522552_1939218.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_Entre_hombros_Paolo_Guerrero_fue.jpg",
-      "date": "Sun, 13 Dec 2026 21:00:59 -0500",
-      "date_formatted": "Hoy • 9:00 PM",
-      "date_full": "13 de Diciembre de 2026, 9:00 PM",
-      "timestamp": 1797213659,
-      "summary": "Paolo Guerrero fue alzado entre hombros por sus compañeros de Alianza Lima tras el título nacional."
     },
     {
       "id": "internacional-1-France_24_en_Espanol_En_H",
@@ -132,34 +207,19 @@
       "summary": "Miles de personas fueron desplazadas del distrito de Carrefour, en el suroeste de la capital Puerto Príncipe el fin de semana del 12 y el 13 de diciembre, por los enfrentamientos entre las fuerzas de seguridad haitianas,..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Fiesta_en_el",
+      "id": "nacional-9-RPP_Noticias_Fiesta_en_el",
       "title": "¡Fiesta en el Matute! Alianza Lima levantó el trofeo de campeón de la Liga 1 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
       "url": "https://rpp.pe/futbol/descentralizado/alianza-campeon-asi-fue-la-emotiva-celebracion-con-la-copa-de-la-liga-1-2026-noticia-1722664",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/434043_1939224.jpg?imgdimension=look",
+      "image_url": "https://f.rpp-noticias.io/2026/12/13/140114_1939250.jpg?imgdimension=look",
       "local_image": "images/today/2026-12-13_RPP_Noticias_Fiesta_en_el_Matute_Alianza_Lima.jpg",
       "date": "Sun, 13 Dec 2026 20:52:33 -0500",
       "date_formatted": "Hoy • 8:52 PM",
       "date_full": "13 de Diciembre de 2026, 8:52 PM",
       "timestamp": 1797213153,
       "summary": "El plantel de Alianza Lima celebró a lo grande tras derrotar por penales a Universitario de Deportes."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Renzo_Garces",
-      "title": "Renzo Garcés admitió haber estado \"muy nervioso\" antes de patear el penal que hizo campeón a Alianza Lima",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-renzo-garces-renzo-garces-admite-haber-estado-muy-nervioso-antes-de-patear-el-penal-decisivo-noticia-1722663",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/334233_1939226.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_Renzo_Garces_admitio_haber_estado.jpg",
-      "date": "Sun, 13 Dec 2026 20:50:57 -0500",
-      "date_formatted": "Hoy • 8:50 PM",
-      "date_full": "13 de Diciembre de 2026, 8:50 PM",
-      "timestamp": 1797213057,
-      "summary": "El capitán blanquiazul mencionó que, a pesar de la sensación previa al penal, confiaba en la convicción de que estaba siendo acompañado por Jesús."
     },
     {
       "id": "internacional-1-BBC_Mundo_500_aplicacione",
@@ -235,36 +295,6 @@
       "date_full": "13 de Diciembre de 2026, 8:31 PM",
       "timestamp": 1797211903,
       "summary": "Miembros de Hezbolá que sobrevivieron a los ataques con buscapersonas perpetrados por Israel en 2024 comparten sus historias en un teatro de Beirut. La obra, titulada 'Regardless', combina el drama con la comedia negra y..."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_Las_lagrimas",
-      "title": "Las lágrimas del campeón: el penal de Renzo Garcés que le dio el título a Alianza Lima [VIDEO]",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/ver-penal-renzo-garces-para-el-titulo-de-alianza-lima-en-matute-video-5-4-para-derrotar-a-universitario-noticia-1722655",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/204120_1939225.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_Las_lagrimas_del_campeon_el_penal.jpg",
-      "date": "Sun, 13 Dec 2026 20:00:53 -0500",
-      "date_formatted": "Hoy • 8:00 PM",
-      "date_full": "13 de Diciembre de 2026, 8:00 PM",
-      "timestamp": 1797210053,
-      "summary": "Renzo Garcés anotó el gol de penal que le dio el título a Alianza Lima."
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_Campeon_en_M",
-      "title": "¡Campeón en Matute!: Tras dramática definición por penales, Alianza Lima se llevó el título de la Liga1 ante Universitario",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-alianza-lima-en-vivo-l1-max-como-ver-desde-celular-online-tv-gratis-final-vuelta-liga1-2026-en-matute-partidos-de-hoy-noticia-1722424",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/090109_1939229.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_Campeon_en_Matute_Tras_dramatica.jpg",
-      "date": "Sun, 13 Dec 2026 19:30:43 -0500",
-      "date_formatted": "Hoy • 7:30 PM",
-      "date_full": "13 de Diciembre de 2026, 7:30 PM",
-      "timestamp": 1797208243,
-      "summary": "Alianza Lima evitó el tetracampeonato de Universitario de Deportes y se llevó el título nacional de la temporada 2026."
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
@@ -597,22 +627,22 @@
       "summary": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\"."
     },
     {
-      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
-      "title": "SENAMHI: Pronóstico del clima hoy domingo 13 de diciembre 2026",
+      "id": "nacional-2-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 13 de diciembre: Epicentro del sismo según CSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-13-de-diciembre-2026-noticia-1722545",
-      "image_url": "https://f.rpp-noticias.io/2025/12/03/143814_1818093.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_SENAMHI_Pronostico_del_clima_hoy_d.jpg",
-      "date": "Sun, 13 Dec 2026 04:00:45 -0500",
-      "date_formatted": "Hoy • 4:00 AM",
-      "date_full": "13 de Diciembre de 2026, 4:00 AM",
-      "timestamp": 1797152445,
-      "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-13-de-diciembre-epicentro-del-sismo-segun-csn-live-3759",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-13_RPP_Noticias_Temblor_en_Chile_hoy_13_de_diciembr.jpg",
+      "date": "Sun, 13 Dec 2026 05:09:45 -0500",
+      "date_formatted": "Hoy • 5:09 AM",
+      "date_full": "13 de Diciembre de 2026, 5:09 AM",
+      "timestamp": 1797156585,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 13 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_DIA",
+      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
       "title": "DIARIO LOS ANDES PUNO: 13/12/26",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -627,7 +657,7 @@
       "summary": "DIARIO LOS ANDES PUNO: 13/12/26"
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
+      "id": "regional-3-Diario_Los_Andes_Puno_DIA",
       "title": "DIARIO LOS ANDES AREQUIPA: 13/12/26",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +687,7 @@
       "summary": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Cual_fue_el_",
+      "id": "nacional-3-RPP_Noticias_Cual_fue_el_",
       "title": "Cúal fue el último temblor en México hoy 13 de diciembre según SSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -685,21 +715,6 @@
       "date_full": "12 de Diciembre de 2026, 8:12 PM",
       "timestamp": 1797124358,
       "summary": "River Plate se consagró campeón del Torneo Clausura 2026 del fútbol argentino tras vencer por penales a Rosario Central, luego de igualar"
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Temblor_en_P",
-      "title": "Temblor en Perú, hoy 13 de diciembre: magnitud y epicentro del sismo según IGP",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-12-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3757",
-      "image_url": "https://f.rpp-noticias.io/2024/11/04/372237_1665153.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-13_RPP_Noticias_Temblor_en_Peru_hoy_13_de_diciembr.jpg",
-      "date": "Sat, 12 Dec 2026 19:21:58 -0500",
-      "date_formatted": "12 Dic • 7:21 PM",
-      "date_full": "12 de Diciembre de 2026, 7:21 PM",
-      "timestamp": 1797121318,
-      "summary": "Actualización EN VIVO del último sismo en Perú hoy, domingo 13 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP"
     },
     {
       "id": "regional-6-Diario_Sin_Fronteras_Puno",
@@ -745,66 +760,6 @@
       "date_full": "12 de Diciembre de 2026, 5:03 PM",
       "timestamp": 1797112985,
       "summary": "La presidenta Keiko Fujimori señaló que las diferencias partidarias deben quedar de lado cuando se trata de impulsar obras en beneficio de"
-    },
-    {
-      "id": "regional-4-Pachamama_Radio_Puno_Fami",
-      "title": "Familia exige justicia tras muerte de escolar de 15 años a manos de su compañero",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/familia-exige-justicia-tras-muerte-de-escolar-de-15-anos-a-manos-de-su-companero/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/12-12-Familia-exige-justicia-tras-muerte-de-escolar-a-manos-de-su-companero.avif",
-      "local_image": "images/today/2026-12-13_Pachamama_Radio_Puno_Familia_exige_justicia_tras_muerte.jpg",
-      "date": "2026-12-12T15:28:39",
-      "date_formatted": "12 Dic • 3:28 PM",
-      "date_full": "12 de Diciembre de 2026, 3:28 PM",
-      "timestamp": 1797107319,
-      "summary": "La muerte de A. J. Q. G., un escolar de 15 años, ha generado conmoción en Ayacucho. El adolescente falleció tras resultar gravemente herido durante un enfrentamiento ocurrido la noche…"
-    },
-    {
-      "id": "regional-5-Pachamama_Radio_Puno_Infl",
-      "title": "Inflación en Huancayo subió 0,92 % en noviembre por alza de alimentos y gas doméstico, según INEI",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/inflacion-en-huancayo-subio-092-en-noviembre-por-alza-de-alimentos-y-gas-domestico-segun-inei/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/inflacion2.avif",
-      "local_image": "images/today/2026-12-13_Pachamama_Radio_Puno_Inflacion_en_Huancayo_subio_0_92.jpg",
-      "date": "2026-12-12T15:24:58",
-      "date_formatted": "12 Dic • 3:24 PM",
-      "date_full": "12 de Diciembre de 2026, 3:24 PM",
-      "timestamp": 1797107098,
-      "summary": "El costo de vida en Huancayo volvió a subir. Los precios al consumidor registraron un incremento de 0,92 % durante noviembre de 2026, con fuertes alzas en productos de primera…"
-    },
-    {
-      "id": "regional-6-Pachamama_Radio_Puno_Las_",
-      "title": "Las mujeres indígenas alzamos nuestra voz para decidir sobre nuestro futuro",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/las-mujeres-indigenas-alzamos-nuestra-voz-para-decidir-sobre-nuestro-futuro/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/cusco-post-2026-12-12.avif",
-      "local_image": "images/today/2026-12-13_Pachamama_Radio_Puno_Las_mujeres_indigenas_alzamos_nuest.jpg",
-      "date": "2026-12-12T15:22:30",
-      "date_formatted": "12 Dic • 3:22 PM",
-      "date_full": "12 de Diciembre de 2026, 3:22 PM",
-      "timestamp": 1797106950,
-      "summary": "Durante muchos años, las voces y necesidades de las mujeres asháninkas han sido poco escuchadas y tomadas en cuenta. Muchas veces, otros hablan por nosotras, deciden qué necesitamos y qué…"
-    },
-    {
-      "id": "regional-7-Pachamama_Radio_Puno_Les_",
-      "title": "Les cantó sus verdades antes de irse: Salas Arenas liquida narrativa de fraude: los comparó con nazis",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/les-canto-sus-verdades-antes-de-irse-salas-arenas-liquida-narrativa-de-fraude-los-comparo-con-nazis/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Jorge-Salas-Arenas.avif",
-      "local_image": "images/today/2026-12-13_Pachamama_Radio_Puno_Les_canto_sus_verdades_antes_de_irs.jpg",
-      "date": "2026-12-12T15:01:00",
-      "date_formatted": "12 Dic • 3:01 PM",
-      "date_full": "12 de Diciembre de 2026, 3:01 PM",
-      "timestamp": 1797105660,
-      "summary": "NO SE QUEDÓ CALLADO | Jorge Luis Salas Arenas se despidió de la carrera judicial tras cumplir el límite de edad. Durante la ceremonia de reconocimiento, el expresidente del Jurado…"
     }
   ]
 }
