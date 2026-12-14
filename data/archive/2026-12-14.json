@@ -1,18 +1,33 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-14",
-  "updated_at": "14 de Diciembre de 2026 a las 12:57 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-14T00:57:21.406366-05:00",
+  "updated_at": "14 de Diciembre de 2026 a las 3:04 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-14T03:04:20.764147-05:00",
   "stats": {
-    "total": 47,
-    "portadas": 1,
-    "regional": 14,
+    "total": 42,
+    "portadas": 2,
+    "regional": 8,
     "nacional": 10,
     "internacional": 22
   },
   "media": [
     {
-      "id": "portada-1-Portada_El_Pais_Espa",
+      "id": "portada-1-Portada_La_Republica",
+      "title": "Portada del Día: La República (Perú)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "La República (Perú)",
+      "url": "https://larepublica.pe",
+      "image_url": "https://img.kiosko.net/2026/12/14/pe/pe_republica.750.jpg",
+      "local_image": "images/today/2026-12-14_Portada_La_Republica_Peru.jpg",
+      "date": "2026-12-14",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 14 de Diciembre de 2026",
+      "timestamp": 1797235460,
+      "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 14 de Diciembre de 2026."
+    },
+    {
+      "id": "portada-2-Portada_El_Pais_Espa",
       "title": "Portada del Día: El País (España / Global)",
       "category": "portadas",
       "category_label": "Portadas de Diarios",
@@ -23,11 +38,11 @@
       "date": "2026-12-14",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 14 de Diciembre de 2026",
-      "timestamp": 1797227841,
+      "timestamp": 1797235460,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 14 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Iran_dice_ha",
+      "id": "nacional-3-RPP_Noticias_Iran_dice_ha",
       "title": "Irán dice haber destruido un centro de mando de Estados Unidos en un ataque contra Kuwait",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -42,7 +57,7 @@
       "summary": "En una ofensiva con misiles y drones, la Guardia Revolucionaria de Irán señaló que destruyó una instalación estadounidense descrita como un \"centro de comunicaciones destinado al control por radio de drones\", ubicado en ..."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Paolo_Guerre",
+      "id": "nacional-4-RPP_Noticias_Paolo_Guerre",
       "title": "¿Paolo Guerrero piensa retirarse? Esto dijo tras salir campeón con Alianza Lima en Liga 1 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -57,7 +72,7 @@
       "summary": "Paolo Guerrero se mostró feliz tras conseguir el primer título con Alianza Lima al superar por penales a Universitario."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Gobierno_Reg",
+      "id": "nacional-5-RPP_Noticias_Gobierno_Reg",
       "title": "Gobierno Regional de Piura otorgó dos obras por S/93.7 millones a consorcios integrados por empresa de vocalista de Corazón Serrano, según reportaje",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -72,7 +87,7 @@
       "summary": "Según el programa Cuarto Poder, el otorgamiento de estas contrataciones directas se realizó a pesar de que la compañía registra inhabilitaciones previas ante el Tribunal de Contrataciones del Estado y carece de experienc..."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Liga_MX_Cruz",
+      "id": "nacional-6-RPP_Noticias_Liga_MX_Cruz",
       "title": "Liga MX: Cruz Azul se consagró campeón en los penales",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -87,7 +102,7 @@
       "summary": "Chivas vs Cruz Azul se enfrentaron por la México - Liga MX. Aquí todos los detalles y resumen del encuentro."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Usuarios_rep",
+      "id": "nacional-7-RPP_Noticias_Usuarios_rep",
       "title": "Usuarios reportan fallas en WhatsApp, Instagram y Facebook en varios países, según Downdetector",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -102,7 +117,7 @@
       "summary": "Los avisos comenzaron la noche de este domingo e incluyen problemas para enviar mensajes, cargar publicaciones e iniciar sesión. Meta aún no emite un pronunciamiento oficial sobre el alcance."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Ministro_de_",
+      "id": "nacional-8-RPP_Noticias_Ministro_de_",
       "title": "Ministro de Salud anuncia compra de un millón 400 mil nuevas vacunas contra el dengue",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -117,7 +132,7 @@
       "summary": "El titular del sector, Luis Dyer, dijo en el dominical Panorama que este lote adicional de vacunas contra el dengue llegaría entre fines de marzo y abril de 2027."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Miss_Peru_20",
+      "id": "nacional-9-RPP_Noticias_Miss_Peru_20",
       "title": "Miss Perú 2027: Suheyn Cipriani hace historia al convertirse en la primera madre en ganar la corona",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,7 +147,7 @@
       "summary": "La modelo fue elegida este domingo como sucesora de Luren Márquez y representará al país en el Miss Universo 2027, que se celebrará en Costa Rica."
     },
     {
-      "id": "nacional-8-RPP_Noticias_Keiko_Fujimo",
+      "id": "nacional-10-RPP_Noticias_Keiko_Fujimo",
       "title": "Keiko Fujimori: revelan que proveedor de Fuerza Popular habría trabajado para la presidenta sin cargo o contrato formal",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -145,21 +160,6 @@
       "date_full": "13 de Diciembre de 2026, 11:49 PM",
       "timestamp": 1797223741,
       "summary": "Según un reportaje de Punto Final, Héctor Flores León estuvo tres meses en Palacio de Gobierno trabajando en la imagen de la mandataria y que incluso la acompañó en el viaje a El Salvador."
-    },
-    {
-      "id": "nacional-10-RPP_Noticias_Partidos_de_",
-      "title": "Partidos de HOY, lunes 14 de diciembre: horarios y canales de TV para ver EN VIVO LaLiga y Premier",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-lunes-14-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-liga-1-y-premier-noticia-1722679",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/294129_1939263.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-14_RPP_Noticias_Partidos_de_HOY_lunes_14_de_diciem.jpg",
-      "date": "Sun, 13 Dec 2026 23:44:47 -0500",
-      "date_formatted": "13 Dic • 11:44 PM",
-      "date_full": "13 de Diciembre de 2026, 11:44 PM",
-      "timestamp": 1797223487,
-      "summary": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY lunes 14 de diciembre del 2026."
     },
     {
       "id": "internacional-1-BBC_Mundo_Aun_era_una_nin",
@@ -192,34 +192,19 @@
       "summary": "Los líderes se reúnen casi dos años después en un ambiente de total desconfianza aunque está previsto pactar los equipos de transición. La Moncloa cree que el PP quiere gobernar antes de la investidura, algo que consider..."
     },
     {
-      "id": "nacional-9-RPP_Noticias_Suheyn_Cipri",
-      "title": "Suheyn Cipriani es elegida como la flamante Miss Perú 2027",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/farandula/suheyn-cipriani-es-elegida-miss-peru-2027-noticia-1722678",
-      "image_url": "https://f.rpp-noticias.io/2026/12/13/420142_1939257.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-14_RPP_Noticias_Suheyn_Cipriani_es_elegida_como_la.jpg",
-      "date": "Sun, 13 Dec 2026 23:03:41 -0500",
-      "date_formatted": "13 Dic • 11:03 PM",
-      "date_full": "13 de Diciembre de 2026, 11:03 PM",
-      "timestamp": 1797221021,
-      "summary": "La modelo de 30 años se conviertió en la sucesora de Luren Márquez en el evento realizado este domingo en el Teatro Municipal del Callao."
-    },
-    {
-      "id": "regional-1-Diario_Los_Andes_Puno_Sem",
-      "title": "Semanario Los Andes 14/12/2026",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/semanario-los-andes-14-12-2026/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PORTADA-1-scaled.jpg",
-      "local_image": "images/today/2026-12-14_Diario_Los_Andes_Puno_Semanario_Los_Andes_14_12_2026.jpg",
-      "date": "2026-12-13T22:59:37",
-      "date_formatted": "13 Dic • 10:59 PM",
-      "date_full": "13 de Diciembre de 2026, 10:59 PM",
-      "timestamp": 1797220777,
-      "summary": "Semanario Los Andes 14/12/2026"
+      "id": "internacional-7-El_Pais_Internacional_Mar",
+      "title": "Maragall, el paciente: un diagnóstico que visibilizó y plantó cara al alzhéimer",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/espana/catalunya/2026-12-14/maragall-el-paciente-el-hombre-que-visibilizo-y-reto-al-alzheimer.html",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1249123_224257_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261213/1249123_224257_video_1800.mp4",
+      "date": "Mon, 14 Dec 2026 04:15:00 GMT",
+      "date_formatted": "13 Dic • 11:15 PM",
+      "date_full": "13 de Diciembre de 2026, 11:15 PM",
+      "timestamp": 1797221700,
+      "summary": "Su compromiso social contra la enfermedad lo llevó a crear un centro de investigación hoy puntero centrado en prevención y detección precoz"
     },
     {
       "id": "internacional-1-France_24_en_Espanol_En_H",
@@ -432,21 +417,6 @@
       "summary": "Maragall quería lanzar un mensaje a los amigos, para que tuviesen en cuenta que, aunque él ya no los conociese, sentiría su presencia"
     },
     {
-      "id": "internacional-7-El_Pais_Internacional_El_",
-      "title": "El alcalde que puso Barcelona en el mapa del mundo",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/espana/catalunya/2026-12-13/el-alcalde-que-puso-barcelona-en-el-mapa-del-mundo.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/JS5KZO76FBICPIXXGRMV4YOV4U.jpg?auth=554d13b11b3fa04ca5cab446c8928ce82c7ec2d77e923fc32ccd00b71c27ae75",
-      "local_image": "images/today/2026-12-14_El_Pais_Internacional_El_alcalde_que_puso_Barcelona_en_el.jpg",
-      "date": "Sun, 13 Dec 2026 21:47:30 GMT",
-      "date_formatted": "13 Dic • 4:47 PM",
-      "date_full": "13 de Diciembre de 2026, 4:47 PM",
-      "timestamp": 1797198450,
-      "summary": "Visionario, intuitivo, valiente y persistente, Maragall transformó la capital catalana y la proyectó dando el mismo valor a la periferia que al centro"
-    },
-    {
       "id": "internacional-1-El_Pais_Internacional_Mue",
       "title": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
       "category": "internacional",
@@ -612,34 +582,19 @@
       "summary": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\"."
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES PUNO: 13/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-puno-13-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-11-scaled.jpg",
-      "local_image": "images/today/2026-12-14_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_13_12_26.jpg",
-      "date": "2026-12-13T01:33:29",
-      "date_formatted": "13 Dic • 1:33 AM",
-      "date_full": "13 de Diciembre de 2026, 1:33 AM",
-      "timestamp": 1797143609,
-      "summary": "DIARIO LOS ANDES PUNO: 13/12/26"
-    },
-    {
-      "id": "regional-3-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES AREQUIPA: 13/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-arequipa-13-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-11-scaled.jpg",
-      "local_image": "images/today/2026-12-14_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_13_12_26.jpg",
-      "date": "2026-12-13T01:33:15",
-      "date_formatted": "13 Dic • 1:33 AM",
-      "date_full": "13 de Diciembre de 2026, 1:33 AM",
-      "timestamp": 1797143595,
-      "summary": "DIARIO LOS ANDES AREQUIPA: 13/12/26"
+      "id": "nacional-1-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 14 de diciembre: Epicentro del sismo según CSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-13-de-diciembre-epicentro-del-sismo-segun-csn-live-3759",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-14_RPP_Noticias_Temblor_en_Chile_hoy_14_de_diciembr.jpg",
+      "date": "Sun, 13 Dec 2026 05:09:45 -0500",
+      "date_formatted": "13 Dic • 5:09 AM",
+      "date_full": "13 de Diciembre de 2026, 5:09 AM",
+      "timestamp": 1797156585,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 14 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     },
     {
       "id": "internacional-3-BBC_Mundo_Nicosia_la_ulti",
@@ -657,6 +612,21 @@
       "summary": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?"
     },
     {
+      "id": "nacional-2-RPP_Noticias_Cual_fue_el_",
+      "title": "Cúal fue el último temblor en México hoy 14 de diciembre según SSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-12-de-diciembre-segun-ssn-live-3758",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/111411_1666676.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-14_RPP_Noticias_Cual_fue_el_ultimo_temblor_en_Mexic.jpg",
+      "date": "Sat, 12 Dec 2026 23:45:35 -0500",
+      "date_formatted": "12 Dic • 11:45 PM",
+      "date_full": "12 de Diciembre de 2026, 11:45 PM",
+      "timestamp": 1797137135,
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 14 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+    },
+    {
       "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "River Plate venció por penales a Rosario Central y es campeón del Torneo Clausura 2026",
       "category": "regional",
@@ -670,51 +640,6 @@
       "date_full": "12 de Diciembre de 2026, 8:12 PM",
       "timestamp": 1797124358,
       "summary": "River Plate se consagró campeón del Torneo Clausura 2026 del fútbol argentino tras vencer por penales a Rosario Central, luego de igualar"
-    },
-    {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
-      "title": "Puno: combi impacta contra cuatro vehículos frente a comisaría de Huáscar",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/12/puno-combi-impacta-contra-cuatro-vehiculos-frente-a-comisaria-de-huascar/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-5.13.06-PM.jpeg",
-      "local_image": "images/today/2026-12-14_Diario_Sin_Fronteras_Puno_Puno_combi_impacta_contra_cuatro_v.jpg",
-      "date": "2026-12-12T17:17:56",
-      "date_formatted": "12 Dic • 5:17 PM",
-      "date_full": "12 de Diciembre de 2026, 5:17 PM",
-      "timestamp": 1797113876,
-      "summary": "Una combi de la empresa Dorado, que llegaba desde Juliaca, protagonizó un accidente de tránsito frente a la comisaría de Huáscar, en"
-    },
-    {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
-      "title": "Corazón Serrano: tres integrantes se ausentan por dengue e influenza",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/12/corazon-serrano-tres-integrantes-se-ausentan-por-dengue-e-influenza/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/corazon.jpg",
-      "local_image": "images/today/2026-12-14_Diario_Sin_Fronteras_Puno_Corazon_Serrano_tres_integrantes_s.jpg",
-      "date": "2026-12-12T17:12:38",
-      "date_formatted": "12 Dic • 5:12 PM",
-      "date_full": "12 de Diciembre de 2026, 5:12 PM",
-      "timestamp": 1797113558,
-      "summary": "La agrupación Corazón Serrano atraviesa una situación complicada por la salud de tres de sus integrantes. Lesly Águila e Irma Guerrero fueron"
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Keiko Fujimori: No hay diferencias políticas cuando se trata de proyectos en beneficio de la población",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/12/keiko-fujimori-no-hay-diferencias-politicas-cuando-se-trata-de-proyectos-en-beneficio-de-la-poblacion/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/keiko.jpg",
-      "local_image": "images/today/2026-12-14_Diario_Sin_Fronteras_Puno_Keiko_Fujimori_No_hay_diferencias.jpg",
-      "date": "2026-12-12T17:03:05",
-      "date_formatted": "12 Dic • 5:03 PM",
-      "date_full": "12 de Diciembre de 2026, 5:03 PM",
-      "timestamp": 1797112985,
-      "summary": "La presidenta Keiko Fujimori señaló que las diferencias partidarias deben quedar de lado cuando se trata de impulsar obras en beneficio de"
     }
   ]
 }
