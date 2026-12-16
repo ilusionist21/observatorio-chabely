@@ -1,16 +1,61 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-16",
-  "updated_at": "16 de Diciembre de 2026 a las 12:29 AM (Hora Perú)",
-  "updated_at_iso": "2026-12-16T00:29:51.398457-05:00",
+  "updated_at": "16 de Diciembre de 2026 a las 1:44 AM (Hora Perú)",
+  "updated_at_iso": "2026-12-16T01:44:42.118386-05:00",
   "stats": {
-    "total": 57,
-    "portadas": 0,
-    "regional": 24,
+    "total": 50,
+    "portadas": 1,
+    "regional": 16,
     "nacional": 9,
     "internacional": 24
   },
   "media": [
+    {
+      "id": "portada-1-Portada_El_Pais_Espa",
+      "title": "Portada del Día: El País (España / Global)",
+      "category": "portadas",
+      "category_label": "Portadas de Diarios",
+      "source": "El País (España / Global)",
+      "url": "https://elpais.com",
+      "image_url": "https://img.kiosko.net/2026/12/16/es/elpais.750.jpg",
+      "local_image": "images/today/2026-12-16_Portada_El_Pais_Espana_Global.jpg",
+      "date": "2026-12-16",
+      "date_formatted": "Hoy • Edición Impresa",
+      "date_full": "Edición del 16 de Diciembre de 2026",
+      "timestamp": 1797403482,
+      "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 16 de Diciembre de 2026."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Suben_a_18_l",
+      "title": "Suben a 18 los muertos en una mina india donde decenas siguen atrapados tras 63 horas",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/suben-a-18-los-muertos-en-una-mina-india-donde-decenas-siguen-atrapados-tras-63-horas-noticia-1722996",
+      "image_url": "https://f.rpp-noticias.io/2026/12/16/403640_1939925.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-16_RPP_Noticias_Suben_a_18_los_muertos_en_una_mina.jpg",
+      "date": "Wed, 16 Dec 2026 00:34:53 -0500",
+      "date_formatted": "Hoy • 12:34 AM",
+      "date_full": "16 de Diciembre de 2026, 12:34 AM",
+      "timestamp": 1797399293,
+      "summary": "El domingo se registró una explosión en los niveles profundos de la mina subterránea Chinakuri n.º 3, en Bengala Occidental, donde las primeras investigaciones apuntan a que una acumulación de gas metano desencadenó la d..."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Trump_pacta_",
+      "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
+      "image_url": "https://f.rpp-noticias.io/2026/12/16/273327_1939924.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-16_RPP_Noticias_Trump_pacta_con_Xi_cooperar_en_chip.jpg",
+      "date": "Wed, 16 Dec 2026 00:32:18 -0500",
+      "date_formatted": "Hoy • 12:32 AM",
+      "date_full": "16 de Diciembre de 2026, 12:32 AM",
+      "timestamp": 1797399138,
+      "summary": "El acuerdo sobre semiconductores llega tras varias semanas de tensiones a raíz del escándalo del consejero delegado de Nvidia, Jensen Huang, quien habría mantenido una relación extramatrimonial con una empresaria china s..."
+    },
     {
       "id": "internacional-1-BBC_Mundo_Mi_mayor_miedo_",
       "title": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
@@ -42,7 +87,7 @@
       "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 15 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Cusco_intern",
+      "id": "nacional-4-RPP_Noticias_Cusco_intern",
       "title": "Cusco: interno falleció tras ser atacado con arma blanca en el penal de Qenqoro",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -57,7 +102,7 @@
       "summary": "Según los reportes preliminares, cinco internos atacaron a otros dos reclusos, entre ellos la víctima y su hermano, quien también habría resultado herido."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Partidos_de_",
+      "id": "nacional-5-RPP_Noticias_Partidos_de_",
       "title": "Partidos de HOY, miércoles 16 de diciembre: horarios y canales de TV para ver EN VIVO Copa del Rey y Copa Italia",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -147,7 +192,7 @@
       "summary": "El exministro del Interior no fue un dirigente más: siempre estuvo cerca del expresidente pese a quedar manchado por varias operaciones"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Luz_Pacheco_",
+      "id": "nacional-6-RPP_Noticias_Luz_Pacheco_",
       "title": "Luz Pacheco sobre rol de la PNP y Fiscalía en investigación preliminar: \"El Ministerio Público es el que dirige siempre\"",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -162,7 +207,7 @@
       "summary": "La magistrada del Tribunal Constitucional afirmó en Prueba de fuego de RPP que el fallo sobre la Ley 32130 ratifica la conducción jurídica fiscal."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Muere_un_pal",
+      "id": "nacional-8-RPP_Noticias_Muere_un_pal",
       "title": "Muere un palestino tras recibir una paliza a manos de soldados israelíes, según Ministerio de Sanidad",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -192,7 +237,7 @@
       "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Congreso_amp",
+      "id": "nacional-9-RPP_Noticias_Congreso_amp",
       "title": "Congreso amplía primera legislatura ordinaria hasta el 21 de diciembre para ver informes de la Comisión de Ética",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -205,21 +250,6 @@
       "date_full": "15 de Diciembre de 2026, 10:25 PM",
       "timestamp": 1797391515,
       "summary": "La ampliación regirá del 16 al 21 de diciembre y el pleno de la Cámara de Diputados verá como único tema en agenda los informes finales aprobados por Ética."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Deportivo_Wa",
-      "title": "Deportivo Wanka vs Géminis en vivo: ¿a qué hora juegan y dónde ver la fecha 9 de la fase 1 de la Liga Peruana de Vóley 2026?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/voley/mas-voley/deportivo-wanka-vs-geminis-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-9-fase-1-de-la-liga-peruana-de-voley-2026-via-latina-partidos-de-hoy-noticia-1722986",
-      "image_url": "https://f.rpp-noticias.io/2026/12/15/015901_1939913.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-16_RPP_Noticias_Deportivo_Wanka_vs_Geminis_en_vivo.jpg",
-      "date": "Tue, 15 Dec 2026 22:21:48 -0500",
-      "date_formatted": "15 Dic • 10:21 PM",
-      "date_full": "15 de Diciembre de 2026, 10:21 PM",
-      "timestamp": 1797391308,
-      "summary": "Deportivo Wanka vs Géminis EN VIVO: sigue la transmisión del partido por la fecha 9 de la Liga Peruana de Vóley."
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
@@ -265,21 +295,6 @@
       "date_full": "15 de Diciembre de 2026, 10:08 PM",
       "timestamp": 1797390525,
       "summary": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_La_Libertad_",
-      "title": "La Libertad: un sismo de magnitud 4.7 sacudió Pacasmayo esta noche",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/la-libertad-un-sismo-de-magnitud-47-sacudio-pacasmayo-noticia-1722987",
-      "image_url": "https://f.rpp-noticias.io/2026/12/15/440444_1939914.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-16_RPP_Noticias_La_Libertad_un_sismo_de_magnitud_4.jpg",
-      "date": "Tue, 15 Dec 2026 22:06:40 -0500",
-      "date_formatted": "15 Dic • 10:06 PM",
-      "date_full": "15 de Diciembre de 2026, 10:06 PM",
-      "timestamp": 1797390400,
-      "summary": "El foco del sismo se localizó a 206 kilómetros al suroeste del distrito de San Pedro de Lloc, con una profundidad de 27 kilómetros."
     },
     {
       "id": "regional-2-Diario_Sin_Fronteras_Puno",
@@ -687,96 +702,6 @@
       "summary": "La sentencia de la Audiencia Nacional no es firme y solo el riesgo de fuga justificaría el ingreso inmediato en prisión provisional de los condenados"
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Det",
-      "title": "Detectan perjuicio de S/ 1.2 millones por bonificaciones en la Municipalidad de San Román",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/detectan-perjuicio-de-s-1-2-millones-por-bonificaciones-en-la-municipalidad-de-san-roman/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-9.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Detectan_perjuicio_de_S_1_2_millon.jpg",
-      "date": "2026-12-15T11:56:15",
-      "date_formatted": "15 Dic • 11:56 AM",
-      "date_full": "15 de Diciembre de 2026, 11:56 AM",
-      "timestamp": 1797353775,
-      "summary": "Un perjuicio económico de S/ 1 218 000 detectó la Contraloría en la Municipalidad Provincial de San Román por el otorgamiento de bonificaciones extraordinarias por vacaciones al personal nombrado y permanente durante los..."
-    },
-    {
-      "id": "regional-2-Diario_Los_Andes_Puno_Tem",
-      "title": "Temperaturas de hasta 23 °C y 90 % de probabilidad de días soleados en Puno hasta el 19 de diciembre",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/temperaturas-de-hasta-23-c-y-90-de-probabilidad-de-dias-soleados-en-puno-hasta-el-19-de-diciembre/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-4-8.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Temperaturas_de_hasta_23_C_y_90.jpg",
-      "date": "2026-12-15T10:36:16",
-      "date_formatted": "15 Dic • 10:36 AM",
-      "date_full": "15 de Diciembre de 2026, 10:36 AM",
-      "timestamp": 1797348976,
-      "summary": "El altiplano puneño continuará con días mayormente soleados hasta el 19 de diciembre, con temperaturas máximas de entre 18 y 23 °C. El director del Senamhi Puno, Sixto Flores Sancho, informó que desde el 9 de diciembre p..."
-    },
-    {
-      "id": "regional-3-Diario_Los_Andes_Puno_Ele",
-      "title": "Elevan hasta 12 años la internación de adolescentes por sicariato y otros delitos graves",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/elevan-hasta-12-anos-la-internacion-de-adolescentes-por-sicariato-y-otros-delitos-graves/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-3-9.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Elevan_hasta_12_anos_la_internacion.jpg",
-      "date": "2026-12-15T10:13:34",
-      "date_formatted": "15 Dic • 10:13 AM",
-      "date_full": "15 de Diciembre de 2026, 10:13 AM",
-      "timestamp": 1797347614,
-      "summary": "El Poder Ejecutivo modificó el Código de Responsabilidad Penal de Adolescentes mediante el Decreto Legislativo N.° 1756, con el objetivo de fortalecer la respuesta del Estado frente a infracciones graves a la ley penal y..."
-    },
-    {
-      "id": "regional-4-Diario_Los_Andes_Puno_Dec",
-      "title": "Declaran estado de emergencia en 13 provincias de Puno por déficit hídrico",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/declaran-estado-de-emergencia-en-13-provincias-de-puno-por-deficit-hidrico/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-2-8.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Declaran_estado_de_emergencia_en_13.jpg",
-      "date": "2026-12-15T10:10:52",
-      "date_formatted": "15 Dic • 10:10 AM",
-      "date_full": "15 de Diciembre de 2026, 10:10 AM",
-      "timestamp": 1797347452,
-      "summary": "El Decreto Supremo N.° 158-2026-PCM declaró el estado de emergencia por 60 días calendario en distritos de la región Puno, debido al peligro inminente ante el déficit hídrico previsto para el periodo de lluvias 2026-2027..."
-    },
-    {
-      "id": "regional-5-Diario_Los_Andes_Puno_Llu",
-      "title": "Lluvias dañan carretera Interoceánica y provocan inundaciones en San Gabán",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/lluvias-danan-carretera-interoceanica-y-provocan-inundaciones-en-san-gaban/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-1-9.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Lluvias_danan_carretera_Interoceani.jpg",
-      "date": "2026-12-15T10:03:08",
-      "date_formatted": "15 Dic • 10:03 AM",
-      "date_full": "15 de Diciembre de 2026, 10:03 AM",
-      "timestamp": 1797346988,
-      "summary": "Las intensas lluvias que afectan al distrito de San Gabán, en la provincia de Carabaya, vienen ocasionando daños en la carretera Interoceánica y numerosas viviendas. El alcalde distrital, Antonio Escobar Leonardo, inform..."
-    },
-    {
-      "id": "regional-6-Diario_Los_Andes_Puno_Sus",
-      "title": "Suspenden por 120 días al diputado Julián Pérez Mallqui",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/suspenden-por-120-dias-al-diputado-julian-perez-mallqui/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-19.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_Suspenden_por_120_dias_al_diputado.jpg",
-      "date": "2026-12-15T09:58:56",
-      "date_formatted": "15 Dic • 9:58 AM",
-      "date_full": "15 de Diciembre de 2026, 9:58 AM",
-      "timestamp": 1797346736,
-      "summary": "La Cámara de Diputados oficializó la suspensión del legislador Julián Luis Pérez Mallqui por 120 días de legislatura, periodo durante el cual también se le descontarán sus haberes. La sanción fue formalizada mediante la ..."
-    },
-    {
       "id": "internacional-4-BBC_Mundo_Por_que_la_deud",
       "title": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
       "category": "internacional",
@@ -792,7 +717,7 @@
       "summary": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Temblor_en_C",
+      "id": "nacional-7-RPP_Noticias_Temblor_en_C",
       "title": "Temblor en Chile hoy 15 de diciembre: Epicentro del sismo según CSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -820,36 +745,6 @@
       "date_full": "15 de Diciembre de 2026, 6:51 AM",
       "timestamp": 1797335480,
       "summary": "En una entrevista exclusiva con el programa de la BBC Newsnight, Joanne Young, que fue violada por su esposo y otros hombres, afirma que antes pensaba que su matrimonio de 20 años era \"feliz\"."
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES PUNO: 15/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-puno-15-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-12-scaled.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_15_12_26.jpg",
-      "date": "2026-12-15T06:15:58",
-      "date_formatted": "15 Dic • 6:15 AM",
-      "date_full": "15 de Diciembre de 2026, 6:15 AM",
-      "timestamp": 1797333358,
-      "summary": "DIARIO LOS ANDES PUNO: 15/12/26"
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES AREQUIPA: 15/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-arequipa-15-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-12-scaled.jpg",
-      "local_image": "images/today/2026-12-16_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_15_12_26.jpg",
-      "date": "2026-12-15T06:13:34",
-      "date_formatted": "15 Dic • 6:13 AM",
-      "date_full": "15 de Diciembre de 2026, 6:13 AM",
-      "timestamp": 1797333214,
-      "summary": "DIARIO LOS ANDES AREQUIPA: 15/12/26"
     },
     {
       "id": "internacional-7-BBC_Mundo_Los_cubanos_viv",
