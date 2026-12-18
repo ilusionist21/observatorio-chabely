@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-18",
-  "updated_at": "18 de Diciembre de 2026 a las 3:11 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-18T15:11:46.955814-05:00",
+  "updated_at": "18 de Diciembre de 2026 a las 5:14 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-18T17:14:24.139770-05:00",
   "stats": {
     "total": 58,
     "portadas": 4,
     "regional": 24,
-    "nacional": 8,
-    "internacional": 22
+    "nacional": 9,
+    "internacional": 21
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797624706,
+      "timestamp": 1797632064,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797624706,
+      "timestamp": 1797632064,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797624706,
+      "timestamp": 1797632064,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -68,11 +68,251 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797624706,
+      "timestamp": 1797632064,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 18 de Diciembre de 2026."
     },
     {
+      "id": "nacional-4-RPP_Noticias_Serie_A_Gole",
+      "title": "Serie A: Goleada 5-1 de Inter a Lecce con doblete de Nicolò Barella incluído",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-lecce-se-enfrentara-ante-inter-por-la-fecha-16-noticia-1723196",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/1940923.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Serie_A_Goleada_5-1_de_Inter_a_Lec.jpg",
+      "date": "Fri, 18 Dec 2026 16:50:04 -0500",
+      "date_formatted": "Hoy • 4:50 PM",
+      "date_full": "18 de Diciembre de 2026, 4:50 PM",
+      "timestamp": 1797630604,
+      "summary": "Lecce vs Inter se enfrentaron por la Italia - Serie A. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "internacional-3-BBC_Mundo_Condenan_a_Luig",
+      "title": "Condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de la mayor aseguradora de salud de EE.UU.",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/a9dc/live/691a3ea0-fb27-11f1-b476-73bd23d0bc34.jpg",
+      "local_image": "images/today/2026-12-18_BBC_Mundo_Condenan_a_Luigi_Mangione_a_mas_de.jpg",
+      "date": "Fri, 18 Dec 2026 21:48:38 GMT",
+      "date_formatted": "Hoy • 4:48 PM",
+      "date_full": "18 de Diciembre de 2026, 4:48 PM",
+      "timestamp": 1797630518,
+      "summary": "Mangione fue condenado este viernes a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_De_la_cancha",
+      "title": "¡De la cancha a la calle! Carlos Tevez sorprendió al realizar una tanda de penales al lado del Obelisco [VIDEO]",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/ver-video-carlos-tevez-patea-penales-frente-al-obelisco-con-jugadores-invitados-al-partido-de-despedida-noticia-1723467",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/572957_1940910.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_De_la_cancha_a_la_calle_Carlos_Te.jpg",
+      "date": "Fri, 18 Dec 2026 16:45:24 -0500",
+      "date_formatted": "Hoy • 4:45 PM",
+      "date_full": "18 de Diciembre de 2026, 4:45 PM",
+      "timestamp": 1797630324,
+      "summary": "A solo dos días de su partido de despedida, ‘El Apache’ sorprendió al público de Buenos Aires al realizar tiros desde el punto penal con varios de sus excompañeros."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Chiclayo_ase",
+      "title": "Chiclayo: asesinan a transportista en el interior de su vehículo en el pueblo joven La Portada de Las Américas",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/lambayeque/chiclayo-asesinan-a-transportista-en-el-interior-de-su-vehiculo-en-el-pueblo-joven-la-portada-de-las-americas-noticia-1723468",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/sa-maria-loro-2026-12-18-16-23-31-20123-1940914mp4_1940915.jpg",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Chiclayo_asesinan_a_transportista.jpg",
+      "date": "Fri, 18 Dec 2026 16:44:49 -0500",
+      "date_formatted": "Hoy • 4:44 PM",
+      "date_full": "18 de Diciembre de 2026, 4:44 PM",
+      "timestamp": 1797630289,
+      "summary": "La víctima fue identificado como el gerente de la empresa de transportes Juan XXIII. Sus familiares exigieron a las autoridades identificar a los responsables del crimen, ocurrido cuando se preparaba para iniciar su jorn..."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Israel_mata_",
+      "title": "Israel mata a dos adolescentes palestinos en un ataque contra el norte de Gaza",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/israel-mata-a-dos-adolescentes-palestinos-en-un-ataque-contra-el-norte-de-gaza-noticia-1723466",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/293329_1940918.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Israel_mata_a_dos_adolescentes_pale.jpg",
+      "date": "Fri, 18 Dec 2026 16:43:15 -0500",
+      "date_formatted": "Hoy • 4:43 PM",
+      "date_full": "18 de Diciembre de 2026, 4:43 PM",
+      "timestamp": 1797630195,
+      "summary": "Pese a la tregua vigente desde hace más de un año, Israel lanza prácticamente a diario ataques letales en Gaza."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Cuba_acusa_a",
+      "title": "Cuba acusa a Estados Unidos de \"generar sufrimiento\" a su población tras las nuevas sanciones a la isla",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/cuba-acusa-a-estados-unidos-de-generar-sufrimiento-a-su-poblacion-tras-las-nuevas-sanciones-a-la-isla-noticia-1723464",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/342934_1940908.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Cuba_acusa_a_Estados_Unidos_de_gen.jpg",
+      "date": "Fri, 18 Dec 2026 16:42:49 -0500",
+      "date_formatted": "Hoy • 4:42 PM",
+      "date_full": "18 de Diciembre de 2026, 4:42 PM",
+      "timestamp": 1797630169,
+      "summary": "Entre las empresas sancionadas por el gobierno de Donald Trump se encuentran las corporaciones chinas Albus SA y Sumai SA."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_San",
+      "title": "San Camilo espera recibir hasta 3.500 niños en su chocolatada navideña en Arequipa",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/san-camilo-espera-recibir-hasta-3-500-ninos-en-su-chocolatada-navidena-en-arequipa/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-87.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_San_Camilo_espera_recibir_hasta_3_5.jpg",
+      "date": "2026-12-18T16:32:43",
+      "date_formatted": "Hoy • 4:32 PM",
+      "date_full": "18 de Diciembre de 2026, 4:32 PM",
+      "timestamp": 1797629563,
+      "summary": "El mercado San Camilo realizará este sábado 19 de diciembre una chocolatada navideña que espera congregar a entre 3.000 y 3.500 niños en el Cercado de Arequipa. La actividad comenzará a las 8:00 a. m. e incluirá la entre..."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Luig",
+      "title": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
+      "image_url": "https://s.france24.com/media/display/5b7e3c20-f694-11f1-a3bd-2733bb4eb9ba/w:1024/p:16x9/aa586f124763265d680c00380040cb2d867ac75d.jpg",
+      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Luigi_Mangione_es_condenado_a_mas_d.jpg",
+      "date": "Fri, 18 Dec 2026 21:31:05 GMT",
+      "date_formatted": "Hoy • 4:31 PM",
+      "date_full": "18 de Diciembre de 2026, 4:31 PM",
+      "timestamp": 1797629465,
+      "summary": "Luigi Mangione fue sentenciado el viernes 18 de diciembre a más de 35 años de prisión por acosar y disparar mortalmente contra el director ejecutivo de UnitedHealthcare, Brian Thompson, en Nueva York. Antes de que se dic..."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_Keiko_Fujimo",
+      "title": "Keiko Fujimori promulga la Ley MAPE que pone fin al Reinfo este 31 de diciembre del 2026 tras cinco prórrogas",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/keiko-fujimori-promulga-la-ley-mape-que-pone-fin-al-reinfo-este-31-de-diciembre-del-2026-tras-cinco-prorrogas-noticia-1723461",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/202620_1940906.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Keiko_Fujimori_promulga_la_Ley_MAPE.jpg",
+      "date": "Fri, 18 Dec 2026 16:30:19 -0500",
+      "date_formatted": "Hoy • 4:30 PM",
+      "date_full": "18 de Diciembre de 2026, 4:30 PM",
+      "timestamp": 1797629419,
+      "summary": "La norma establece que el Registro Integral de Formalización Minera dejará de funcionar el 31 de diciembre de 2026. Los mineros que mantengan una inscripción vigente podrán acceder a un periodo excepcional de adecuación ..."
+    },
+    {
+      "id": "internacional-3-El_Pais_Internacional_Lui",
+      "title": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/6Q7HT5GXCBNI5EYLHKQNSFJ7MU.jpg?auth=e4b43f2b6402ed3d216777dd208813ab6686cda39665048ccba1a06fb1edb7ad",
+      "local_image": "images/today/2026-12-18_El_Pais_Internacional_Luigi_Mangione_es_condenado_a_35_an.jpg",
+      "date": "Fri, 18 Dec 2026 21:27:57 GMT",
+      "date_formatted": "Hoy • 4:27 PM",
+      "date_full": "18 de Diciembre de 2026, 4:27 PM",
+      "timestamp": 1797629277,
+      "summary": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en ..."
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: sismo de magnitud 3.5 se registró en La Unión, una de las provincias con menos temblores",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-sismo-de-magnitud-3-5-se-registro-en-la-union-una-de-las-provincias-con-menos-temblores/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-86.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Arequipa_sismo_de_magnitud_3_5_se.jpg",
+      "date": "2026-12-18T16:19:04",
+      "date_formatted": "Hoy • 4:19 PM",
+      "date_full": "18 de Diciembre de 2026, 4:19 PM",
+      "timestamp": 1797628744,
+      "summary": "Un sismo de magnitud 3.5 se registró este viernes 18 de diciembre en la provincia de La Unión, región Arequipa. El movimiento telúrico ocurrió a las 12:06 p. m. y tuvo como epicentro una zona ubicada a 11 kilómetros al s..."
+    },
+    {
+      "id": "regional-3-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: motociclista de 23 años muere tras impactar contra camioneta en el distrito de Miraflores",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-motociclista-de-23-anos-muere-tras-impactar-contra-camioneta-en-el-distrito-de-miraflores/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-85.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Arequipa_motociclista_de_23_anos_m.jpg",
+      "date": "2026-12-18T16:04:31",
+      "date_formatted": "Hoy • 4:04 PM",
+      "date_full": "18 de Diciembre de 2026, 4:04 PM",
+      "timestamp": 1797627871,
+      "summary": "Un joven de 23 años perdió la vida tras un accidente de tránsito registrado durante la madrugada de este viernes 18 de diciembre, en el distrito de Miraflores, Arequipa. La víctima fue identificada como Rodrigo Santana M..."
+    },
+    {
+      "id": "regional-4-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: 187 policías vigilarán las playas y aplicarán vía de un solo sentido los domingos",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-187-policias-vigilaran-las-playas-y-aplicaran-via-de-un-solo-sentido-los-domingos/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-84.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Arequipa_187_policias_vigilaran_la.jpg",
+      "date": "2026-12-18T15:51:08",
+      "date_formatted": "Hoy • 3:51 PM",
+      "date_full": "18 de Diciembre de 2026, 3:51 PM",
+      "timestamp": 1797627068,
+      "summary": "La Policía Nacional desplegará 187 efectivos en las playas de la región Arequipa durante la temporada de verano. La medida forma parte del Plan Verano 2026-2027, que también contempla restricciones vehiculares para facil..."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Fran",
+      "title": "Francia: Lecornu logra la aprobación presupuestaria tras superar las últimas cuatro mociones de censura",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/francia/20261218-francia-lecornu-logra-la-aprobaci%C3%B3n-presupuestaria-tras-superar-las-%C3%BAltimas-cuatro-mociones-de-censura",
+      "image_url": "https://s.france24.com/media/display/2569b0a8-f57f-11f1-9136-af8654021c81/w:1024/p:16x9/AP26345373371391.jpg",
+      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Francia_Lecornu_logra_la_aprobacio.jpg",
+      "date": "Fri, 18 Dec 2026 20:36:41 GMT",
+      "date_formatted": "Hoy • 3:36 PM",
+      "date_full": "18 de Diciembre de 2026, 3:36 PM",
+      "timestamp": 1797626201,
+      "summary": "El Gobierno del primer ministro francés, Sébastien Lecornu, sobrevivió a un total de 14 mociones de censura, incluidas cuatro este mismo viernes 18 de diciembre. Con ello superó el último obstáculo para la aprobación del..."
+    },
+    {
+      "id": "internacional-4-BBC_Mundo_Que_logro_en_su",
+      "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/04f5/live/bbca22a0-fb09-11f1-a65e-c357c97eeb8b.png",
+      "local_image": "images/today/2026-12-18_BBC_Mundo_Que_logro_en_su_carrera_la_nina_que.jpg",
+      "date": "Fri, 18 Dec 2026 20:30:30 GMT",
+      "date_formatted": "Hoy • 3:30 PM",
+      "date_full": "18 de Diciembre de 2026, 3:30 PM",
+      "timestamp": 1797625830,
+      "summary": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género."
+    },
+    {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Vecinos trabajan sin protección en obra de S/ 2 millones",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/18/vecinos-trabajan-sin-proteccion-en-obra-de-s-2-millones/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/IMG_20261218_151423_800_x_533_pixel.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Sin_Fronteras_Puno_Vecinos_trabajan_sin_proteccion_en.jpg",
+      "date": "2026-12-18T15:16:32",
+      "date_formatted": "Hoy • 3:16 PM",
+      "date_full": "18 de Diciembre de 2026, 3:16 PM",
+      "timestamp": 1797624992,
+      "summary": "Vecinos que participan en la ejecución de la obra de mejoramiento y ampliación de vías del barrio Nueva Generación Santa Bárbara estarían"
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Precio de las verduras sube en Lima: ¿cuánto cuestan la cebolla, la zanahoria y la papa?",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -87,7 +327,7 @@
       "summary": "En medio de las consecuencias que vienen dejando las lluvias en el interior del país por el fenómeno El Niño y a"
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_La_C",
+      "id": "internacional-3-France_24_en_Espanol_La_C",
       "title": "La Cámara Alta alemana aprueba estudiar la prohibición del partido ultraderechista AfD",
       "category": "internacional",
       "category_label": "Internacional",
@@ -102,7 +342,7 @@
       "summary": "La Cámara Alta alemana (Bundesrat) respaldó una moción no vinculante de diez estados federados para crear, junto al Gobierno federal, un grupo de expertos que analice si es viable ilegalizar al partido de extrema derecha..."
     },
     {
-      "id": "internacional-6-BBC_Mundo_Queda_en_libert",
+      "id": "internacional-7-BBC_Mundo_Queda_en_libert",
       "title": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EE.UU.",
       "category": "internacional",
       "category_label": "Internacional",
@@ -117,68 +357,8 @@
       "summary": "Richard Glossip fue declarado culpable de asesinato en 1997 y su lucha por demostrar su inocencia recibió el apoyo de varias celebridades."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Quizas_si_hu",
-      "title": "\"Quizás si hubiera sido en otro país, no lo cobran\": Alex Valera opinó sobre su tarjeta roja en la final de Liga1 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/alex-valera-opino-sobre-su-tarjeta-roja-en-la-final-universitario-vs-alianza-lima-por-la-liga1-2026-quizas-si-hubiera-sido-en-otro-pais-no-lo-cobran-noticia-1723443",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/045004_1940875.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Quizas_si_hubiera_sido_en_otro_pai.jpg",
-      "date": "Fri, 18 Dec 2026 15:01:14 -0500",
-      "date_formatted": "Hoy • 3:01 PM",
-      "date_full": "18 de Diciembre de 2026, 3:01 PM",
-      "timestamp": 1797624074,
-      "summary": "El delantero de Universitario reconoció su responsabilidad por la expulsión ante Alianza Lima y pidió disculpas por su error."
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_Rumbo_a_Spor",
-      "title": "Rumbo a Sporting Cristal: Francisco Arancibia se despidió de Garcilaso previo a su fichaje como delantero rimense",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-francisco-arancibia-se-despidio-de-garcilaso-previo-a-su-fichaje-como-delantero-rimense-noticia-1723440",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/314431_1940874.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Rumbo_a_Sporting_Cristal_Francisco.jpg",
-      "date": "Fri, 18 Dec 2026 14:55:35 -0500",
-      "date_formatted": "Hoy • 2:55 PM",
-      "date_full": "18 de Diciembre de 2026, 2:55 PM",
-      "timestamp": 1797623735,
-      "summary": "El chileno Francisco Arancibia usó sus redes sociales para dar un último mensaje como futbolista de Deportivo Garcilaso. La Florida lo espera."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Municipalida",
-      "title": "Municipalidad de Lima aprueba que avenida Garcilaso de la Vega pase a llamarse Mario Vargas Llosa",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/municipalidad-de-lima-aprueba-que-avenida-garcilaso-de-la-vega-pase-a-llamarse-mario-vargas-llosa-noticia-1723424",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/492549_1940849.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Municipalidad_de_Lima_aprueba_que_a.jpg",
-      "date": "Fri, 18 Dec 2026 14:50:50 -0500",
-      "date_formatted": "Hoy • 2:50 PM",
-      "date_full": "18 de Diciembre de 2026, 2:50 PM",
-      "timestamp": 1797623450,
-      "summary": "La comuna limeña aprobó el cambio de denominación en homenaje al Premio Nobel de Literatura. Además, busca asignar el nombre del Inca Garcilaso de la Vega a otra vía o parque."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Miren_como_m",
-      "title": "“Miren cómo me toca salir”: De la Espriella reapareció en público detrás una cápsula blindada por seguridad [VIDEO]",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/colombia/abelardo-de-la-espriella-reaparecio-en-publico-detras-una-capsula-blindada-por-seguridad-video-noticia-1723425",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/af5dbf-5f45-4e7e-b9c3-8b4190fa2556-hd-web-1940872mp4_1940873.jpg",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Miren_como_me_toca_salir_De_la_E.jpg",
-      "date": "Fri, 18 Dec 2026 14:40:37 -0500",
-      "date_formatted": "Hoy • 2:40 PM",
-      "date_full": "18 de Diciembre de 2026, 2:40 PM",
-      "timestamp": 1797622837,
-      "summary": "El presidente de Colombia denunció un intento de atentado a principios de diciembre, cuando se encontraba en un helicóptero en Pasto, al suroeste del país."
-    },
-    {
-      "id": "internacional-3-El_Pais_Internacional_La_",
-      "title": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+      "id": "internacional-2-El_Pais_Internacional_La_",
+      "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "El País Internacional",
@@ -192,22 +372,7 @@
       "summary": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado"
     },
     {
-      "id": "nacional-7-RPP_Noticias_Que_es_Teled",
-      "title": "¿Qué es Teledengue y cómo funciona el servicio de seguimiento médico para pacientes?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/videos/actualidad/dengue-teledengue-brinda-seguimiento-medico-a-pacientes-en-sus-domicilios-noticia-1723444",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/ledengue-2026-12-18-14-31-19-24601-1940870mp4_1940871.jpg",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Que_es_Teledengue_y_como_funciona.jpg",
-      "date": "Fri, 18 Dec 2026 14:33:22 -0500",
-      "date_formatted": "Hoy • 2:33 PM",
-      "date_full": "18 de Diciembre de 2026, 2:33 PM",
-      "timestamp": 1797622402,
-      "summary": "Más de 4 000 personas han recibido seguimiento mediante este servicio de telemedicina de Essalud."
-    },
-    {
-      "id": "internacional-2-France_24_en_Espanol_Cons",
+      "id": "internacional-4-France_24_en_Espanol_Cons",
       "title": "\"Consumo, luego existo\": Boligán caricaturiza la Navidad en París",
       "category": "internacional",
       "category_label": "Internacional",
@@ -222,7 +387,7 @@
       "summary": "En plena temporada navideña, marcada por las compras y el consumo masivo, el caricaturista e ilustrador cubano-mexicano Ángel Boligán presenta en París \"Je consomme, donc je suis\" (\"Consumo, luego existo\"), una exposició..."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Eise",
+      "id": "internacional-5-France_24_en_Espanol_Eise",
       "title": "Eisenkot ratifica que Israel seguirá ocupando Gaza y no descarta desarmar \"a la fuerza\" a Hamás",
       "category": "internacional",
       "category_label": "Internacional",
@@ -235,21 +400,6 @@
       "date_full": "18 de Diciembre de 2026, 1:54 PM",
       "timestamp": 1797620049,
       "summary": "En su primera visita a la frontera con Gaza, el primer ministro israelí afirmó que la presencia militar de Israel en la franja palestina no terminará \"en un futuro próximo\" hasta \"desmantelar el poder militar y de gobier..."
-    },
-    {
-      "id": "internacional-4-BBC_Mundo_Que_logro_en_su",
-      "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/04f5/live/bbca22a0-fb09-11f1-a65e-c357c97eeb8b.png",
-      "local_image": "images/today/2026-12-18_BBC_Mundo_Que_logro_en_su_carrera_la_nina_que.jpg",
-      "date": "Fri, 18 Dec 2026 18:51:59 GMT",
-      "date_formatted": "Hoy • 1:51 PM",
-      "date_full": "18 de Diciembre de 2026, 1:51 PM",
-      "timestamp": 1797619919,
-      "summary": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género."
     },
     {
       "id": "internacional-1-El_Pais_Internacional_El_",
@@ -265,36 +415,6 @@
       "date_full": "18 de Diciembre de 2026, 1:08 PM",
       "timestamp": 1797617319,
       "summary": "Los textos incluyen información sobre el marco financiero plurianual europeo, los acuerdos sobre Gibraltar o Ceuta"
-    },
-    {
-      "id": "internacional-4-France_24_en_Espanol_Just",
-      "title": "Justin Timberlake revela que sufrió abusos sexuales a los tres años en una guardería",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/cultura/20261218-justin-timberlake-revela-que-sufri%C3%B3-abusos-sexuales-a-los-tres-a%C3%B1os-en-una-guarder%C3%ADa",
-      "image_url": "https://s.france24.com/media/display/cbb4513e-faf2-11f1-8929-216aed18483f/w:1024/p:16x9/dc2b309488e8ca4cbaa533ea4fc41f9861c97d3e.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Justin_Timberlake_revela_que_sufrio.jpg",
-      "date": "Fri, 18 Dec 2026 18:05:02 GMT",
-      "date_formatted": "Hoy • 1:05 PM",
-      "date_full": "18 de Diciembre de 2026, 1:05 PM",
-      "timestamp": 1797617102,
-      "summary": "En el documental \"Timberlake\", que se estrenó en la plataforma 'Apple TV', el cantante Justin Timberlake cuenta que sufrió abusos sexuales en una guardería de una iglesia bautista de Memphis, en el marco de un escándalo ..."
-    },
-    {
-      "id": "internacional-5-France_24_en_Espanol_EE_U",
-      "title": "EE. UU. podría sufrir una caída histórica de su población por la políticas migratorias de Trump",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-ee-uu-podr%C3%ADa-sufrir-una-ca%C3%ADda-hist%C3%B3rica-de-su-poblaci%C3%B3n-por-la-pol%C3%ADticas-migratorias-de-trump",
-      "image_url": "https://s.france24.com/media/display/1ea82424-fb0c-11f1-b2d2-93f4f5b28d02/w:1024/p:16x9/MAMEN.png",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_EE_UU_podria_sufrir_una_caida_his.jpg",
-      "date": "Fri, 18 Dec 2026 18:04:06 GMT",
-      "date_formatted": "Hoy • 1:04 PM",
-      "date_full": "18 de Diciembre de 2026, 1:04 PM",
-      "timestamp": 1797617046,
-      "summary": "🇺🇸 Estados Unidos podría sufrir una caída histórica de su población debido a las políticas migratorias del presidente Donald Trump. En 2023 Estados Unidos ganó 3,6 millones de habitantes gracias a la inmigración, pero en..."
     },
     {
       "id": "regional-1-Pachamama_Radio_Puno_Mas_",
@@ -342,7 +462,7 @@
       "summary": "Familia de Deysi Gonzales exige justicia tras accidente en Juliaca-Lampa y denuncia que conductor del volquete huyó sin auxiliarla"
     },
     {
-      "id": "internacional-2-BBC_Mundo_Quienes_son_Ale",
+      "id": "internacional-1-BBC_Mundo_Quienes_son_Ale",
       "title": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "category": "internacional",
       "category_label": "Internacional",
@@ -372,14 +492,14 @@
       "summary": "La exigencia de investigar presuntos actos de corrupción y casos de favoritismo laboral en la Universidad Nacional Autónoma de Huanta motivó la toma de su local administrativo principal. Desde tempranas…"
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Mas",
+      "id": "regional-5-Diario_Los_Andes_Puno_Mas",
       "title": "Más de 800 casos desbordan capacidad de la Unidad de Flagrancia en Juliaca",
       "category": "regional",
       "category_label": "Regional (Puno)",
       "source": "Diario Los Andes (Puno)",
       "url": "https://losandes.com.pe/mas-de-800-casos-desbordan-capacidad-de-la-unidad-de-flagrancia-en-juliaca/",
       "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-10.jpg",
-      "local_image": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-10.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Mas_de_800_casos_desbordan_capacida.jpg",
       "date": "2026-12-18T12:27:45",
       "date_formatted": "Hoy • 12:27 PM",
       "date_full": "18 de Diciembre de 2026, 12:27 PM",
@@ -387,7 +507,7 @@
       "summary": "Más de 800 casos en flagrancia fueron tramitados por la Unidad Piloto de Flagrancia Delictiva de San Román-Juliaca en lo que va de 2026. Esta cifra evidencia que la demanda superó la capacidad del servicio, que funciona ..."
     },
     {
-      "id": "internacional-7-El_Pais_Internacional_El_",
+      "id": "internacional-5-El_Pais_Internacional_El_",
       "title": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por lucrarse con su intimidad",
       "category": "internacional",
       "category_label": "Internacional",
@@ -402,22 +522,7 @@
       "summary": "La compensación económica es por la difusión de unas fotografías del torero acompañado de una mujer en una cafetería en Londres"
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Erne",
-      "title": "Ernesto Castañeda: “Hay menos migrantes de los que necesita el mercado laboral de EE. UU.”",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-ernesto-casta%C3%B1eda-hay-menos-migrantes-de-los-que-necesita-el-mercado-laboral-de-ee-uu",
-      "image_url": "https://s.france24.com/media/display/a6b0c7d4-fb04-11f1-8af1-216aed18483f/w:1024/p:16x9/ES-20261218-100302-100759-CS.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Ernesto_Castaneda_Hay_menos_migra.jpg",
-      "date": "Fri, 18 Dec 2026 17:26:10 GMT",
-      "date_formatted": "Hoy • 12:26 PM",
-      "date_full": "18 de Diciembre de 2026, 12:26 PM",
-      "timestamp": 1797614770,
-      "summary": "En el marco del Día Internacional del Migrante, el endurecimiento de las políticas migratorias marca el panorama mundial. Estados Unidos asegura haber batido récords de arrestos y deportaciones en 2026, mientras registra..."
-    },
-    {
-      "id": "regional-2-Diario_Los_Andes_Puno_Pro",
+      "id": "regional-6-Diario_Los_Andes_Puno_Pro",
       "title": "Proponen derogar ley que sanciona jueces y fiscales por disponer la libertad de detenidos en flagrancia",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -430,6 +535,21 @@
       "date_full": "18 de Diciembre de 2026, 12:10 PM",
       "timestamp": 1797613832,
       "summary": "El Colegio de Abogados de Lima (CAL), mediante su decana Delia Espinoza Valenzuela, presentó ante la Cámara de Diputados el Proyecto de Ley 1159-2026-2031-CD, que plantea derogar en su totalidad la Ley 32182. La iniciati..."
+    },
+    {
+      "id": "internacional-8-El_Pais_Internacional_El_",
+      "title": "El órdago de Endrick compromete al Real Madrid",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/BKDQMOXFOJH7JEVX63R7B5X5O4.jpeg?auth=6f3016c9afc81bef70cbd9b404a7bb5f8e98183aadc4e697eb582661a181f047",
+      "local_image": "images/today/2026-12-18_El_Pais_Internacional_El_ordago_de_Endrick_compromete_al.jpg",
+      "date": "Fri, 18 Dec 2026 17:10:30 GMT",
+      "date_formatted": "Hoy • 12:10 PM",
+      "date_full": "18 de Diciembre de 2026, 12:10 PM",
+      "timestamp": 1797613830,
+      "summary": "La petición pública del brasileño de salir en enero obliga al club a decidir entre hacer caja o mantener la planificación deportiva con un jugador a disgusto"
     },
     {
       "id": "regional-5-Pachamama_Radio_Puno_Poli",
@@ -477,7 +597,7 @@
       "summary": "A dos semanas de cerrar el año, la Red de Estudios para el Desarrollo (REDES) identificó el estancamiento económico y las dificultades en la gestión de la inversión pública como…"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Sicilia_aprueba",
+      "id": "internacional-8-BBC_Mundo_Sicilia_aprueba",
       "title": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
       "category": "internacional",
       "category_label": "Internacional",
@@ -492,7 +612,7 @@
       "summary": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
     },
     {
-      "id": "regional-3-Diario_Los_Andes_Puno_Ado",
+      "id": "regional-7-Diario_Los_Andes_Puno_Ado",
       "title": "Adolescente de 14 años muere ahogada en el río ramis en Taraco",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -522,7 +642,7 @@
       "summary": "Óscar Cáceres asegura que ejecutó 124 obras y 84 kilómetros de recapado asfaltado durante su gestión municipal en San Román"
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_Mat",
+      "id": "regional-8-Diario_Los_Andes_Puno_Mat",
       "title": "Matan a balazos a hombre mientras lavaba su vehículo en caracoto",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -537,22 +657,7 @@
       "summary": "Cuando lavaba su vehículo, Máximo Ch. Y. (50) fue atacado a balazos por dos sujetos que se desplazaban en una motocicleta. El crimen ocurrió la tarde de este jueves 17 de diciembre, en el sector de Limacucho, zona de Can..."
     },
     {
-      "id": "internacional-5-El_Pais_Internacional_El_",
-      "title": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/QJYB7IOQIZKW5LXBQSLEFHUHOA.jpg?auth=5703eb9f58f652e956694f42ec6334e04ebe174be8bacf639d6ddeaf62fe6048",
-      "local_image": "images/today/2026-12-18_El_Pais_Internacional_El_PSOE_entrega_al_juez_Pedraz_un_l.jpg",
-      "date": "Fri, 18 Dec 2026 15:02:27 GMT",
-      "date_formatted": "Hoy • 10:02 AM",
-      "date_full": "18 de Diciembre de 2026, 10:02 AM",
-      "timestamp": 1797606147,
-      "summary": "El partido ha recopilado datos de unas 5.000 sedes territoriales y asegura al magistrado del ‘caso Leire Díez’ que todo tiene “completa regularidad y trazabilidad”"
-    },
-    {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Esta es la relación de heridos de la volcadura de una combi en la vía a Tiquillaca",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -567,7 +672,7 @@
       "summary": "El Hospital Regional Manuel Núñez Butrón de Puno actualizó la información sobre el accidente de tránsito ocurrido la mañana de este 18"
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Sismo de magnitud 7.2 remeció el norte de Japón y Perú descartó alerta de tsunami",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -582,7 +687,7 @@
       "summary": "Un fuerte sismo de magnitud 7.2 sacudió el norte de Japón este viernes 19 de diciembre, según informó la Agencia Meteorológica de"
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -612,7 +717,7 @@
       "summary": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora."
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "San Antón: más de 120 estudiantes cantaron villancicos en quechua e inglés",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -627,7 +732,7 @@
       "summary": "Más de 120 estudiantes de tres instituciones educativas rurales participaron este miércoles 16 de diciembre en el II Festival Intercultural Bilingüe, realizado"
     },
     {
-      "id": "internacional-6-El_Pais_Internacional_Pri",
+      "id": "internacional-4-El_Pais_Internacional_Pri",
       "title": "Prisión para el exciclista Óscar Freire tras ser detenido por agredir a su exmujer y a la actual pareja de ella",
       "category": "internacional",
       "category_label": "Internacional",
@@ -642,7 +747,7 @@
       "summary": "El triple campeón del mundo fue detenido la noche del miércoles. La abogada de la víctima afirma que la intentó estrangular"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Se ‘tiran la bola’ para no resolver escrito en ICAP, cuando las elecciones son el sábado",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +762,7 @@
       "summary": "A un día de las elecciones del próximo decano en el Ilustre Colegio de Abogados de Puno (ICAP), la lista “Renace” encabezada"
     },
     {
-      "id": "internacional-1-BBC_Mundo_Estaba_haciendo",
+      "id": "internacional-2-BBC_Mundo_Estaba_haciendo",
       "title": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
       "category": "internacional",
       "category_label": "Internacional",
@@ -672,52 +777,22 @@
       "summary": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
     },
     {
-      "id": "internacional-4-El_Pais_Internacional_Det",
-      "title": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
-      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261218/1251194_151216_video_1800.mp4",
-      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261218/1251194_151216_video_1800.mp4",
-      "date": "Fri, 18 Dec 2026 11:20:29 GMT",
-      "date_formatted": "Hoy • 6:20 AM",
-      "date_full": "18 de Diciembre de 2026, 6:20 AM",
-      "timestamp": 1797592829,
-      "summary": "Los arrestados figuran en un informe policial enviado al Supremo que cifra en 180.713 euros la cantidad bajo sospecha destinada a la campaña en la que SALF logró tres europarlamentarios"
-    },
-    {
-      "id": "nacional-1-RPP_Noticias_Precio_del_d",
-      "title": "Precio del dólar Perú y tipo de cambio hoy 18 de diciembre del 2026",
+      "id": "nacional-3-RPP_Noticias_Argentina_do",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este viernes 18 de diciembre",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-18-de-diciembre-del-2026-noticia-1723351",
-      "image_url": "https://f.rpp-noticias.io/2025/08/25/423342_1784718.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
-      "date": "Fri, 18 Dec 2026 06:05:39 -0500",
-      "date_formatted": "Hoy • 6:05 AM",
-      "date_full": "18 de Diciembre de 2026, 6:05 AM",
-      "timestamp": 1797591939,
-      "summary": "En Perú, el tipo de cambio para hoy viernes 18 de diciembre es de  S/3.47 según el Banco Central de Reserva Del Perú."
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-viernes-18-de-diciembre-noticia-1723349",
+      "image_url": "https://f.rpp-noticias.io/2025/09/10/432943_1790265.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Argentina_dolar_blue_hoy_a_cuanto.jpg",
+      "date": "Fri, 18 Dec 2026 05:59:39 -0500",
+      "date_formatted": "Hoy • 5:59 AM",
+      "date_full": "18 de Diciembre de 2026, 5:59 AM",
+      "timestamp": 1797591579,
+      "summary": "La cotización del dólar blue, hoy viernes 18 de diciembre en el país de Argentina es de $1670 compra y $1690 la venta."
     },
     {
-      "id": "internacional-8-BBC_Mundo_Trump_dice_que_",
-      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-      "local_image": "images/today/2026-12-18_BBC_Mundo_Trump_dice_que_no_tiene_nada_que_o.jpg",
-      "date": "Fri, 18 Dec 2026 09:25:04 GMT",
-      "date_formatted": "Hoy • 4:25 AM",
-      "date_full": "18 de Diciembre de 2026, 4:25 AM",
-      "timestamp": 1797585904,
-      "summary": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-2-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy viernes 18 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -732,37 +807,7 @@
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES AREQUIPA: 18/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-arequipa-18-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-16-scaled.jpg",
-      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_18_12_26.jpg",
-      "date": "2026-12-18T02:04:12",
-      "date_formatted": "Hoy • 2:04 AM",
-      "date_full": "18 de Diciembre de 2026, 2:04 AM",
-      "timestamp": 1797577452,
-      "summary": "DIARIO LOS ANDES AREQUIPA: 18/12/26"
-    },
-    {
-      "id": "regional-6-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES PUNO: 18/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-puno-18-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-15-scaled.jpg",
-      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_18_12_26.jpg",
-      "date": "2026-12-18T02:03:42",
-      "date_formatted": "Hoy • 2:03 AM",
-      "date_full": "18 de Diciembre de 2026, 2:03 AM",
-      "timestamp": 1797577422,
-      "summary": "DIARIO LOS ANDES PUNO: 18/12/26"
-    },
-    {
-      "id": "internacional-3-BBC_Mundo_Por_que_hay_emp",
+      "id": "internacional-6-BBC_Mundo_Por_que_hay_emp",
       "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -777,22 +822,7 @@
       "summary": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego."
     },
     {
-      "id": "internacional-2-El_Pais_Internacional_Qui",
-      "title": "¿Quiénes podrían ser los ministros de Vox en el Gobierno de Alberto Núñez Feijóo?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/videos/2026-12-18/quienes-podrian-ser-los-ministros-de-vox-en-el-gobierno-de-alberto-nunez-feijoo.html",
-      "image_url": "https://www.youtube.com/watch?v=xg7YuafphAc",
-      "local_image": "https://www.youtube.com/watch?v=xg7YuafphAc",
-      "date": "Fri, 18 Dec 2026 04:30:01 GMT",
-      "date_formatted": "17 Dic • 11:30 PM",
-      "date_full": "17 de Diciembre de 2026, 11:30 PM",
-      "timestamp": 1797568201,
-      "summary": "Del europarlamentario Jorge Buxadé a la portavoz de VOX en el Congreso Pepa Millán, una guía para descubrir las caras que se barajan en el partido de Abascal para entrar en el Ejecutivo"
-    },
-    {
-      "id": "internacional-8-El_Pais_Internacional_El_",
+      "id": "internacional-6-El_Pais_Internacional_El_",
       "title": "El libro que ninguna gran editorial quería y hoy es uno de los ‘best sellers’ del año: “La industria literaria dice buscar la diversidad y la inclusión. Es mentira”",
       "category": "internacional",
       "category_label": "Internacional",
@@ -807,7 +837,22 @@
       "summary": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "internacional-7-El_Pais_Internacional_Un_",
+      "title": "Un menú de Navidad fácil y económico para cuatro personas por menos de 50 euros",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/gastronomia/el-comidista/2026-12-18/un-menu-de-navidad-facil-y-economico-para-cuatro-personas-por-menos-de-50-euros.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/35357QQLBJGDBCLOMAQMO3SNGU.jpg?auth=3f03845aa042c0a46bc15836b66b99673057c5a91c73ef08473d9d6e241b014b",
+      "local_image": "images/today/2026-12-18_El_Pais_Internacional_Un_menu_de_Navidad_facil_y_economic.jpg",
+      "date": "Fri, 18 Dec 2026 04:30:00 GMT",
+      "date_formatted": "17 Dic • 11:30 PM",
+      "date_full": "17 de Diciembre de 2026, 11:30 PM",
+      "timestamp": 1797568200,
+      "summary": "Con ese presupuesto puedes preparar una crema de champiñones, una ensalada refrescante, un estofado de carne y patatas muy sabroso y unas natillas de turrón como broche final"
+    },
+    {
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Este viernes 18 inicia el juicio oral contra Roberto Sánchez por presuntas declaraciones falsas ante la ONPE",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -822,64 +867,19 @@
       "summary": "El Poder Judicial dará inicio este viernes 18 de diciembre al juicio oral contra Roberto Sánchez Palomino, actual jefe del Gabinete de"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "¡Adiós al cautiverio! Francia aplica la ley que prohíbe los espectáculos con orcas y delfines",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/17/adios-al-cautiverio-francia-aplica-la-ley-que-prohibe-los-espectaculos-con-orcas-y-delfines/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/4dfed24f-e4a9-4cb5-a85e-8e1f78464842.png",
-      "local_image": "images/today/2026-12-18_Diario_Sin_Fronteras_Puno_Adios_al_cautiverio_Francia_aplic.jpg",
-      "date": "2026-12-17T21:54:38",
-      "date_formatted": "17 Dic • 9:54 PM",
-      "date_full": "17 de Diciembre de 2026, 9:54 PM",
-      "timestamp": 1797562478,
-      "summary": "Francia marcó un precedente clave en la protección de la fauna silvestre al entrar oficialmente en la etapa de aplicación de la"
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_Ele",
-      "title": "Elecciones municipales complementarias en 14 distritos se realizarán el 4 de julio de 2027",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/elecciones-municipales-complementarias-en-14-distritos-se-realizaran-el-4-de-julio-de-2027/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-3-10.jpg",
-      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Elecciones_municipales_complementar.jpg",
-      "date": "2026-12-17T16:24:08",
-      "date_formatted": "17 Dic • 4:24 PM",
-      "date_full": "17 de Diciembre de 2026, 4:24 PM",
-      "timestamp": 1797542648,
-      "summary": "Las Elecciones Municipales Complementarias en 14 distritos del país se realizarán el primer domingo de julio de 2027, es decir, el 4 de ese mes, según lo establecido por la Ley de Elecciones Municipales. El JNE solicitó ..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Cas",
-      "title": "Casi la mitad de postulantes de la región Puno busca estudiar fuera",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/casi-la-mitad-de-postulantes-de-la-region-puno-busca-estudiar-fuera/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-2-9.jpg",
-      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Casi_la_mitad_de_postulantes_de_la.jpg",
-      "date": "2026-12-17T16:20:25",
-      "date_formatted": "17 Dic • 4:20 PM",
-      "date_full": "17 de Diciembre de 2026, 4:20 PM",
-      "timestamp": 1797542425,
-      "summary": "El 47.9 % de las postulaciones universitarias registradas desde Puno en 2025 se dirigió a otras regiones. Según el CAPPES, de las 61 mil 961 postulaciones, 29 mil 697 buscaron vacantes fuera del departamento, un aumento ..."
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_FOGAPI_y_Caj",
-      "title": "FOGAPI y Caja Piura impulsan créditos para que las mypes inviertan en equipos más eficientes",
+      "id": "nacional-1-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 18 de diciembre: Epicentro del sismo según CSN",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/campanas/publirreportaje/fogapi-y-caja-piura-impulsan-creditos-para-que-las-mypes-inviertan-en-equipos-mas-eficientes-noticia-1723226",
-      "image_url": "https://f.rpp-noticias.io/2026/12/17/502150_1940588.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_FOGAPI_y_Caja_Piura_impulsan_credit.jpg",
-      "date": "Thu, 17 Dec 2026 12:00:15 -0500",
-      "date_formatted": "17 Dic • 12:00 PM",
-      "date_full": "17 de Diciembre de 2026, 12:00 PM",
-      "timestamp": 1797526815,
-      "summary": "Con las Garantías Ambientales de FOGAPI, los emprendedores podrán solicitar créditos en Caja Piura para renovar su maquinaria, reducir costos de operación y hacer más competitivos sus negocios."
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-17-de-diciembre-epicentro-del-sismo-segun-csn-live-3763",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Temblor_en_Chile_hoy_18_de_diciembr.jpg",
+      "date": "Thu, 17 Dec 2026 11:09:45 -0500",
+      "date_formatted": "17 Dic • 11:09 AM",
+      "date_full": "17 de Diciembre de 2026, 11:09 AM",
+      "timestamp": 1797523785,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 18 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     }
   ]
 }
