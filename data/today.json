@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-18",
-  "updated_at": "18 de Diciembre de 2026 a las 1:17 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-18T13:17:25.255065-05:00",
+  "updated_at": "18 de Diciembre de 2026 a las 3:11 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-18T15:11:46.955814-05:00",
   "stats": {
-    "total": 61,
+    "total": 58,
     "portadas": 4,
     "regional": 24,
-    "nacional": 9,
-    "internacional": 24
+    "nacional": 8,
+    "internacional": 22
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797617845,
+      "timestamp": 1797624706,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797617845,
+      "timestamp": 1797624706,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797617845,
+      "timestamp": 1797624706,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 18 de Diciembre de 2026."
     },
     {
@@ -68,26 +68,206 @@
       "date": "2026-12-18",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 18 de Diciembre de 2026",
-      "timestamp": 1797617845,
+      "timestamp": 1797624706,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 18 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Comision_de_",
-      "title": "Comisión de Ética de la Cámara de Diputados aprobó suspender por 120 días a Heber López",
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Precio de las verduras sube en Lima: ¿cuánto cuestan la cebolla, la zanahoria y la papa?",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/18/precio-de-las-verduras-sube-en-lima-cuanto-cuestan-la-cebolla-la-zanahoria-y-la-papa/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/orig-1797598395218.jpg",
+      "local_image": "images/today/2026-12-18_Diario_Sin_Fronteras_Puno_Precio_de_las_verduras_sube_en_Lim.jpg",
+      "date": "2026-12-18T15:11:43",
+      "date_formatted": "Hoy • 3:11 PM",
+      "date_full": "18 de Diciembre de 2026, 3:11 PM",
+      "timestamp": 1797624703,
+      "summary": "En medio de las consecuencias que vienen dejando las lluvias en el interior del país por el fenómeno El Niño y a"
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_La_C",
+      "title": "La Cámara Alta alemana aprueba estudiar la prohibición del partido ultraderechista AfD",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/europa/20261218-la-c%C3%A1mara-alta-alemana-aprueba-estudiar-la-prohibici%C3%B3n-del-partido-ultraderechista-afd",
+      "image_url": "https://s.france24.com/media/display/b8645fe2-27b9-11f0-8713-005056a97e36/w:1024/p:16x9/2025-05-02T103105Z_1479952410_RC2K9EA5W34B_RTRMADP_3_GERMANY-POLITICS-FAR-RIGHT.JPG",
+      "local_image": "images/today/2026-12-18_France_24_en_Espanol_La_Camara_Alta_alemana_aprueba_estu.jpg",
+      "date": "Fri, 18 Dec 2026 20:04:33 GMT",
+      "date_formatted": "Hoy • 3:04 PM",
+      "date_full": "18 de Diciembre de 2026, 3:04 PM",
+      "timestamp": 1797624273,
+      "summary": "La Cámara Alta alemana (Bundesrat) respaldó una moción no vinculante de diez estados federados para crear, junto al Gobierno federal, un grupo de expertos que analice si es viable ilegalizar al partido de extrema derecha..."
+    },
+    {
+      "id": "internacional-6-BBC_Mundo_Queda_en_libert",
+      "title": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EE.UU.",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cqly4yjvr8p6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
+      "local_image": "images/today/2026-12-18_BBC_Mundo_Queda_en_libertad_un_hombre_que_est.jpg",
+      "date": "Fri, 18 Dec 2026 20:01:24 GMT",
+      "date_formatted": "Hoy • 3:01 PM",
+      "date_full": "18 de Diciembre de 2026, 3:01 PM",
+      "timestamp": 1797624084,
+      "summary": "Richard Glossip fue declarado culpable de asesinato en 1997 y su lucha por demostrar su inocencia recibió el apoyo de varias celebridades."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Quizas_si_hu",
+      "title": "\"Quizás si hubiera sido en otro país, no lo cobran\": Alex Valera opinó sobre su tarjeta roja en la final de Liga1 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/politica/congreso/heber-lopez-comision-de-etica-aprobo-suspender-por-120-dias-a-diputado-noticia-1723423",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/200420_1940844.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Comision_de_Etica_de_la_Camara_de_D.jpg",
-      "date": "Fri, 18 Dec 2026 13:05:54 -0500",
-      "date_formatted": "Hoy • 1:05 PM",
-      "date_full": "18 de Diciembre de 2026, 1:05 PM",
-      "timestamp": 1797617154,
-      "summary": "El informe final fue aprobado por la Comisión de Ética de la Cámara Baja este viernes, 18 de diciembre. El diputado por Cusco fue detenido el pasado domingo por conducir en estado de ebriedad."
+      "url": "https://rpp.pe/futbol/descentralizado/alex-valera-opino-sobre-su-tarjeta-roja-en-la-final-universitario-vs-alianza-lima-por-la-liga1-2026-quizas-si-hubiera-sido-en-otro-pais-no-lo-cobran-noticia-1723443",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/045004_1940875.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Quizas_si_hubiera_sido_en_otro_pai.jpg",
+      "date": "Fri, 18 Dec 2026 15:01:14 -0500",
+      "date_formatted": "Hoy • 3:01 PM",
+      "date_full": "18 de Diciembre de 2026, 3:01 PM",
+      "timestamp": 1797624074,
+      "summary": "El delantero de Universitario reconoció su responsabilidad por la expulsión ante Alianza Lima y pidió disculpas por su error."
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Just",
+      "id": "nacional-5-RPP_Noticias_Rumbo_a_Spor",
+      "title": "Rumbo a Sporting Cristal: Francisco Arancibia se despidió de Garcilaso previo a su fichaje como delantero rimense",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-francisco-arancibia-se-despidio-de-garcilaso-previo-a-su-fichaje-como-delantero-rimense-noticia-1723440",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/314431_1940874.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Rumbo_a_Sporting_Cristal_Francisco.jpg",
+      "date": "Fri, 18 Dec 2026 14:55:35 -0500",
+      "date_formatted": "Hoy • 2:55 PM",
+      "date_full": "18 de Diciembre de 2026, 2:55 PM",
+      "timestamp": 1797623735,
+      "summary": "El chileno Francisco Arancibia usó sus redes sociales para dar un último mensaje como futbolista de Deportivo Garcilaso. La Florida lo espera."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Municipalida",
+      "title": "Municipalidad de Lima aprueba que avenida Garcilaso de la Vega pase a llamarse Mario Vargas Llosa",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/municipalidad-de-lima-aprueba-que-avenida-garcilaso-de-la-vega-pase-a-llamarse-mario-vargas-llosa-noticia-1723424",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/492549_1940849.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Municipalidad_de_Lima_aprueba_que_a.jpg",
+      "date": "Fri, 18 Dec 2026 14:50:50 -0500",
+      "date_formatted": "Hoy • 2:50 PM",
+      "date_full": "18 de Diciembre de 2026, 2:50 PM",
+      "timestamp": 1797623450,
+      "summary": "La comuna limeña aprobó el cambio de denominación en homenaje al Premio Nobel de Literatura. Además, busca asignar el nombre del Inca Garcilaso de la Vega a otra vía o parque."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Miren_como_m",
+      "title": "“Miren cómo me toca salir”: De la Espriella reapareció en público detrás una cápsula blindada por seguridad [VIDEO]",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/colombia/abelardo-de-la-espriella-reaparecio-en-publico-detras-una-capsula-blindada-por-seguridad-video-noticia-1723425",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/af5dbf-5f45-4e7e-b9c3-8b4190fa2556-hd-web-1940872mp4_1940873.jpg",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Miren_como_me_toca_salir_De_la_E.jpg",
+      "date": "Fri, 18 Dec 2026 14:40:37 -0500",
+      "date_formatted": "Hoy • 2:40 PM",
+      "date_full": "18 de Diciembre de 2026, 2:40 PM",
+      "timestamp": 1797622837,
+      "summary": "El presidente de Colombia denunció un intento de atentado a principios de diciembre, cuando se encontraba en un helicóptero en Pasto, al suroeste del país."
+    },
+    {
+      "id": "internacional-3-El_Pais_Internacional_La_",
+      "title": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/EKTMDJ2JOBHTPHEWPC4DC3QISU.JPG?auth=8102a07493fd434cc8ef6834f018142cd9b5ec5ed9ed03d61eb217c240656466",
+      "local_image": "images/today/2026-12-18_El_Pais_Internacional_La_Fiscalia_Europea_investiga_a_un.jpg",
+      "date": "Fri, 18 Dec 2026 19:36:20 GMT",
+      "date_formatted": "Hoy • 2:36 PM",
+      "date_full": "18 de Diciembre de 2026, 2:36 PM",
+      "timestamp": 1797622580,
+      "summary": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado"
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Que_es_Teled",
+      "title": "¿Qué es Teledengue y cómo funciona el servicio de seguimiento médico para pacientes?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/videos/actualidad/dengue-teledengue-brinda-seguimiento-medico-a-pacientes-en-sus-domicilios-noticia-1723444",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/ledengue-2026-12-18-14-31-19-24601-1940870mp4_1940871.jpg",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Que_es_Teledengue_y_como_funciona.jpg",
+      "date": "Fri, 18 Dec 2026 14:33:22 -0500",
+      "date_formatted": "Hoy • 2:33 PM",
+      "date_full": "18 de Diciembre de 2026, 2:33 PM",
+      "timestamp": 1797622402,
+      "summary": "Más de 4 000 personas han recibido seguimiento mediante este servicio de telemedicina de Essalud."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Cons",
+      "title": "\"Consumo, luego existo\": Boligán caricaturiza la Navidad en París",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/programas/carrusel-de-las-artes/20261218-consumo-luego-existo-bolig%C3%A1n-caricaturiza-la-navidad-en-par%C3%ADs",
+      "image_url": "https://s.france24.com/media/display/d770b4bc-fb11-11f1-8a70-216aed18483f/w:1024/p:16x9/Carrusel-de-las-Artes-1.jpeg",
+      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Consumo_luego_existo_Boligan_ca.jpg",
+      "date": "Fri, 18 Dec 2026 19:26:45 GMT",
+      "date_formatted": "Hoy • 2:26 PM",
+      "date_full": "18 de Diciembre de 2026, 2:26 PM",
+      "timestamp": 1797622005,
+      "summary": "En plena temporada navideña, marcada por las compras y el consumo masivo, el caricaturista e ilustrador cubano-mexicano Ángel Boligán presenta en París \"Je consomme, donc je suis\" (\"Consumo, luego existo\"), una exposició..."
+    },
+    {
+      "id": "internacional-3-France_24_en_Espanol_Eise",
+      "title": "Eisenkot ratifica que Israel seguirá ocupando Gaza y no descarta desarmar \"a la fuerza\" a Hamás",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
+      "image_url": "https://s.france24.com/media/display/3abb4bf4-fb0d-11f1-b41e-dda51d11c6f2/w:1024/p:16x9/FOTO-PORTADA-ISRAEL-GAZA-NO-RETIRO.jpg",
+      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Eisenkot_ratifica_que_Israel_seguir.jpg",
+      "date": "Fri, 18 Dec 2026 18:54:09 GMT",
+      "date_formatted": "Hoy • 1:54 PM",
+      "date_full": "18 de Diciembre de 2026, 1:54 PM",
+      "timestamp": 1797620049,
+      "summary": "En su primera visita a la frontera con Gaza, el primer ministro israelí afirmó que la presencia militar de Israel en la franja palestina no terminará \"en un futuro próximo\" hasta \"desmantelar el poder militar y de gobier..."
+    },
+    {
+      "id": "internacional-4-BBC_Mundo_Que_logro_en_su",
+      "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/04f5/live/bbca22a0-fb09-11f1-a65e-c357c97eeb8b.png",
+      "local_image": "images/today/2026-12-18_BBC_Mundo_Que_logro_en_su_carrera_la_nina_que.jpg",
+      "date": "Fri, 18 Dec 2026 18:51:59 GMT",
+      "date_formatted": "Hoy • 1:51 PM",
+      "date_full": "18 de Diciembre de 2026, 1:51 PM",
+      "timestamp": 1797619919,
+      "summary": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género."
+    },
+    {
+      "id": "internacional-1-El_Pais_Internacional_El_",
+      "title": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/R27CTIYZGNBZXFDVG4ILIQRTHU.jpg?auth=224b009417b6061d75d5baf997820eec6fb8d9ac2d6ee41cd8ad4a903489353d",
+      "local_image": "images/today/2026-12-18_El_Pais_Internacional_El_Gobierno_envia_a_PP_y_Vox_docume.jpg",
+      "date": "Fri, 18 Dec 2026 18:08:39 GMT",
+      "date_formatted": "Hoy • 1:08 PM",
+      "date_full": "18 de Diciembre de 2026, 1:08 PM",
+      "timestamp": 1797617319,
+      "summary": "Los textos incluyen información sobre el marco financiero plurianual europeo, los acuerdos sobre Gibraltar o Ceuta"
+    },
+    {
+      "id": "internacional-4-France_24_en_Espanol_Just",
       "title": "Justin Timberlake revela que sufrió abusos sexuales a los tres años en una guardería",
       "category": "internacional",
       "category_label": "Internacional",
@@ -102,7 +282,7 @@
       "summary": "En el documental \"Timberlake\", que se estrenó en la plataforma 'Apple TV', el cantante Justin Timberlake cuenta que sufrió abusos sexuales en una guardería de una iglesia bautista de Memphis, en el marco de un escándalo ..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_EE_U",
+      "id": "internacional-5-France_24_en_Espanol_EE_U",
       "title": "EE. UU. podría sufrir una caída histórica de su población por la políticas migratorias de Trump",
       "category": "internacional",
       "category_label": "Internacional",
@@ -115,36 +295,6 @@
       "date_full": "18 de Diciembre de 2026, 1:04 PM",
       "timestamp": 1797617046,
       "summary": "🇺🇸 Estados Unidos podría sufrir una caída histórica de su población debido a las políticas migratorias del presidente Donald Trump. En 2023 Estados Unidos ganó 3,6 millones de habitantes gracias a la inmigración, pero en..."
-    },
-    {
-      "id": "nacional-2-RPP_Noticias_Julio_Velard",
-      "title": "Julio Velarde prevé que la inflación superará el doble de la meta del BCR al cierre de 2026: Los alimentos que seguirán encareciéndose",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/julio-velarde-preve-que-la-inflacion-superara-el-doble-de-la-meta-del-bcr-al-cierre-2026-los-alimentos-que-seguiran-encareciendose-noticia-1723416",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/235423_1940838.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Julio_Velarde_preve_que_la_inflacio.jpg",
-      "date": "Fri, 18 Dec 2026 13:00:39 -0500",
-      "date_formatted": "Hoy • 1:00 PM",
-      "date_full": "18 de Diciembre de 2026, 1:00 PM",
-      "timestamp": 1797616839,
-      "summary": "El presidente del Banco Central de Reserva advirtió que los precios de la papa, las verduras y las frutas todavía sentirán los efectos del fenómeno climático durante los próximos meses."
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_Se_sienten_p",
-      "title": "Se sienten pasos: Roberto Martínez está cerca de ser el nuevo técnico de Estados Unidos, según prensa internacional",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/futbol-mundial/seleccion-de-estados-unidos-roberto-martinez-cerca-de-fichar-como-nuevo-entrenador-segun-prensa-internacional-noticia-1723418",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/594859_1940833.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Se_sienten_pasos_Roberto_Martinez.jpg",
-      "date": "Fri, 18 Dec 2026 13:00:18 -0500",
-      "date_formatted": "Hoy • 1:00 PM",
-      "date_full": "18 de Diciembre de 2026, 1:00 PM",
-      "timestamp": 1797616818,
-      "summary": "Roberto Martínez está en negociaciones avanzadas para firmar como nuevo DT de la Selección de Estados Unidos."
     },
     {
       "id": "regional-1-Pachamama_Radio_Puno_Mas_",
@@ -162,21 +312,6 @@
       "summary": "Más de 20 comunidades de San Antón alertan sobre contaminación del río Ramis atribuida a minería ilegal y exigen agua segura para sus familias"
     },
     {
-      "id": "internacional-1-El_Pais_Internacional_Ult",
-      "title": "Última hora de la actualidad política, en directo | El Gobierno envía a PP y Vox la documentación que solicitaron: 2.200 páginas de datos e informes",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/espana/2026-12-18/ultima-hora-de-la-actualidad-politica-en-directo.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/PXMAYQMKC5FK7CCWTL4YMH7TTY.jpg?auth=3239ddce4b74eba9abccf03b8f227e4d7fa19c29b58eae6ba0410e9c74d6ea0d",
-      "local_image": "images/today/2026-12-18_El_Pais_Internacional_Ultima_hora_de_la_actualidad_politi.jpg",
-      "date": "Fri, 18 Dec 2026 17:52:19 GMT",
-      "date_formatted": "Hoy • 12:52 PM",
-      "date_full": "18 de Diciembre de 2026, 12:52 PM",
-      "timestamp": 1797616339,
-      "summary": "Illa y Puigdemont concluyen su primer encuentro en Cataluña tras el regreso del expresident | Alvise Pérez responde tras la detención de tres empresarios por la presunta financiación ilegal de SALF: “Nos vemos en los tri..."
-    },
-    {
       "id": "regional-2-Pachamama_Radio_Puno_Obre",
       "title": "Obreros paralizan obra del centro de salud Simón Bolívar en Puno por despidos, pagos incompletos y falta de seguridad",
       "category": "regional",
@@ -190,21 +325,6 @@
       "date_full": "18 de Diciembre de 2026, 12:49 PM",
       "timestamp": 1797616188,
       "summary": "Construcción civil paraliza obra del centro de salud Simón Bolívar de Puno por despidos, pagos incompletos y falta de seguridad laboral"
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Como_evitar_",
-      "title": "¿Cómo evitar el contagio de leptospirosis? Epidemiólogo Percy Minaya explica cómo prevenir la enfermedad",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/como-evitar-el-contagio-de-leptospirosis-epidemiologo-percy-minaya-explica-como-prevenir-la-enfermedad-noticia-1723397",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/naya-2026-12-18-12-24-22-14754-1940825mp4_1940826.jpg",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Como_evitar_el_contagio_de_leptosp.jpg",
-      "date": "Fri, 18 Dec 2026 12:45:02 -0500",
-      "date_formatted": "Hoy • 12:45 PM",
-      "date_full": "18 de Diciembre de 2026, 12:45 PM",
-      "timestamp": 1797615902,
-      "summary": "El epidemiólogo señaló que la leptospirosis puede permanecer \"mucho tiempo\" en los animales. Además, advirtió que, a través de la orina, se secreta la bacteria."
     },
     {
       "id": "regional-3-Pachamama_Radio_Puno_Acci",
@@ -223,33 +343,18 @@
     },
     {
       "id": "internacional-2-BBC_Mundo_Quienes_son_Ale",
-      "title": "Quiénes son Alexander Granko Arteaga e Iván Hernández Dala, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
+      "title": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "BBC Mundo",
       "url": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
       "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/9a3d/live/2b7ed8d0-fa5a-11f1-83aa-1be806eb3ef7.jpg",
-      "local_image": "images/today/2026-12-18_BBC_Mundo_Quienes_son_Alexander_Granko_Arteag.jpg",
+      "local_image": "images/today/2026-12-18_BBC_Mundo_Quienes_son_Alexander_Granko_e_Ivan.jpg",
       "date": "Fri, 18 Dec 2026 17:38:08 GMT",
       "date_formatted": "Hoy • 12:38 PM",
       "date_full": "18 de Diciembre de 2026, 12:38 PM",
       "timestamp": 1797615488,
       "summary": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_Un_sismo_de_",
-      "title": "Un sismo de magnitud 3.5 remeció la región Arequipa esta tarde",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/arequipa/arequipa-sismo-de-magnitud-35-remecio-la-region-esta-tarde-noticia-1723419",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/073507_1940829.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Un_sismo_de_magnitud_3_5_remecio_la.jpg",
-      "date": "Fri, 18 Dec 2026 12:35:05 -0500",
-      "date_formatted": "Hoy • 12:35 PM",
-      "date_full": "18 de Diciembre de 2026, 12:35 PM",
-      "timestamp": 1797615305,
-      "summary": "El epicentro del sismo se ubicó a 11 kilómetros al suroeste de Cotahuasi, en la provincia de La Unión, reportó el Instituto Geofísico del Perú."
     },
     {
       "id": "regional-4-Pachamama_Radio_Puno_Ayac",
@@ -267,21 +372,6 @@
       "summary": "La exigencia de investigar presuntos actos de corrupción y casos de favoritismo laboral en la Universidad Nacional Autónoma de Huanta motivó la toma de su local administrativo principal. Desde tempranas…"
     },
     {
-      "id": "nacional-6-RPP_Noticias_Amazonas_agr",
-      "title": "Amazonas: agricultor de 73 años que sufrió un infarto necesita ser trasladado al Hospital Dos de Mayo",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/rotafono/servicios-publicos/amazonas-agricultor-de-73-anos-que-sufrio-un-infarto-necesita-ser-trasladado-al-hospital-dos-de-mayo-noticia-1723417",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/484448_1940830.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Amazonas_agricultor_de_73_anos_que.jpg",
-      "date": "Fri, 18 Dec 2026 12:29:47 -0500",
-      "date_formatted": "Hoy • 12:29 PM",
-      "date_full": "18 de Diciembre de 2026, 12:29 PM",
-      "timestamp": 1797614987,
-      "summary": "Rotafono de RPP | Hijo de paciente pide la evacuación de emergencia desde el Hospital Regional Virgen de Fátima de Chachapoyas al Hospital Nacional Dos de Mayo, en Lima."
-    },
-    {
       "id": "regional-1-Diario_Los_Andes_Puno_Mas",
       "title": "Más de 800 casos desbordan capacidad de la Unidad de Flagrancia en Juliaca",
       "category": "regional",
@@ -289,7 +379,7 @@
       "source": "Diario Los Andes (Puno)",
       "url": "https://losandes.com.pe/mas-de-800-casos-desbordan-capacidad-de-la-unidad-de-flagrancia-en-juliaca/",
       "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-10.jpg",
-      "local_image": "images/today/2026-12-18_Diario_Los_Andes_Puno_Mas_de_800_casos_desbordan_capacida.jpg",
+      "local_image": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-5-10.jpg",
       "date": "2026-12-18T12:27:45",
       "date_formatted": "Hoy • 12:27 PM",
       "date_full": "18 de Diciembre de 2026, 12:27 PM",
@@ -312,7 +402,7 @@
       "summary": "La compensación económica es por la difusión de unas fotografías del torero acompañado de una mujer en una cafetería en Londres"
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Erne",
+      "id": "internacional-6-France_24_en_Espanol_Erne",
       "title": "Ernesto Castañeda: “Hay menos migrantes de los que necesita el mercado laboral de EE. UU.”",
       "category": "internacional",
       "category_label": "Internacional",
@@ -325,21 +415,6 @@
       "date_full": "18 de Diciembre de 2026, 12:26 PM",
       "timestamp": 1797614770,
       "summary": "En el marco del Día Internacional del Migrante, el endurecimiento de las políticas migratorias marca el panorama mundial. Estados Unidos asegura haber batido récords de arrestos y deportaciones en 2026, mientras registra..."
-    },
-    {
-      "id": "internacional-4-France_24_en_Espanol_Suda",
-      "title": "Sudán, anatomía de una guerra olvidada",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261218-sud%C3%A1n-anatom%C3%ADa-de-una-guerra-olvidada",
-      "image_url": "https://s.france24.com/media/display/a21dbbd4-f96d-11f1-9601-b345180e84f4/w:1024/p:16x9/WEB-PORTADA-ESPECIALES-15DIC-SUDAN-GUERRA.png",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Sudan_anatomia_de_una_guerra_olvid.jpg",
-      "date": "Fri, 18 Dec 2026 17:16:43 GMT",
-      "date_formatted": "Hoy • 12:16 PM",
-      "date_full": "18 de Diciembre de 2026, 12:16 PM",
-      "timestamp": 1797614203,
-      "summary": "Es poco probable que Sudán aparezca entre los hechos más relevantes de 2026, aun cuando la guerra en su territorio ha provocado la mayor crisis humanitaria del mundo. A punto de cumplirse cuatro años del conflicto, repas..."
     },
     {
       "id": "regional-2-Diario_Los_Andes_Puno_Pro",
@@ -402,7 +477,7 @@
       "summary": "A dos semanas de cerrar el año, la Red de Estudios para el Desarrollo (REDES) identificó el estancamiento económico y las dificultades en la gestión de la inversión pública como…"
     },
     {
-      "id": "internacional-6-BBC_Mundo_Sicilia_aprueba",
+      "id": "internacional-7-BBC_Mundo_Sicilia_aprueba",
       "title": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
       "category": "internacional",
       "category_label": "Internacional",
@@ -447,36 +522,6 @@
       "summary": "Óscar Cáceres asegura que ejecutó 124 obras y 84 kilómetros de recapado asfaltado durante su gestión municipal en San Román"
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Los_",
-      "title": "Los estrenos de ‘Avengers: Doomsday’ y ‘Duna: Parte Tres’ se toman los cines",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-los-estrenos-de-avengers-doomsday-y-duna-parte-tres-se-toman-los-cines",
-      "image_url": "https://s.france24.com/media/display/37f24eda-faff-11f1-a316-216aed18483f/w:1024/p:16x9/ES-20261218-084311-084451-CS.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Los_estrenos_de_Avengers_Doomsday.jpg",
-      "date": "Fri, 18 Dec 2026 16:45:10 GMT",
-      "date_formatted": "Hoy • 11:45 AM",
-      "date_full": "18 de Diciembre de 2026, 11:45 AM",
-      "timestamp": 1797612310,
-      "summary": "Los fanáticos del cine viven una semana de grandes estrenos: ‘Avengers: Doomsday’ y ‘Duna: Parte Tres’ llegan para conquistar las salas este fin de semana. La primera sucede a ‘Avengers: Endgame’, una de las películas má..."
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_Mang",
-      "title": "Mangione enfrenta sentencia por el presunto asesinato del CEO de UnitedHealthcare en EE. UU.",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-mangione-enfrenta-sentencia-por-el-presunto-asesinato-del-ceo-de-unitedhealthcare-en-ee-uu",
-      "image_url": "https://s.france24.com/media/display/7c01e76c-fafe-11f1-83a6-216aed18483f/w:1024/p:16x9/ES-20261218-084046-084244-CS.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Mangione_enfrenta_sentencia_por_el.jpg",
-      "date": "Fri, 18 Dec 2026 16:43:30 GMT",
-      "date_formatted": "Hoy • 11:43 AM",
-      "date_full": "18 de Diciembre de 2026, 11:43 AM",
-      "timestamp": 1797612210,
-      "summary": "Luigi Mangione será sentenciado este 18 de diciembre por cargos federales de acoso relacionados con el asesinato en 2024 de Brian Thompson, director ejecutivo de UnitedHealthcare, en Estados Unidos. Los fiscales solicita..."
-    },
-    {
       "id": "regional-4-Diario_Los_Andes_Puno_Mat",
       "title": "Matan a balazos a hombre mientras lavaba su vehículo en caracoto",
       "category": "regional",
@@ -490,51 +535,6 @@
       "date_full": "18 de Diciembre de 2026, 11:43 AM",
       "timestamp": 1797612209,
       "summary": "Cuando lavaba su vehículo, Máximo Ch. Y. (50) fue atacado a balazos por dos sujetos que se desplazaban en una motocicleta. El crimen ocurrió la tarde de este jueves 17 de diciembre, en el sector de Limacucho, zona de Can..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Guer",
-      "title": "Guerra en Ucrania: el día a día de las centrales que Rusia intenta destruir",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-guerra-en-ucrania-el-d%C3%ADa-a-d%C3%ADa-de-las-centrales-que-rusia-intenta-destruir",
-      "image_url": "https://s.france24.com/media/display/d92ead90-fafd-11f1-ad35-216aed18483f/w:1024/p:16x9/ES-20261218-083614-083844-CS.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Guerra_en_Ucrania_el_dia_a_dia_de.jpg",
-      "date": "Fri, 18 Dec 2026 16:41:48 GMT",
-      "date_formatted": "Hoy • 11:41 AM",
-      "date_full": "18 de Diciembre de 2026, 11:41 AM",
-      "timestamp": 1797612108,
-      "summary": "En el quinto invierno de guerra en Ucrania, las infraestructuras energéticas siguen siendo blanco prioritario de los ataques rusos. Mientras los misiles caen, equipos como el grupo energético DTEK han aprendido a reparar..."
-    },
-    {
-      "id": "internacional-8-France_24_en_Espanol_Depo",
-      "title": "Deportaciones y la ruta al norte: testimonios de migrantes guatemaltecos ante las políticas de Trump",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261218-deportaciones-y-la-ruta-al-norte-testimonios-de-migrantes-guatemaltecos-ante-las-pol%C3%ADticas-de-trump",
-      "image_url": "https://s.france24.com/media/display/53d6b264-fafd-11f1-81d8-216aed18483f/w:1024/p:16x9/ES-20261218-083337-083538-CS-01.jpg",
-      "local_image": "images/today/2026-12-18_France_24_en_Espanol_Deportaciones_y_la_ruta_al_norte_t.jpg",
-      "date": "Fri, 18 Dec 2026 16:37:58 GMT",
-      "date_formatted": "Hoy • 11:37 AM",
-      "date_full": "18 de Diciembre de 2026, 11:37 AM",
-      "timestamp": 1797611878,
-      "summary": "Alrededor de 70.000 migrantes han sido deportados a Guatemala en 2026, como consecuencia del endurecimiento de las políticas migratorias del presidente estadounidense Donald Trump. Según testimonios de los recién llegado..."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_BCRP_reduce_",
-      "title": "BCRP reduce a 3% la proyección de crecimiento de la economía peruana para el 2026, pero mantiene el estimado para 2027",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/bcrp-reduce-a-3-la-proyeccion-de-crecimiento-de-la-economia-peruana-para-el-2026-noticia-1723402",
-      "image_url": "https://f.rpp-noticias.io/2026/12/18/023402_1940791.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_BCRP_reduce_a_3_la_proyeccion_de_c.jpg",
-      "date": "Fri, 18 Dec 2026 11:14:34 -0500",
-      "date_formatted": "Hoy • 11:14 AM",
-      "date_full": "18 de Diciembre de 2026, 11:14 AM",
-      "timestamp": 1797610474,
-      "summary": "Julio Velarde, presidente del Banco Central de Reserva, explicó que el mayor impacto de El Niño Costero extraordinario afectaría principalmente a la pesca, la agricultura y otras actividades productivas."
     },
     {
       "id": "internacional-5-El_Pais_Internacional_El_",
@@ -552,22 +552,7 @@
       "summary": "El partido ha recopilado datos de unas 5.000 sedes territoriales y asegura al magistrado del ‘caso Leire Díez’ que todo tiene “completa regularidad y trazabilidad”"
     },
     {
-      "id": "nacional-8-RPP_Noticias_Fichajes_de_",
-      "title": "Fichajes de la Liga1 2027 EN VIVO: así se mueve el mercado peruano con altas y bajas de los equipos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966",
-      "image_url": "https://f.rpp-noticias.io/2026/11/26/242024_1933345.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-18_RPP_Noticias_Fichajes_de_la_Liga1_2027_EN_VIVO.jpg",
-      "date": "Fri, 18 Dec 2026 09:45:20 -0500",
-      "date_formatted": "Hoy • 9:45 AM",
-      "date_full": "18 de Diciembre de 2026, 9:45 AM",
-      "timestamp": 1797605120,
-      "summary": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027."
-    },
-    {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Esta es la relación de heridos de la volcadura de una combi en la vía a Tiquillaca",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -582,7 +567,7 @@
       "summary": "El Hospital Regional Manuel Núñez Butrón de Puno actualizó la información sobre el accidente de tránsito ocurrido la mañana de este 18"
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Sismo de magnitud 7.2 remeció el norte de Japón y Perú descartó alerta de tsunami",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -597,7 +582,7 @@
       "summary": "Un fuerte sismo de magnitud 7.2 sacudió el norte de Japón este viernes 19 de diciembre, según informó la Agencia Meteorológica de"
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -613,7 +598,7 @@
     },
     {
       "id": "internacional-5-BBC_Mundo_La_tragica_muer",
-      "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
+      "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia para que se haga justicia",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "BBC Mundo",
@@ -627,7 +612,7 @@
       "summary": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora."
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "San Antón: más de 120 estudiantes cantaron villancicos en quechua e inglés",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +642,7 @@
       "summary": "El triple campeón del mundo fue detenido la noche del miércoles. La abogada de la víctima afirma que la intentó estrangular"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Se ‘tiran la bola’ para no resolver escrito en ICAP, cuando las elecciones son el sábado",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -687,21 +672,6 @@
       "summary": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
     },
     {
-      "id": "internacional-8-BBC_Mundo_Lo_que_los_sobr",
-      "title": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/934a/live/de489b20-fade-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "local_image": "images/today/2026-12-18_BBC_Mundo_Lo_que_los_sobrevivientes_de_la_tra.jpg",
-      "date": "Fri, 18 Dec 2026 11:54:24 GMT",
-      "date_formatted": "Hoy • 6:54 AM",
-      "date_full": "18 de Diciembre de 2026, 6:54 AM",
-      "timestamp": 1797594864,
-      "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanició..."
-    },
-    {
       "id": "internacional-4-El_Pais_Internacional_Det",
       "title": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
       "category": "internacional",
@@ -717,23 +687,23 @@
       "summary": "Los arrestados figuran en un informe policial enviado al Supremo que cifra en 180.713 euros la cantidad bajo sospecha destinada a la campaña en la que SALF logró tres europarlamentarios"
     },
     {
-      "id": "internacional-3-El_Pais_Internacional_El_",
-      "title": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/HBOPH4IPX5DDNO3DXWTXKR45HE.jpg?auth=9bad2a6082bcfafa2d7cfe13f9e16cfd0b61d4e1ebc63ebe5d6bc33f97f5c031",
-      "local_image": "images/today/2026-12-18_El_Pais_Internacional_El_diputado_de_Vox_Jose_Maria_Sanch.jpg",
-      "date": "Fri, 18 Dec 2026 10:14:53 GMT",
-      "date_formatted": "Hoy • 5:14 AM",
-      "date_full": "18 de Diciembre de 2026, 5:14 AM",
-      "timestamp": 1797588893,
-      "summary": "El parlamentario asegura que tiene una “relación mercantil” con el grupo ultra en Bruselas, pero figura como asistente personal en el registro de la Eurocámara"
+      "id": "nacional-1-RPP_Noticias_Precio_del_d",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 18 de diciembre del 2026",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-18-de-diciembre-del-2026-noticia-1723351",
+      "image_url": "https://f.rpp-noticias.io/2025/08/25/423342_1784718.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
+      "date": "Fri, 18 Dec 2026 06:05:39 -0500",
+      "date_formatted": "Hoy • 6:05 AM",
+      "date_full": "18 de Diciembre de 2026, 6:05 AM",
+      "timestamp": 1797591939,
+      "summary": "En Perú, el tipo de cambio para hoy viernes 18 de diciembre es de  S/3.47 según el Banco Central de Reserva Del Perú."
     },
     {
-      "id": "internacional-7-BBC_Mundo_Trump_dice_que_",
-      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
+      "id": "internacional-8-BBC_Mundo_Trump_dice_que_",
+      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "BBC Mundo",
@@ -747,7 +717,7 @@
       "summary": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales."
     },
     {
-      "id": "nacional-4-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-3-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy viernes 18 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -837,7 +807,7 @@
       "summary": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Este viernes 18 inicia el juicio oral contra Roberto Sánchez por presuntas declaraciones falsas ante la ONPE",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -852,22 +822,7 @@
       "summary": "El Poder Judicial dará inicio este viernes 18 de diciembre al juicio oral contra Roberto Sánchez Palomino, actual jefe del Gabinete de"
     },
     {
-      "id": "internacional-4-BBC_Mundo_Que_dice_la_nue",
-      "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/993e/live/1f33c780-fa54-11f1-8842-a7f17367fb32.jpg",
-      "local_image": "images/today/2026-12-18_BBC_Mundo_Que_dice_la_nueva_ley_Epstein_apro.jpg",
-      "date": "Fri, 18 Dec 2026 03:02:34 GMT",
-      "date_formatted": "17 Dic • 10:02 PM",
-      "date_full": "17 de Diciembre de 2026, 10:02 PM",
-      "timestamp": 1797562954,
-      "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto."
-    },
-    {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "¡Adiós al cautiverio! Francia aplica la ley que prohíbe los espectáculos con orcas y delfines",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -880,21 +835,6 @@
       "date_full": "17 de Diciembre de 2026, 9:54 PM",
       "timestamp": 1797562478,
       "summary": "Francia marcó un precedente clave en la protección de la fauna silvestre al entrar oficialmente en la etapa de aplicación de la"
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Puno: Más de 1,500 productores reciben apoyo ante heladas y El Niño",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/17/puno-mas-de-1500-productores-reciben-apoyo-ante-heladas-y-el-nino/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-7.49.31-PM.jpeg",
-      "local_image": "images/today/2026-12-18_Diario_Sin_Fronteras_Puno_Puno_Mas_de_1_500_productores_reci.jpg",
-      "date": "2026-12-17T19:57:17",
-      "date_formatted": "17 Dic • 7:57 PM",
-      "date_full": "17 de Diciembre de 2026, 7:57 PM",
-      "timestamp": 1797555437,
-      "summary": "Más de 1,500 productores agropecuarios del distrito de Mañazo, en Puno, recibieron insumos del Ministerio de Desarrollo Agrario y Riego (Midagri), a"
     },
     {
       "id": "regional-7-Diario_Los_Andes_Puno_Ele",
@@ -925,6 +865,21 @@
       "date_full": "17 de Diciembre de 2026, 4:20 PM",
       "timestamp": 1797542425,
       "summary": "El 47.9 % de las postulaciones universitarias registradas desde Puno en 2025 se dirigió a otras regiones. Según el CAPPES, de las 61 mil 961 postulaciones, 29 mil 697 buscaron vacantes fuera del departamento, un aumento ..."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_FOGAPI_y_Caj",
+      "title": "FOGAPI y Caja Piura impulsan créditos para que las mypes inviertan en equipos más eficientes",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/campanas/publirreportaje/fogapi-y-caja-piura-impulsan-creditos-para-que-las-mypes-inviertan-en-equipos-mas-eficientes-noticia-1723226",
+      "image_url": "https://f.rpp-noticias.io/2026/12/17/502150_1940588.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-18_RPP_Noticias_FOGAPI_y_Caja_Piura_impulsan_credit.jpg",
+      "date": "Thu, 17 Dec 2026 12:00:15 -0500",
+      "date_formatted": "17 Dic • 12:00 PM",
+      "date_full": "17 de Diciembre de 2026, 12:00 PM",
+      "timestamp": 1797526815,
+      "summary": "Con las Garantías Ambientales de FOGAPI, los emprendedores podrán solicitar créditos en Caja Piura para renovar su maquinaria, reducir costos de operación y hacer más competitivos sus negocios."
     }
   ]
 }
