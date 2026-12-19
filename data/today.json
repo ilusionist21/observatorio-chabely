@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-19",
-  "updated_at": "19 de Diciembre de 2026 a las 12:48 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-19T12:48:11.394844-05:00",
+  "updated_at": "19 de Diciembre de 2026 a las 2:23 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-19T14:23:34.500986-05:00",
   "stats": {
-    "total": 59,
+    "total": 58,
     "portadas": 4,
     "regional": 24,
     "nacional": 9,
-    "internacional": 22
+    "internacional": 21
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-19",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 19 de Diciembre de 2026",
-      "timestamp": 1797702491,
+      "timestamp": 1797708214,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 19 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-19",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 19 de Diciembre de 2026",
-      "timestamp": 1797702491,
+      "timestamp": 1797708214,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 19 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-19",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 19 de Diciembre de 2026",
-      "timestamp": 1797702491,
+      "timestamp": 1797708214,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 19 de Diciembre de 2026."
     },
     {
@@ -68,11 +68,161 @@
       "date": "2026-12-19",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 19 de Diciembre de 2026",
-      "timestamp": 1797702491,
+      "timestamp": 1797708214,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 19 de Diciembre de 2026."
     },
     {
+      "id": "nacional-1-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 19 de diciembre: Epicentro del sismo según CSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-19-de-diciembre-epicentro-del-sismo-segun-csn-live-3766",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Temblor_en_Chile_hoy_19_de_diciembr.jpg",
+      "date": "Sat, 19 Dec 2026 14:09:45 -0500",
+      "date_formatted": "Hoy • 2:09 PM",
+      "date_full": "19 de Diciembre de 2026, 2:09 PM",
+      "timestamp": 1797707385,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 19 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
+    },
+    {
+      "id": "internacional-2-El_Pais_Internacional_Res",
+      "title": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0",
+      "local_image": "images/today/2026-12-19_El_Pais_Internacional_Restablecida_la_circulacion_entre_M.jpg",
+      "date": "Sat, 19 Dec 2026 19:09:42 GMT",
+      "date_formatted": "Hoy • 2:09 PM",
+      "date_full": "19 de Diciembre de 2026, 2:09 PM",
+      "timestamp": 1797707382,
+      "summary": "Una avería en el suministro eléctrico ha afectado a ambas vías. Adif ha dado el problema por resuelto en torno a las 20.00"
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Lima_es_un_h",
+      "title": "Lima es un horno: temperatura supera los 31 °C, similar a las de Piura, Chiclayo y Trujillo, según el Senamhi",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/lima-es-un-horno-temperatura-supera-los-31-0c-similar-a-las-de-piura-chiclayo-y-trujillo-segun-el-senamhi-noticia-1723565",
+      "image_url": "https://f.rpp-noticias.io/2026/12/19/324832_1941113.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Lima_es_un_horno_temperatura_super.jpg",
+      "date": "Sat, 19 Dec 2026 14:06:10 -0500",
+      "date_formatted": "Hoy • 2:06 PM",
+      "date_full": "19 de Diciembre de 2026, 2:06 PM",
+      "timestamp": 1797707170,
+      "summary": "La estación Campo de Marte registró 31,3 °C al mediodía de este sábado. Según el Senamhi, la temperatura fue similar a la reportada en Trujillo, Chiclayo y Piura, donde también se superaron los 31 °C."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Serie_A_Mila",
+      "title": "Serie A: Milan logró sacar el empate de local frente a Como 1907",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-como-1907-se-enfrentara-a-milan-por-la-fecha-16-noticia-1723359",
+      "image_url": "https://f.rpp-noticias.io/2026/12/19/1941114.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Serie_A_Milan_logro_sacar_el_empat.jpg",
+      "date": "Sat, 19 Dec 2026 14:05:05 -0500",
+      "date_formatted": "Hoy • 2:05 PM",
+      "date_full": "19 de Diciembre de 2026, 2:05 PM",
+      "timestamp": 1797707105,
+      "summary": "Milan vs Como 1907 se enfrentaron por la Italia - Serie A. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Arsenal_vs_M",
+      "title": "Arsenal vs Manchester United en vivo: ¿a qué hora juegan y dónde ver en directo la fecha 16 de la Premier League?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/arsenal-vs-manchester-united-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-16-premier-league-2026-via-espn-disney-partidos-de-hoy-noticia-1723560",
+      "image_url": "https://f.rpp-noticias.io/2026/12/19/592959_1941107.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Arsenal_vs_Manchester_United_en_viv.jpg",
+      "date": "Sat, 19 Dec 2026 14:03:39 -0500",
+      "date_formatted": "Hoy • 2:03 PM",
+      "date_full": "19 de Diciembre de 2026, 2:03 PM",
+      "timestamp": 1797707019,
+      "summary": "Arsenal vs Manchester United se enfrentarán en el Emirates Stadium (Londres), por la Premier League."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Barcelona_vs",
+      "title": "Barcelona vs Real Sociedad EN VIVO: juegan HOY en el Camp Nou por la fecha 17 de LaLiga 2026-27",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-real-sociedad-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-la-fecha-17-de-laliga-2026-via-espn-y-disney-partidos-de-hoy-noticia-1723389",
+      "image_url": "https://f.rpp-noticias.io/2026/12/18/113911_1940792.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Barcelona_vs_Real_Sociedad_EN_VIVO.jpg",
+      "date": "Sat, 19 Dec 2026 14:00:43 -0500",
+      "date_formatted": "Hoy • 2:00 PM",
+      "date_full": "19 de Diciembre de 2026, 2:00 PM",
+      "timestamp": 1797706843,
+      "summary": "El equipo de Hansi Flick buscará cerrar el año con una victoria ante la Real Sociedad para mantenerse con una gran ventaja en lo más alto de la clasificación del fútbol español."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Huancavelica",
+      "title": "Huancavelica: gobernador regional reconoce que no tenían identificado un sector del cerro Aparinacu como zona de riesgo tras el deslizamiento",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/huancavelica-gobernador-regional-reconoce-que-no-tenian-identificado-un-sector-del-cerro-aparinacu-como-zona-de-riesgo-tras-el-deslizamiento-noticia-1723557",
+      "image_url": "https://f.rpp-noticias.io/2026/12/19/anca3-2026-12-19-13-28-07-30142-1941105mp4_1941106.jpg",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Huancavelica_gobernador_regional_r.jpg",
+      "date": "Sat, 19 Dec 2026 13:52:41 -0500",
+      "date_formatted": "Hoy • 1:52 PM",
+      "date_full": "19 de Diciembre de 2026, 1:52 PM",
+      "timestamp": 1797706361,
+      "summary": "El deslizamiento de lodo y rocas en el distrito de Asención, en Huancavelica, dejó al menos 21 fallecidos, entre ellos, niños, adolescentes y adultos."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_Modelo_de_On",
+      "title": "Modelo de OnlyFans acusada de robar a hombres adinerados fue condenada a cuatro años de prisión",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/celebridades/mia-ventura-la-modelo-de-onlyfans-que-estafaba-a-hombres-adinerados-fue-condenada-a-prision-noticia-1723564",
+      "image_url": "https://f.rpp-noticias.io/2026/12/19/571257_1941100.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Modelo_de_OnlyFans_acusada_de_robar.jpg",
+      "date": "Sat, 19 Dec 2026 13:32:06 -0500",
+      "date_formatted": "Hoy • 1:32 PM",
+      "date_full": "19 de Diciembre de 2026, 1:32 PM",
+      "timestamp": 1797705126,
+      "summary": "La modelo de 29 años utilizaba aplicaciones de citas para acercarse a sus víctimas."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Rein",
+      "title": "Reino Unido: el rey Carlos III se pronuncia en el debate sobre la Cámara de los Lores",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261219-reino-unido-el-rey-carlos-iii-se-pronuncia-en-el-debate-sobre-la-c%C3%A1mara-de-los-lores",
+      "image_url": "https://s.france24.com/media/display/16728826-fbd4-11f1-8ad1-c96e65c7c051/w:1024/p:16x9/ES-20261219-120328-120541-CS.jpg",
+      "local_image": "images/today/2026-12-19_France_24_en_Espanol_Reino_Unido_el_rey_Carlos_III_se_p.jpg",
+      "date": "Sat, 19 Dec 2026 18:09:07 GMT",
+      "date_formatted": "Hoy • 1:09 PM",
+      "date_full": "19 de Diciembre de 2026, 1:09 PM",
+      "timestamp": 1797703747,
+      "summary": "El primer ministro británico, Andy Burnham, propone abolir la histórica Cámara de los Lores y sustituirla por un Senado electo que represente a las naciones y regiones del Reino Unido. La reforma, incluida en su plan de ..."
+    },
+    {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Arequipa tendrá un solo carril de ingreso los domingos por la tarde",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/19/arequipa-tendra-un-solo-carril-de-ingreso-los-domingos-por-la-tarde/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/81490558_2961118340619490_3263267309132709888_n.jpg",
+      "local_image": "images/today/2026-12-19_Diario_Sin_Fronteras_Puno_Arequipa_tendra_un_solo_carril_de.jpg",
+      "date": "2026-12-19T12:53:53",
+      "date_formatted": "Hoy • 12:53 PM",
+      "date_full": "19 de Diciembre de 2026, 12:53 PM",
+      "timestamp": 1797702833,
+      "summary": "El comandante Erick Alarcón anunció que, desde el primer domingo de enero de 2027, el ingreso vehicular a la ciudad de Arequipa"
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Keiko Fujimori sobre la Ley MAPE: El minero artesanal tiene hoy al Estado al lado suyo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -87,7 +237,7 @@
       "summary": "La presidenta Keiko Fujimori promulgó la tarde de ayer en Palacio de Gobierno la Ley de la Pequeña Minería y Minería Artesanal"
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Más de 300 adultos mayores celebraron la Navidad en Yanahuara",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -102,97 +252,7 @@
       "summary": "Más de 300 adultos mayores del Centro Integral del Adulto Mayor (CIAM) de Yanahuara participaron en una chocolatada y festival navideño organizado"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Un_investiga",
-      "title": "Un investigador principal abandona Google y advierte del riesgo de \"un Chernóbil de la IA\"",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/actualidad/un-investigador-principal-abandona-google-y-advierte-del-riesgo-de-un-chernobil-de-la-ia-noticia-1723553",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/065806_1941075.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Un_investigador_principal_abandona.jpg",
-      "date": "Sat, 19 Dec 2026 12:25:01 -0500",
-      "date_formatted": "Hoy • 12:25 PM",
-      "date_full": "19 de Diciembre de 2026, 12:25 PM",
-      "timestamp": 1797701101,
-      "summary": "Neel Nanda, quien encabezó el equipo de interpretabilidad de DeepMind hasta el jueves, advirtió que la extrema competencia lleva a las compañías a adoptar supuestas mejoras sin haber probado sus consecuencias a largo pla..."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_Mujer_que_di",
-      "title": "Mujer que disparó contra la casa de Rihanna utilizó ChatGPT para planear el ataque",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/tiroteo-en-casa-de-rihanna-lo-que-consulto-la-acusada-en-chatgpt-antes-del-ataque-noticia-1723552",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/454845_1941074.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Mujer_que_disparo_contra_la_casa_de.jpg",
-      "date": "Sat, 19 Dec 2026 12:21:36 -0500",
-      "date_formatted": "Hoy • 12:21 PM",
-      "date_full": "19 de Diciembre de 2026, 12:21 PM",
-      "timestamp": 1797700896,
-      "summary": "Nuevos documentos exponen las consultas que realizó la mujer investigada y el estremecedor testimonio de la cantante sobre el ataque a su vivienda."
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_LaLiga_EA_Sp",
-      "title": "LaLiga EA Sports: Valencia no pudo ante la contundencia de Espanyol y perdió por 2 a 0",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-por-la-fecha-17-valencia-recibira-a-espanyol-noticia-1723344",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/1941089.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_LaLiga_EA_Sports_Valencia_no_pudo.jpg",
-      "date": "Sat, 19 Dec 2026 12:20:04 -0500",
-      "date_formatted": "Hoy • 12:20 PM",
-      "date_full": "19 de Diciembre de 2026, 12:20 PM",
-      "timestamp": 1797700804,
-      "summary": "Valencia vs Espanyol se enfrentaron por la España - Primera División. Aquí todos los detalles y resumen del encuentro."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Premier_Leag",
-      "title": "Premier League: Erling Haaland sentenció el triunfo 2-1 de Manchester City ante Hull City con doblete",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-manchester-city-se-enfrentara-ante-hull-city-por-la-fecha-16-noticia-1723341",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/1941084.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Premier_League_Erling_Haaland_sent.jpg",
-      "date": "Sat, 19 Dec 2026 12:10:07 -0500",
-      "date_formatted": "Hoy • 12:10 PM",
-      "date_full": "19 de Diciembre de 2026, 12:10 PM",
-      "timestamp": 1797700207,
-      "summary": "Manchester City vs Hull City se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_Premier_Leag",
-      "title": "Premier League: Dominic Calvert-Lewin impulsó la victoria 3-0 de Leeds United frente a Fulham con dos goles",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-leeds-united-y-fulham-se-encuentran-en-la-fecha-16-noticia-1723343",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/1941083.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Premier_League_Dominic_Calvert-Lew.jpg",
-      "date": "Sat, 19 Dec 2026 12:10:06 -0500",
-      "date_formatted": "Hoy • 12:10 PM",
-      "date_full": "19 de Diciembre de 2026, 12:10 PM",
-      "timestamp": 1797700206,
-      "summary": "Leeds United vs Fulham se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Vancouver_Wh",
-      "title": "¡Vancouver Whitecaps hizo historia y Kenji Cabrera lo celebró! El peruano conquistó su primer título de la MLS",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/kenji-cabrera-se-consagro-campeon-de-la-mls-con-vancouver-whitecaps-y-celebro-su-primer-titulo-en-estados-unidos-noticia-1723538",
-      "image_url": "https://f.rpp-noticias.io/2026/12/19/263026_1941047.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Vancouver_Whitecaps_hizo_historia.jpg",
-      "date": "Sat, 19 Dec 2026 12:10:00 -0500",
-      "date_formatted": "Hoy • 12:10 PM",
-      "date_full": "19 de Diciembre de 2026, 12:10 PM",
-      "timestamp": 1797700200,
-      "summary": "El exjugador de Melgar no pudo disputar la final por una lesión que lo alejó de las canchas durante varios meses, pero estuvo presente en los festejos del histórico campeonato de su equipo."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_De_C",
+      "id": "internacional-2-France_24_en_Espanol_De_C",
       "title": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
       "category": "internacional",
       "category_label": "Internacional",
@@ -207,7 +267,7 @@
       "summary": "Un grupo de mujeres latinoamericanas se prepara para combatir en las filas del Ejército ucraniano. Entre ellas hay colombianas que llegaron al país por motivos económicos o con la intención de apoyar a Ucrania frente a l..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Hait",
+      "id": "internacional-3-France_24_en_Espanol_Hait",
       "title": "Haití: despiden a dos soldados salvadoreños mientras continúan los combates en Puerto Príncipe",
       "category": "internacional",
       "category_label": "Internacional",
@@ -222,7 +282,7 @@
       "summary": "El Salvador continúa su ofensiva contra las pandillas en Carrefour, al suroeste de Puerto Príncipe, Haití. Mientras las familias despiden a los soldados fallecidos durante los combates, miles de civiles huyen de la viole..."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Esta",
+      "id": "internacional-4-France_24_en_Espanol_Esta",
       "title": "Estados Unidos: protestas en Los Ángeles contra la presencia del ICE en aeropuertos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -252,22 +312,7 @@
       "summary": "El líder de la Conferencia Episcopal Española dice, en una entrevista con EL PAÍS, que le gustaría que la sociedad considerara los 105.000 abortos que se llevan a cabo cada año “un drama insoportable”"
     },
     {
-      "id": "internacional-2-El_Pais_Internacional_La_",
-      "title": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/XZZQBXASKNGYNKG4PRYM3TNHNA.jpg?auth=42952866f0230d78efc19fbeb59f9ba220960b5a5680ddeec014eec5e7cd50d0",
-      "local_image": "images/today/2026-12-19_El_Pais_Internacional_La_borrasca_Diane_provoca_inciden.jpg",
-      "date": "Sat, 19 Dec 2026 16:32:21 GMT",
-      "date_formatted": "Hoy • 11:32 AM",
-      "date_full": "19 de Diciembre de 2026, 11:32 AM",
-      "timestamp": 1797697941,
-      "summary": "Una avería en el suministro eléctrico afecta a ambas vías. Adif estima que el servicio estará suspendido hasta alrededor de las 20.00"
-    },
-    {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Heber López: convocan pleno para el lunes 21 donde evaluarán informe final sobre diputado",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,7 +327,7 @@
       "summary": "La Presidencia de la Cámara de Diputados convocó a un pleno para este lunes 21 de diciembre, a las 12:00 horas, para"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Fran",
+      "id": "internacional-5-France_24_en_Espanol_Fran",
       "title": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
       "category": "internacional",
       "category_label": "Internacional",
@@ -297,22 +342,7 @@
       "summary": "La policía francesa despliega 70.000 uniformados e impone restricciones ante las manifestaciones anunciadas este sábado por el aumento del coste de la vida, una jornada que las autoridades han definido como de \"alto ries..."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Fichajes_de_",
-      "title": "Fichajes de la Liga1 2027 EN VIVO: así se mueve el mercado peruano con altas y bajas de los equipos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966",
-      "image_url": "https://f.rpp-noticias.io/2026/11/26/242024_1933345.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Fichajes_de_la_Liga1_2027_EN_VIVO.jpg",
-      "date": "Sat, 19 Dec 2026 10:30:20 -0500",
-      "date_formatted": "Hoy • 10:30 AM",
-      "date_full": "19 de Diciembre de 2026, 10:30 AM",
-      "timestamp": 1797694220,
-      "summary": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027."
-    },
-    {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Penal de Huánuco: personal del INPE frustra intento de fuga de ocho internos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -327,7 +357,7 @@
       "summary": "Personal del Instituto Nacional Penitenciario (INPE) frustró el último viernes un intento de fuga en el penal de Huánuco. Un total de"
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Arge",
+      "id": "internacional-6-France_24_en_Espanol_Arge",
       "title": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
       "category": "internacional",
       "category_label": "Internacional",
@@ -342,37 +372,7 @@
       "summary": "La restricción de las extracciones bancarias impuesta el 1 de diciembre de 2001 dejó a miles de argentinos sin acceso a sus ahorros y marcó uno de los episodios más traumáticos de la historia económica reciente del país...."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Fran",
-      "title": "Francia: la Justicia mantiene la agravante de racismo en el asesinato de Thomas Perotto",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261219-francia-la-justicia-mantiene-la-agravante-de-racismo-en-el-asesinato-de-thomas-perotto",
-      "image_url": "https://s.france24.com/media/display/af706a32-fbb3-11f1-b4b2-b345180e84f4/w:1024/p:16x9/ES-20261219-080359-080545-CS.jpg",
-      "local_image": "images/today/2026-12-19_France_24_en_Espanol_Francia_la_Justicia_mantiene_la_ag.jpg",
-      "date": "Sat, 19 Dec 2026 14:47:40 GMT",
-      "date_formatted": "Hoy • 9:47 AM",
-      "date_full": "19 de Diciembre de 2026, 9:47 AM",
-      "timestamp": 1797691660,
-      "summary": "El asesinato de Thomas Perotto, de 16 años, sigue generando controversia en Francia. Un tribunal de apelación confirmó que la agravante de racismo se mantendrá en el proceso judicial, pese a las objeciones de la defensa...."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Cuba",
-      "title": "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261219-cuba-ciudadanos-buscan-alternativas-ante-los-apagones-y-las-restricciones-petroleras-de-ee-uu",
-      "image_url": "https://s.france24.com/media/display/25c92e60-fbb6-11f1-bade-dda51d11c6f2/w:1024/p:16x9/ES-20261219-080814-080955-CS.jpg",
-      "local_image": "images/today/2026-12-19_France_24_en_Espanol_Cuba_ciudadanos_buscan_alternativa.jpg",
-      "date": "Sat, 19 Dec 2026 14:39:31 GMT",
-      "date_formatted": "Hoy • 9:39 AM",
-      "date_full": "19 de Diciembre de 2026, 9:39 AM",
-      "timestamp": 1797691171,
-      "summary": "Cuba enfrenta una profunda crisis energética y económica, agravada por las restricciones petroleras de Estados Unidos. La escasez de combustible, los apagones y la falta de productos básicos afectan a la población, mient..."
-    },
-    {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Falleció José Mendoza, pareja de Carla García desde hace casi diez años",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -537,7 +537,7 @@
       "summary": "Cuatro proyectos por S/ 28.5 millones perdieron viabilidad en San Miguel; Contraloría notificó al alcalde por falta de expedientes técnicos que afecta a 69 865 habitantes"
     },
     {
-      "id": "nacional-9-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-7-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy sábado 19 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -627,6 +627,21 @@
       "summary": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox"
     },
     {
+      "id": "nacional-8-RPP_Noticias_Cual_fue_el_",
+      "title": "Cúal fue el último temblor en México hoy 19 de diciembre según SSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-18-de-diciembre-segun-ssn-live-3765",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/111411_1666676.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-19_RPP_Noticias_Cual_fue_el_ultimo_temblor_en_Mexic.jpg",
+      "date": "Fri, 18 Dec 2026 23:39:35 -0500",
+      "date_formatted": "18 Dic • 11:39 PM",
+      "date_full": "18 de Diciembre de 2026, 11:39 PM",
+      "timestamp": 1797655175,
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 19 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+    },
+    {
       "id": "internacional-7-El_Pais_Internacional_Fir",
       "title": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
       "category": "internacional",
@@ -657,7 +672,7 @@
       "summary": "Las que acceden a puestos de poder en momentos de crisis se encuentran con un caramelo envenenado. Liderar una compañía en llamas no es una oportunidad, sino una zancadilla"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "General Manuel Lozada niega presunto pago de coimas vinculadas a la minería ilegal",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -672,7 +687,7 @@
       "summary": "El teniente general Manuel Lozada Morales rechazó haber recibido presuntas coimas de 10 mil dólares mensuales para permitir operaciones de minería ilegal"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Arequipa: Entregan primera etapa de moderna sede judicial de Cerro Colorado",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -685,21 +700,6 @@
       "date_full": "18 de Diciembre de 2026, 9:28 PM",
       "timestamp": 1797647325,
       "summary": "El anhelo de contar con una moderna sede judicial propia en el distrito de Cerro Colorado está cada vez más cerca de"
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Brasil: Entra en vigor la reforma que elimina la semana de seis días y garantiza dos francos sin reducir salarios",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/18/brasil-entra-en-vigor-la-reforma-que-elimina-la-semana-de-seis-dias-y-garantiza-dos-francos-sin-reducir-salarios/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/brasil-trabajo-800x533-1.jpg",
-      "local_image": "images/today/2026-12-19_Diario_Sin_Fronteras_Puno_Brasil_Entra_en_vigor_la_reforma_q.jpg",
-      "date": "2026-12-18T20:37:32",
-      "date_formatted": "18 Dic • 8:37 PM",
-      "date_full": "18 de Diciembre de 2026, 8:37 PM",
-      "timestamp": 1797644252,
-      "summary": "Brasil dio un paso histórico en materia de derechos laborales al poner en marcha una reforma estructural que pone fin al tradicional"
     },
     {
       "id": "regional-6-Pachamama_Radio_Puno_Exdi",
@@ -865,21 +865,6 @@
       "date_full": "18 de Diciembre de 2026, 12:10 PM",
       "timestamp": 1797613832,
       "summary": "El Colegio de Abogados de Lima (CAL), mediante su decana Delia Espinoza Valenzuela, presentó ante la Cámara de Diputados el Proyecto de Ley 1159-2026-2031-CD, que plantea derogar en su totalidad la Ley 32182. La iniciati..."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Quienes_fuer",
-      "title": "¿Quiénes fueron los mejores del 2026? Liga1 reveló a todos sus nominados para los premios de la temporada",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/liga1-2026-estos-son-los-nominados-a-los-premios-de-la-temporada-alianza-lima-universitario-de-deportes-sporting-cristal-noticia-1723188",
-      "image_url": "https://f.rpp-noticias.io/2026/12/17/560856_1940375.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-19_RPP_Noticias_Quienes_fueron_los_mejores_del_202.jpg",
-      "date": "Fri, 18 Dec 2026 10:00:35 -0500",
-      "date_formatted": "18 Dic • 10:00 AM",
-      "date_full": "18 de Diciembre de 2026, 10:00 AM",
-      "timestamp": 1797606035,
-      "summary": "La cuenta oficial de la Liga1 hizo pública las votaciones para que los hinchas puedan dar su voto a los nominados en cada una de las categorías de lo mejor del año."
     },
     {
       "id": "internacional-8-BBC_Mundo_Estaba_haciendo",
