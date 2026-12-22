@@ -1,8 +1,8 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-22",
-  "updated_at": "22 de Diciembre de 2026 a las 1:39 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-22T13:39:06.587191-05:00",
+  "updated_at": "22 de Diciembre de 2026 a las 2:59 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-22T14:59:11.542480-05:00",
   "stats": {
     "total": 46,
     "portadas": 5,
@@ -23,7 +23,7 @@
       "date": "2026-12-22",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 22 de Diciembre de 2026",
-      "timestamp": 1797964746,
+      "timestamp": 1797969551,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 22 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-22",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 22 de Diciembre de 2026",
-      "timestamp": 1797964746,
+      "timestamp": 1797969551,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 22 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-22",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 22 de Diciembre de 2026",
-      "timestamp": 1797964746,
+      "timestamp": 1797969551,
       "summary": "Primera plana y portada oficial del diario La Razón (Perú) correspondiente al 22 de Diciembre de 2026."
     },
     {
@@ -68,7 +68,7 @@
       "date": "2026-12-22",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 22 de Diciembre de 2026",
-      "timestamp": 1797964746,
+      "timestamp": 1797969551,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 22 de Diciembre de 2026."
     },
     {
@@ -83,41 +83,116 @@
       "date": "2026-12-22",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 22 de Diciembre de 2026",
-      "timestamp": 1797964746,
+      "timestamp": 1797969551,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 22 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Tension_en_C",
-      "title": "Tensión en Cuba: EE. UU. realiza ejercicios militares cerca de la isla",
+      "id": "nacional-1-RPP_Noticias_Los_cinco_bo",
+      "title": "Los cinco bonos por El Niño: Subsidio de S/500 se pagaría desde enero, ¿cómo avanzan los otros cuatro y quiénes reciben?",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/estados-unidos/tension-en-cuba-ee-uu-realiza-ejercicios-militares-cerca-de-la-isla-noticia-1723937",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/212521_1941821.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Tension_en_Cuba_EE_UU_realiza_ej.jpg",
-      "date": "Tue, 22 Dec 2026 13:31:35 -0500",
-      "date_formatted": "Hoy • 1:31 PM",
-      "date_full": "22 de Diciembre de 2026, 1:31 PM",
-      "timestamp": 1797964295,
-      "summary": "Los ejercicios militares se producen en medio de los crecientes reportes en la prensa estadounidense sobre un posible plan de Washington para intervenir en la isla."
+      "url": "https://rpp.pe/economia/economia/los-cinco-bonos-por-el-nino-subsidio-de-s-500-se-pagaria-desde-enero-como-avanzan-los-otros-cuatro-y-quienes-reciben-noticia-1723953",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/424442_1941858.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Los_cinco_bonos_por_El_Nino_Subsid.jpg",
+      "date": "Tue, 22 Dec 2026 14:45:08 -0500",
+      "date_formatted": "Hoy • 2:45 PM",
+      "date_full": "22 de Diciembre de 2026, 2:45 PM",
+      "timestamp": 1797968708,
+      "summary": "El Gobierno contempla cinco apoyos económicos para proteger los ingresos de las familias y mitigar los efectos de El Niño. El paquete de subsidios suma S/1.500 millones, según el MEF."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Amargo_debut",
-      "title": "Amargo debut: Briela Cirilo denunció daños en auto familiar tras su primer concierto con Las Estrellas de la Cumbia",
+      "id": "nacional-2-RPP_Noticias_Lambayeque_r",
+      "title": "Lambayeque registra segunda muerte de un profesional de salud por dengue",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/farandula/briela-cirilo-denuncio-danos-en-el-auto-de-su-familia-tras-debutar-con-las-estrellas-de-la-cumbia-noticia-1723925",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/181418_1941816.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Amargo_debut_Briela_Cirilo_denunci.jpg",
-      "date": "Tue, 22 Dec 2026 13:29:40 -0500",
-      "date_formatted": "Hoy • 1:29 PM",
-      "date_full": "22 de Diciembre de 2026, 1:29 PM",
-      "timestamp": 1797964180,
-      "summary": "La cantante denunció que el incidente ocurrió en Comas, donde el automóvil terminó con las llantas pinchadas y el parabrisas trasero roto."
+      "url": "https://rpp.pe/peru/lambayeque/lambayeque-obstetra-de-35-anos-fallecio-por-dengue-en-el-hospital-almanzor-aguinaga-noticia-1723954",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/stetra-2026-12-22-14-16-42-29764-1941853mp4_1941854.jpg",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Lambayeque_registra_segunda_muerte.jpg",
+      "date": "Tue, 22 Dec 2026 14:41:47 -0500",
+      "date_formatted": "Hoy • 2:41 PM",
+      "date_full": "22 de Diciembre de 2026, 2:41 PM",
+      "timestamp": 1797968507,
+      "summary": "La obstetra María Linda Ueda Gutiérrez trabajaba en el hospital Belén de Lambayeque y falleció tras permanecer internada en estado crítico."
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Condenan a 10 años de prisión al médico Leopoldo Luque por la muerte de Diego Maradona",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/22/condenan-a-10-anos-de-prision-al-medico-leopoldo-luque-por-la-muerte-de-diego-maradona/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-22T142429.146.jpg",
+      "local_image": "images/today/2026-12-22_Diario_Sin_Fronteras_Puno_Condenan_a_10_anos_de_prision_al_m.jpg",
+      "date": "2026-12-22T14:24:54",
+      "date_formatted": "Hoy • 2:24 PM",
+      "date_full": "22 de Diciembre de 2026, 2:24 PM",
+      "timestamp": 1797967494,
+      "summary": "El Tribunal en lo Criminal N.º 7 de San Isidro condenó a 10 años de prisión al médico Leopoldo Luque, quien atendió"
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Keiko_Fujimo",
+      "title": "Keiko Fujimori lamenta tragedia en Puno y dispone traslado de helicóptero y maquinaria para atender emergencia",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/politica/gobierno/tragedia-en-puno-keiko-fujimori-dispone-traslado-de-helicoptero-y-maquinaria-para-atender-emergencia-noticia-1723947",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/321132_1941847.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Keiko_Fujimori_lamenta_tragedia_en.jpg",
+      "date": "Tue, 22 Dec 2026 14:18:37 -0500",
+      "date_formatted": "Hoy • 2:18 PM",
+      "date_full": "22 de Diciembre de 2026, 2:18 PM",
+      "timestamp": 1797967117,
+      "summary": "La presidenta también precisó que continúan las labores de búsqueda y se mantiene una coordinación permanente entre el Ejecutivo y las autoridades locales."
+    },
+    {
+      "id": "internacional-5-El_Pais_Internacional_Un_",
+      "title": "Un terremoto de 4,7 con epicentro en oeste granadino se deja sentir en buena parte de Andalucía oriental",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/JLVWJSZX5BB7TMPY4325T3E6LQ.jpg?auth=6e69337db85870fa8c2ba2334bb41d8cc7eb6e2b9583a0e6fdf077c1882dfb49",
+      "local_image": "images/today/2026-12-22_El_Pais_Internacional_Un_terremoto_de_4_7_con_epicentro_e.jpg",
+      "date": "Tue, 22 Dec 2026 19:08:57 GMT",
+      "date_formatted": "Hoy • 2:08 PM",
+      "date_full": "22 de Diciembre de 2026, 2:08 PM",
+      "timestamp": 1797966537,
+      "summary": "A las 17.33 horas, un temblor del que no se han reportado daños ha recordado a los granadinos el episodio de este verano y ha obligado a la Junta andaluza a activar el plan de preemergencia"
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Tras",
+      "title": "Tras la acusación de Netanyahu, Eisenkot niega haber cancelado un ataque de Israel en Irán",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/medio-oriente/20261222-tras-la-acusaci%C3%B3n-de-netanyahu-eisenkot-niega-haber-cancelado-un-ataque-de-israel-en-ir%C3%A1n",
+      "image_url": "https://s.france24.com/media/display/ffd206ca-fe33-11f1-8bbb-dda51d11c6f2/w:1024/p:16x9/FOTO-PORTADA-ISRAEL-EISENKOT-IRAN.jpg",
+      "local_image": "images/today/2026-12-22_France_24_en_Espanol_Tras_la_acusacion_de_Netanyahu_Eis.jpg",
+      "date": "Tue, 22 Dec 2026 19:05:05 GMT",
+      "date_formatted": "Hoy • 2:05 PM",
+      "date_full": "22 de Diciembre de 2026, 2:05 PM",
+      "timestamp": 1797966305,
+      "summary": "Antes de su primer encuentro con Donald Trump en Florida, el primer ministro israelí Gadi Eisenkot aseguró que su antecesor Benjamin Netanyahu nunca le informó durante el traspaso de mando sobre un supuesto ataque inmine..."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Jean_Ferrari",
+      "title": "Jean Ferrari responde a Franco Velazco por el Mini Estadio VIDU: \"Desviar la atención nunca será una estrategia de gestión\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/jean-ferrari-responde-ante-declaraciones-de-franco-velazco-desviar-la-atencion-nunca-sera-una-estrategia-de-gestion-noticia-1723945",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/015501_1941838.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Jean_Ferrari_responde_a_Franco_Vela.jpg",
+      "date": "Tue, 22 Dec 2026 14:01:18 -0500",
+      "date_formatted": "Hoy • 2:01 PM",
+      "date_full": "22 de Diciembre de 2026, 2:01 PM",
+      "timestamp": 1797966078,
+      "summary": "El exdirigente de la 'U' fue contundente ante las críticas que publicó su sucesor en relación al proyecto del Mini Estadio VIDU."
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "San Gabán: huaicos dejan dos fallecidos, 25 desaparecidos y 42 heridos; conoce la lista de afectados",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -132,52 +207,7 @@
       "summary": "San Gabán. La emergencia provocada por los huaicos en el distrito de San Gabán, provincia de Carabaya (Puno), deja hasta el momento"
     },
     {
-      "id": "nacional-3-RPP_Noticias_Marvel_revel",
-      "title": "Marvel revela el destino de los héroes tras 'Avengers: Doomsday' y rumbo a 'Secret Wars'",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/cine/internacional/marvel-revela-el-destino-de-los-heroes-tras-avengers-doomsday-y-rumbo-a-secret-wars-noticia-1723929",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/254125_1941804.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Marvel_revela_el_destino_de_los_her.jpg",
-      "date": "Tue, 22 Dec 2026 13:22:07 -0500",
-      "date_formatted": "Hoy • 1:22 PM",
-      "date_full": "22 de Diciembre de 2026, 1:22 PM",
-      "timestamp": 1797963727,
-      "summary": "Las cuentas oficiales en redes sociales de varios superhéroes de Marvel revelan cuál fue su destino tras los acontecimientos de Avengers: Doomsday. Atención: esta nota contiene spoilers."
-    },
-    {
-      "id": "internacional-5-El_Pais_Internacional_Un_",
-      "title": "Un terremoto de 4,7 con epicentro en oeste granadino se deja sentir en buena parte de Andalucía oriental",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/JLVWJSZX5BB7TMPY4325T3E6LQ.jpg?auth=6e69337db85870fa8c2ba2334bb41d8cc7eb6e2b9583a0e6fdf077c1882dfb49",
-      "local_image": "images/today/2026-12-22_El_Pais_Internacional_Un_terremoto_de_4_7_con_epicentro_e.jpg",
-      "date": "Tue, 22 Dec 2026 18:13:56 GMT",
-      "date_formatted": "Hoy • 1:13 PM",
-      "date_full": "22 de Diciembre de 2026, 1:13 PM",
-      "timestamp": 1797963236,
-      "summary": "A las 17.33 horas, un temblor del que no se han reportado daños ha recordado a los granadinos el episodio de este verano y ha obligado a la Junta andaluza a activar el plan de preemergencia"
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_Un_sismo_de_",
-      "title": "Un sismo de magnitud 4.8 remeció el sur de España este martes",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/espana/sismo-de-magnitud-48-remecio-el-sur-de-espana-este-martes-noticia-1723938",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/512051_1941819.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Un_sismo_de_magnitud_4_8_remecio_el.jpg",
-      "date": "Tue, 22 Dec 2026 13:13:41 -0500",
-      "date_formatted": "Hoy • 1:13 PM",
-      "date_full": "22 de Diciembre de 2026, 1:13 PM",
-      "timestamp": 1797963221,
-      "summary": "El epicentro del sismo se ubicó en la provincia de Granada, pero también fue sentido en las vecinas Málaga y Jaén, informó el Instituto Geográfico Nacional."
-    },
-    {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Exalcalde de centro poblado Pasto Grande fue hallado sin vida dentro de un vehículo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -192,52 +222,7 @@
       "summary": "Arnaldo Flores Laureano, exalcalde del centro poblado de Pasto Grande, fue encontrado sin vida dentro de un automóvil de placa Z1K-519, estacionado"
     },
     {
-      "id": "nacional-9-RPP_Noticias_Deyverson_y_",
-      "title": "Deyverson y el sentido mensaje a Ricardo Adé tras fichar por Universitario: \"Te deseo toda la suerte del mundo en ese gran club\"",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-deyverson-le-dedico-sentido-mensaje-a-ricardo-ade-te-deseo-toda-la-suerte-del-mundo-en-ese-gran-club-liga-1-noticia-1723920",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/334633_1941807.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Deyverson_y_el_sentido_mensaje_a_Ri.jpg",
-      "date": "Tue, 22 Dec 2026 12:50:33 -0500",
-      "date_formatted": "Hoy • 12:50 PM",
-      "date_full": "22 de Diciembre de 2026, 12:50 PM",
-      "timestamp": 1797961833,
-      "summary": "Deyverson y Ricardo Adé jugaron en el 2026 en LDU Quito."
-    },
-    {
-      "id": "nacional-10-RPP_Noticias_Poder_Judici",
-      "title": "Poder Judicial dictó seis años de cárcel contra policía que pidió coima a conductora en Ventanilla",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/judiciales/ventanilla-poder-judicial-dicto-seis-anos-de-carcel-contra-policia-que-pidio-coima-a-conductora-noticia-1723931",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/214221_1941806.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Poder_Judicial_dicto_seis_anos_de_c.jpg",
-      "date": "Tue, 22 Dec 2026 12:50:17 -0500",
-      "date_formatted": "Hoy • 12:50 PM",
-      "date_full": "22 de Diciembre de 2026, 12:50 PM",
-      "timestamp": 1797961817,
-      "summary": "El suboficial PNP fue condenado en primera instancia por el delito de cohecho pasivo propio. Según la Fiscalía, el agente exigió a la mujer la suma de 800 soles para no imponerle una papeleta."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_MEF_actualiz",
-      "title": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/mef-actualiza-impacto-de-el-nino-restara-27-puntos-a-la-economia-peruana-hasta-el-2027-mas-que-lo-previsto-por-el-bcr-noticia-1723927",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/100710_1941813.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_MEF_actualiza_impacto_de_El_Nino_r.jpg",
-      "date": "Tue, 22 Dec 2026 12:45:17 -0500",
-      "date_formatted": "Hoy • 12:45 PM",
-      "date_full": "22 de Diciembre de 2026, 12:45 PM",
-      "timestamp": 1797961517,
-      "summary": "El ministro de Economía, Elmer Cuba, advirtió que el fenómeno de El Niño tendrá un mayor impacto en la economía peruana entre el 2026 y el 2027, que el que prevé el Banco Central de Reserva."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_Depo",
+      "id": "internacional-2-France_24_en_Espanol_Depo",
       "title": "Deportados por Trump a República Centroafricana: la \"pesadilla\" sin fin de los latinoamericanos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -252,7 +237,7 @@
       "summary": "Arrancados de Estados Unidos y trasladados a miles de kilómetros de sus hogares, más de 200 ciudadanos extranjeros se encuentran abandonados a su suerte en República Centroafricana. Deportados por la Administración Trump..."
     },
     {
-      "id": "internacional-7-BBC_Mundo_Anglo_American_",
+      "id": "internacional-1-BBC_Mundo_Anglo_American_",
       "title": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
       "category": "internacional",
       "category_label": "Internacional",
@@ -267,7 +252,7 @@
       "summary": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Luci",
+      "id": "internacional-3-France_24_en_Espanol_Luci",
       "title": "Luciano Zaccara: \"Lo que tiene que hacer Eisenkot es recuperar la relación de Israel con EE. UU.\"",
       "category": "internacional",
       "category_label": "Internacional",
@@ -282,22 +267,7 @@
       "summary": "Aunque Gadi Eisenkot no precisó si abordará la situación en Gaza durante su encuentro con Donald Trump, el tema podría figurar en la agenda. Antes de viajar a Florida, Eisenkot se reunió con miembros clave de la Junta de..."
     },
     {
-      "id": "nacional-5-RPP_Noticias_MEF_ya_no_ll",
-      "title": "MEF ya no llevará al Tribunal Constitucional la ley de gratificaciones para trabajadores CAS, pero sí cuestionará norma del CAFAE",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/mef-ya-no-llevara-al-tc-la-ley-de-gratificaciones-para-trabajadores-cas-pero-si-cuestionara-norma-del-cafae-noticia-1723917",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/102710_1941800.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_MEF_ya_no_llevara_al_Tribunal_Const.jpg",
-      "date": "Tue, 22 Dec 2026 11:47:28 -0500",
-      "date_formatted": "Hoy • 11:47 AM",
-      "date_full": "22 de Diciembre de 2026, 11:47 AM",
-      "timestamp": 1797958048,
-      "summary": "El ministro de Economía, Elmer Cuba, descartó presentar una demanda de inconstitucionalidad contra la norma que reconoce gratificaciones y CTS a los trabajadores CAS. En agosto había anunciado que el Gobierno llevaría am..."
-    },
-    {
-      "id": "internacional-3-France_24_en_Espanol_IA_a",
+      "id": "internacional-4-France_24_en_Espanol_IA_a",
       "title": "IA: actores chinos denuncian el uso de sus rostros sin consentimiento",
       "category": "internacional",
       "category_label": "Internacional",
@@ -312,7 +282,7 @@
       "summary": "La inteligencia artificial gana terreno en la industria audiovisual china, donde buena parte de las miniseries difundidas en redes sociales ya se producen con esta tecnología. Sin embargo, algunas productoras utilizan si..."
     },
     {
-      "id": "internacional-3-BBC_Mundo_Condenan_a_hast",
+      "id": "internacional-7-BBC_Mundo_Condenan_a_hast",
       "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
       "category": "internacional",
       "category_label": "Internacional",
@@ -342,7 +312,7 @@
       "summary": "“Una mujer no está obligada a soportar que, por el solo hecho de sentirse contentos, cuantos mantienen con ella un trato cordial la besen en la boca sin su consentimiento”, señala el alto tribunal"
     },
     {
-      "id": "internacional-1-BBC_Mundo_Mapocho_verde_l",
+      "id": "internacional-6-BBC_Mundo_Mapocho_verde_l",
       "title": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
       "category": "internacional",
       "category_label": "Internacional",
@@ -402,7 +372,7 @@
       "summary": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada."
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Caso",
+      "id": "internacional-5-France_24_en_Espanol_Caso",
       "title": "Caso Maradona: seis condenados a entre tres y 10 años de prisión por la muerte del futbolista",
       "category": "internacional",
       "category_label": "Internacional",
@@ -417,7 +387,7 @@
       "summary": "Tras un tenso proceso de seis meses y seis años de investigación, la Justicia argentina condenó este martes a los seis profesionales de la salud que atendieron a Diego Armando Maradona antes de su muerte, en noviembre de..."
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Huayco deja 38 heridos, entre ellos varios menores de edad",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -432,7 +402,7 @@
       "summary": "San Gabán. Un total de 38 personas heridas fueron rescatadas y trasladadas al Centro de Salud de San Gabán, tras el huayco"
     },
     {
-      "id": "internacional-5-BBC_Mundo_Lo_que_los_pana",
+      "id": "internacional-4-BBC_Mundo_Lo_que_los_pana",
       "title": "Lo que los panaderos extranjeros aprendieron del pan en México, el país del maíz",
       "category": "internacional",
       "category_label": "Internacional",
@@ -447,7 +417,22 @@
       "summary": "En el país del maíz, el pan es cosa seria: es un ritual colectivo y un símbolo nacional. Tres panaderos extranjeros lo aprendieron, uno de ellos por las malas. Hablamos con ellos, mientras masaban sus recetas navideñas."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Espa",
+      "id": "nacional-8-RPP_Noticias_Huaico_arras",
+      "title": "Huaico arrastró varios vehículos, entre ellos dos buses interprovinciales, en Puno: ministro Vinelli reporta 23 fallecidos",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/puno/puno-huaico-arrastro-varios-vehiculos-entre-ellos-dos-buses-interprovinciales-en-la-interoceanica-noticia-1723891",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/aico-2026-12-22-09-29-04-6505-1941720mp4_1941721.jpg",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Huaico_arrastro_varios_vehiculos_e.jpg",
+      "date": "Tue, 22 Dec 2026 09:56:52 -0500",
+      "date_formatted": "Hoy • 9:56 AM",
+      "date_full": "22 de Diciembre de 2026, 9:56 AM",
+      "timestamp": 1797951412,
+      "summary": "La tragedia ocurrió en la vía Interoceánica, cerca del centro poblado de Chacaneque, en el distrito de San Gabán, en la provincia puneña de Carabaya."
+    },
+    {
+      "id": "internacional-6-France_24_en_Espanol_Espa",
       "title": "España: el Supremo ratifica la condena a Rubiales por el beso no consentido a Jenni Hermoso",
       "category": "internacional",
       "category_label": "Internacional",
@@ -462,7 +447,7 @@
       "summary": "Fue confirmada la condena por agresión sexual al expresidente de la Real Federación Española de Fútbol, Luis Rubiales, por besar sin su consentimiento a la jugadora Jenni Hermoso tras la final del Mundial femenino de 202..."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Arge",
+      "id": "internacional-7-France_24_en_Espanol_Arge",
       "title": "Argentina decide si seis profesionales sanitarios son responsables de la muerte de Maradona",
       "category": "internacional",
       "category_label": "Internacional",
@@ -475,21 +460,6 @@
       "date_full": "22 de Diciembre de 2026, 9:53 AM",
       "timestamp": 1797951204,
       "summary": "Este martes 22 de diciembre se conocerá el veredicto sobre la responsabilidad de seis profesionales de la salud en la muerte de Diego Armando Maradona. El exfutbolista falleció el 25 de noviembre de 2020, a los 60 años, ..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Fran",
-      "title": "Francia cierra 2026 con un repunte de ciberataques",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261222-francia-cierra-2026-con-un-repunte-de-ciberataques",
-      "image_url": "https://s.france24.com/media/display/3eae50e2-fe16-11f1-ba9c-b345180e84f4/w:1024/p:16x9/capture-b80f22bf.jpg",
-      "local_image": "images/today/2026-12-22_France_24_en_Espanol_Francia_cierra_2026_con_un_repunte.jpg",
-      "date": "Tue, 22 Dec 2026 14:51:04 GMT",
-      "date_formatted": "Hoy • 9:51 AM",
-      "date_full": "22 de Diciembre de 2026, 9:51 AM",
-      "timestamp": 1797951064,
-      "summary": "Los datos personales de varios miles de franceses se han visto comprometidos en ciberataques que han afectado especialmente a grandes cadenas comerciales. Ante el aumento de los ataques contra los bancos, un funcionario ..."
     },
     {
       "id": "internacional-7-El_Pais_Internacional_Ara",
@@ -537,19 +507,19 @@
       "summary": "El ministerio de Bolaños argumenta que el reconocimiento se le ha dado a todos los exvocales del anterior CGPJ, incluido el ministro"
     },
     {
-      "id": "nacional-7-RPP_Noticias_Caso_Interba",
-      "title": "Caso Interbank: Congreso cita a Julio Velarde, SBS e Indecopi tras fallas en los servicios del banco",
+      "id": "nacional-5-RPP_Noticias_Gobierno_ofi",
+      "title": "Gobierno oficializa bono FEN de S/500 para familias damnificadas: conoce los requisitos y cómo se pagará",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/caso-interbank-congreso-cita-a-julio-velarde-bcrp-sbs-e-indecopi-tras-interrupcion-en-los-servicios-del-banco-noticia-1723883",
-      "image_url": "https://f.rpp-noticias.io/2026/12/22/084808_1941710.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-22_RPP_Noticias_Caso_Interbank_Congreso_cita_a_Jul.jpg",
-      "date": "Tue, 22 Dec 2026 08:32:47 -0500",
-      "date_formatted": "Hoy • 8:32 AM",
-      "date_full": "22 de Diciembre de 2026, 8:32 AM",
-      "timestamp": 1797946367,
-      "summary": "La Comisión de Economía de la Cámara de Diputados convocó a una sesión extraordinaria para el miércoles 23 de diciembre abordar las implicancias de las recientes fallas de Interbank, las acciones de supervisión y las med..."
+      "url": "https://rpp.pe/economia/economia/gobierno-oficializa-bono-fen-de-s-500-para-familias-damnificadas-conoce-los-requisitos-y-como-se-pagara-noticia-1723889",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/021002_1941845.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Gobierno_oficializa_bono_FEN_de_S_5.jpg",
+      "date": "Tue, 22 Dec 2026 09:23:19 -0500",
+      "date_formatted": "Hoy • 9:23 AM",
+      "date_full": "22 de Diciembre de 2026, 9:23 AM",
+      "timestamp": 1797949399,
+      "summary": "El beneficio se entregará por única vez a los hogares afectados por las lluvias, inundaciones y huaicos asociados al fenómeno El Niño 2026-2027. El pago estará a cargo de Pensión 65 y se dividirá en dos desembolsos: uno ..."
     },
     {
       "id": "internacional-2-El_Pais_Internacional_Aba",
@@ -567,7 +537,7 @@
       "summary": "El líder de Vox mantiene la incógnita sobre la entrada de la formación ultra en el futuro Gobierno"
     },
     {
-      "id": "internacional-4-BBC_Mundo_Escandalo_de_Nv",
+      "id": "internacional-8-BBC_Mundo_Escandalo_de_Nv",
       "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
       "category": "internacional",
       "category_label": "Internacional",
@@ -582,7 +552,7 @@
       "summary": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China."
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Huayco sepulta vehículos y deja fallecidos y desaparecidos en la Interoceánica",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -597,7 +567,37 @@
       "summary": "Un grave derrumbe se registró en el sector Thiuni, en el tramo de la carretera Interoceánica que conecta Ollachea con San Gabán,"
     },
     {
-      "id": "nacional-8-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-7-RPP_Noticias_Precio_del_d",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 22 de diciembre del 2026",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-22-de-diciembre-del-2026-noticia-1723864",
+      "image_url": "https://f.rpp-noticias.io/2025/08/25/472947_1784711.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
+      "date": "Tue, 22 Dec 2026 06:05:39 -0500",
+      "date_formatted": "Hoy • 6:05 AM",
+      "date_full": "22 de Diciembre de 2026, 6:05 AM",
+      "timestamp": 1797937539,
+      "summary": "En Perú, el tipo de cambio para hoy martes 22 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
+    },
+    {
+      "id": "nacional-10-RPP_Noticias_Argentina_do",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este martes 22 de diciembre",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-martes-22-de-diciembre-noticia-1723862",
+      "image_url": "https://f.rpp-noticias.io/2025/09/10/432943_1790265.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Argentina_dolar_blue_hoy_a_cuanto.jpg",
+      "date": "Tue, 22 Dec 2026 05:59:39 -0500",
+      "date_formatted": "Hoy • 5:59 AM",
+      "date_full": "22 de Diciembre de 2026, 5:59 AM",
+      "timestamp": 1797937179,
+      "summary": "La cotización del dólar blue, hoy martes 22 de diciembre en el país de Argentina es de $1685 compra y $1705 la venta."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy martes 22 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -612,7 +612,7 @@
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
-      "id": "internacional-6-BBC_Mundo_Lo_que_la_recie",
+      "id": "internacional-3-BBC_Mundo_Lo_que_la_recie",
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
       "category": "internacional",
       "category_label": "Internacional",
@@ -627,7 +627,7 @@
       "summary": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Jeanette Alonzo pide declarar al Perú en estado de catástrofe por el fenómeno El Niño",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -642,7 +642,7 @@
       "summary": "La alcaldesa electa de Lima, Jeanette Alonzo, pidió al Gobierno central declarar al país en estado de catástrofe nacional de nivel cinco"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Moho registra temperaturas superiores a los 22 grados",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +657,7 @@
       "summary": "La provincia soporta jornadas de intenso calor, con temperaturas máximas que superan los 22 grados Celsius. La radiación solar se siente con"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Gobierno restringe beneficios penitenciarios para condenados por delitos graves",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -672,22 +672,7 @@
       "summary": "El Gobierno aprobó nuevas restricciones a los beneficios penitenciarios para personas condenadas por delitos graves, mediante el Decreto Legislativo N.° 1761, que"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Camioncitos de madera y zapatillas escondían droga dentro del penal de Puno",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/21/camioncitos-de-madera-y-zapatillas-escondian-droga-dentro-del-penal-de-puno/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/IMG_20261221_195107_800_x_533_pixel.jpg",
-      "local_image": "images/today/2026-12-22_Diario_Sin_Fronteras_Puno_Camioncitos_de_madera_y_zapatillas.jpg",
-      "date": "2026-12-21T19:53:22",
-      "date_formatted": "21 Dic • 7:53 PM",
-      "date_full": "21 de Diciembre de 2026, 7:53 PM",
-      "timestamp": 1797900802,
-      "summary": "Un operativo conjunto entre agentes de la Policía Nacional del Perú (PNP), representantes del Ministerio Público y personal del Instituto Nacional Penitenciario"
-    },
-    {
-      "id": "internacional-8-BBC_Mundo_En_graficos_com",
+      "id": "internacional-5-BBC_Mundo_En_graficos_com",
       "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
       "category": "internacional",
       "category_label": "Internacional",
@@ -700,6 +685,21 @@
       "date_full": "21 de Diciembre de 2026, 7:00 PM",
       "timestamp": 1797897600,
       "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Temblor_en_C",
+      "title": "Temblor en Chile hoy 22 de diciembre: Epicentro del sismo según CSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-21-de-diciembre-epicentro-del-sismo-segun-csn-live-3767",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-22_RPP_Noticias_Temblor_en_Chile_hoy_22_de_diciembr.jpg",
+      "date": "Mon, 21 Dec 2026 17:09:45 -0500",
+      "date_formatted": "21 Dic • 5:09 PM",
+      "date_full": "21 de Diciembre de 2026, 5:09 PM",
+      "timestamp": 1797890985,
+      "summary": "¿Cuál fue el último Temblor en Chile hoy 22 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
     }
   ]
 }
