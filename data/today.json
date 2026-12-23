@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-23",
-  "updated_at": "23 de Diciembre de 2026 a las 2:40 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-23T14:40:19.642516-05:00",
+  "updated_at": "23 de Diciembre de 2026 a las 3:57 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-23T15:57:09.626408-05:00",
   "stats": {
-    "total": 57,
+    "total": 60,
     "portadas": 4,
     "regional": 23,
-    "nacional": 8,
-    "internacional": 22
+    "nacional": 10,
+    "internacional": 23
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-23",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 23 de Diciembre de 2026",
-      "timestamp": 1798054819,
+      "timestamp": 1798059429,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 23 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-23",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 23 de Diciembre de 2026",
-      "timestamp": 1798054819,
+      "timestamp": 1798059429,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 23 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-23",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 23 de Diciembre de 2026",
-      "timestamp": 1798054819,
+      "timestamp": 1798059429,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 23 de Diciembre de 2026."
     },
     {
@@ -68,23 +68,248 @@
       "date": "2026-12-23",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 23 de Diciembre de 2026",
-      "timestamp": 1798054819,
+      "timestamp": 1798059429,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 23 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Metropolitan",
-      "title": "Metropolitano: ATU anuncia que buses nuevos entrarían en 2027 y renovación del 100% de la flota a mediados de 2028, los detalles",
+      "id": "regional-1-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: docente de la UNSA figura entre los desaparecidos tras huaico en Puno",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-docente-de-la-unsa-figura-entre-los-desaparecidos-tras-huaico-en-puno/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-92.jpg",
+      "local_image": "images/today/2026-12-23_Diario_Los_Andes_Puno_Arequipa_docente_de_la_UNSA_figura.jpg",
+      "date": "2026-12-23T15:51:53",
+      "date_formatted": "Hoy • 3:51 PM",
+      "date_full": "23 de Diciembre de 2026, 3:51 PM",
+      "timestamp": 1798059113,
+      "summary": "Ante la desaparición del catedrático, la Universidad Nacional de San Agustín expresó su solidaridad con sus familiares y personas cercanas. Asimismo, pidió a la comunidad universitaria sumarse en oración por su pronta ub..."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Que_",
+      "title": "¿Qué implica el nombramiento de Cayetana Álvarez de Toledo como presidenta del Congreso de España?",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261223-qu%C3%A9-implica-el-nombramiento-de-cayetana-%C3%A1lvarez-de-toledo-como-presidenta-del-congreso-de-espa%C3%B1a",
+      "image_url": "https://s.france24.com/media/display/d6a0351a-ff0f-11f1-aed7-c96e65c7c051/w:1024/p:16x9/ES-20261223-100155-100647-CS.jpg",
+      "local_image": "images/today/2026-12-23_France_24_en_Espanol_Que_implica_el_nombramiento_de_Cay.jpg",
+      "date": "Wed, 23 Dec 2026 20:47:09 GMT",
+      "date_formatted": "Hoy • 3:47 PM",
+      "date_full": "23 de Diciembre de 2026, 3:47 PM",
+      "timestamp": 1798058829,
+      "summary": "España constituyó un nuevo Congreso de los Diputados y Senado en medio de las negociaciones entre el Partido Popular y Vox para consolidar un nuevo Gobierno. Uno de los nombramientos más destacados fue el de Cayetana Álv..."
+    },
+    {
+      "id": "regional-1-Pachamama_Radio_Puno_SENA",
+      "title": "SENAMHI prevé lluvias generalizadas en el altiplano de Puno desde el 26 de diciembre",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/senamhi-preve-lluvias-generalizadas-en-el-altiplano-de-puno-desde-el-26-de-diciembre/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/11/Senamhi-alerta-por-lluvias-en-Puno-DF-1.avif",
+      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_SENAMHI_preve_lluvias_generalizadas.jpg",
+      "date": "2026-12-23T15:47:05",
+      "date_formatted": "Hoy • 3:47 PM",
+      "date_full": "23 de Diciembre de 2026, 3:47 PM",
+      "timestamp": 1798058825,
+      "summary": "SENAMHI prevé 90 % de probabilidad de lluvias moderadas desde el 26 de diciembre en el altiplano de Puno"
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Anal",
+      "title": "Análisis: Clint Eastwood, una vida de actuación, dirección y política",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261223-an%C3%A1lisis-clint-eastwood-una-vida-de-actuaci%C3%B3n-direcci%C3%B3n-y-pol%C3%ADtica",
+      "image_url": "https://s.france24.com/media/display/a49bcab2-ff0e-11f1-9a60-93f4f5b28d02/w:1024/p:16x9/ES-20261223-083841-084434-CS.jpg",
+      "local_image": "images/today/2026-12-23_France_24_en_Espanol_Analisis_Clint_Eastwood_una_vida.jpg",
+      "date": "Wed, 23 Dec 2026 20:45:44 GMT",
+      "date_formatted": "Hoy • 3:45 PM",
+      "date_full": "23 de Diciembre de 2026, 3:45 PM",
+      "timestamp": 1798058744,
+      "summary": "Fuentes familiares de Clint Eastwood confirmaron el deceso del intérprete de películas como 'Harry el Sucio' y estrella de los llamados 'western spaghetti' de los años 60, quien ganó el Oscar de la Academia como realizad..."
+    },
+    {
+      "id": "regional-2-Pachamama_Radio_Puno_Puno",
+      "title": "Puno organiza campaña solidaria para familias que perdieron sus viviendas por el huaico en San Gabán",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/puno-organiza-campana-solidaria-para-familias-que-perdieron-sus-viviendas-por-el-huaico-en-san-gaban/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Puno-organiza-campana-solidaria-DF.avif",
+      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Puno_organiza_campana_solidaria_par.jpg",
+      "date": "2026-12-23T15:45:39",
+      "date_formatted": "Hoy • 3:45 PM",
+      "date_full": "23 de Diciembre de 2026, 3:45 PM",
+      "timestamp": 1798058739,
+      "summary": "Huaico en San Gabán impulsa campaña solidaria en Puno para reunir alimentos, medicamentos y abrigo destinados a familias damnificadas de Carabaya"
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_Apr",
+      "title": "Aprueban aumento de S/150 para trabajadores municipales 728 desde enero de 2027",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/aprueban-aumento-de-s-150-para-trabajadores-municipales-728-desde-enero-de-2027/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-3-12.jpg",
+      "local_image": "images/today/2026-12-23_Diario_Los_Andes_Puno_Aprueban_aumento_de_S_150_para_trab.jpg",
+      "date": "2026-12-23T15:42:28",
+      "date_formatted": "Hoy • 3:42 PM",
+      "date_full": "23 de Diciembre de 2026, 3:42 PM",
+      "timestamp": 1798058548,
+      "summary": "El Ministerio de Economía y Finanzas (MEF) aprobó un incremento salarial mensual de S/150 para los trabajadores de las municipalidades sujetos al régimen del Decreto Legislativo N.º 728, que entrará en vigencia el 1 de e..."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_En_medio_de_",
+      "title": "En medio de un posible regreso a la 'U', Ureña envió un mensaje a Millonarios: \"Muchas gracias, familia azul\"",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/metropolitano-atu-anuncia-que-buses-nuevos-entrarian-en-2027-y-renovacion-del-100-de-la-flota-a-mediados-de-2028-los-detalles-noticia-1724120",
-      "image_url": "https://f.rpp-noticias.io/2026/12/23/121212_1942151.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Metropolitano_ATU_anuncia_que_buse.jpg",
-      "date": "Wed, 23 Dec 2026 14:30:17 -0500",
-      "date_formatted": "Hoy • 2:30 PM",
-      "date_full": "23 de Diciembre de 2026, 2:30 PM",
-      "timestamp": 1798054217,
-      "summary": "En exclusiva, el presidente de la Autoridad de Transporte Urbano (ATU), David Hernández, informó a RPP que uno de los cuatro concesionarios ya ofreció incorporar las primeras unidades durante los seis meses posteriores a..."
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-rodrigo-urena-dejo-mensaje-en-millonarios-muchas-gracias-familia-azul-noticia-1724135",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/483248_1942183.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_En_medio_de_un_posible_regreso_a_la.jpg",
+      "date": "Wed, 23 Dec 2026 15:40:27 -0500",
+      "date_formatted": "Hoy • 3:40 PM",
+      "date_full": "23 de Diciembre de 2026, 3:40 PM",
+      "timestamp": 1798058427,
+      "summary": "Por medio de sus redes sociales, Rodrigo Ureña dejó un mensaje al Millonarios tras el cierre de temporada en Colombia."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Real_Madrid_",
+      "title": "Real Madrid felicita a Cristiano Ronaldo tras conquistar un nuevo título: “Enhorabuena a nuestra leyenda”",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-felicita-a-cristiano-ronaldo-por-ganar-la-supercopa-de-arabia-saudita-con-al-nassr-enhorabuena-a-nuestra-leyenda-noticia-1724136",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/262126_1942179.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Real_Madrid_felicita_a_Cristiano_Ro.jpg",
+      "date": "Wed, 23 Dec 2026 15:34:32 -0500",
+      "date_formatted": "Hoy • 3:34 PM",
+      "date_full": "23 de Diciembre de 2026, 3:34 PM",
+      "timestamp": 1798058072,
+      "summary": "El conjunto español le dedicó un mensaje especial al delantero portugués luego de que se coronara campeón de la Supercopa de Arabia Saudita con Al Nassr."
+    },
+    {
+      "id": "internacional-3-France_24_en_Espanol_La_A",
+      "title": "La Asamblea General de la ONU designa a la guyanesa Catherine Pollard como secretaria general interina",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-la-asamblea-general-de-la-onu-designa-a-catherine-pollard-como-secretaria-general-interina",
+      "image_url": "https://s.france24.com/media/display/05f5497e-ff13-11f1-b0f5-c96e65c7c051/w:1024/p:16x9/b2855516afaa8d16e5dcb2c5f230fa9a3507abf6w.jpg",
+      "local_image": "images/today/2026-12-23_France_24_en_Espanol_La_Asamblea_General_de_la_ONU_desig.jpg",
+      "date": "Wed, 23 Dec 2026 20:32:45 GMT",
+      "date_formatted": "Hoy • 3:32 PM",
+      "date_full": "23 de Diciembre de 2026, 3:32 PM",
+      "timestamp": 1798057965,
+      "summary": "Catherine Pollard fue nombrada este miércoles 23 de diciembre por Asamblea General de la ONU, de 193 miembros, como secretaria general interina del organismo tras el fin del mandato de António Guterres."
+    },
+    {
+      "id": "regional-3-Pachamama_Radio_Puno_Jove",
+      "title": "Jóvenes de Puno llevarán al Congreso propuestas sobre abandono de adultos mayores y problemas de la región",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/jovenes-de-puno-llevaran-al-congreso-propuestas-sobre-abandono-de-adultos-mayores-y-problemas-de-la-region/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/abandono-de-adultos-mayores-IGIA.avif",
+      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Jovenes_de_Puno_llevaran_al_Congres.jpg",
+      "date": "2026-12-23T15:31:25",
+      "date_formatted": "Hoy • 3:31 PM",
+      "date_full": "23 de Diciembre de 2026, 3:31 PM",
+      "timestamp": 1798057885,
+      "summary": "Pedro Luis Paniura Zapana anunció que jóvenes de Puno llevarán al Congreso propuestas para proteger a adultos mayores víctimas del abandono familiar"
+    },
+    {
+      "id": "internacional-4-France_24_en_Espanol_NYT_",
+      "title": "NYT asegura que inteligencia de EE. UU. encontró chips de Nvidia en drones de Irán",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261223-nyt-asegura-que-inteligencia-de-ee-uu-encontr%C3%B3-chips-de-nvidia-en-drones-de-ir%C3%A1n",
+      "image_url": "https://s.france24.com/media/display/ac73d2bc-ff0d-11f1-a236-b345180e84f4/w:1024/p:16x9/ES-20261223-083605-083804-CS.jpg",
+      "local_image": "images/today/2026-12-23_France_24_en_Espanol_NYT_asegura_que_inteligencia_de_EE.jpg",
+      "date": "Wed, 23 Dec 2026 20:30:40 GMT",
+      "date_formatted": "Hoy • 3:30 PM",
+      "date_full": "23 de Diciembre de 2026, 3:30 PM",
+      "timestamp": 1798057840,
+      "summary": "Una publicación del 'New York Times' asegura que servicios de inteligencia de Estados Unidos habrían encontrado chips de la empresa Nvidia en drones utilizados por Irán. Según el diario, los dispositivos habrían sido con..."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Lambayeque_a",
+      "title": "Lambayeque: alrededor de 6 000 hectáreas de cultivo afectadas por las lluvias",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/lambayeque/lambayeque-alrededor-de-6-000-hectareas-de-cultivo-afectadas-por-las-lluvias-fenomeno-el-nino-noticia-1724133",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/581758_1942178.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Lambayeque_alrededor_de_6_000_hect.jpg",
+      "date": "Wed, 23 Dec 2026 15:26:45 -0500",
+      "date_formatted": "Hoy • 3:26 PM",
+      "date_full": "23 de Diciembre de 2026, 3:26 PM",
+      "timestamp": 1798057605,
+      "summary": "Solo en Chongoyape, alrededor de 2 500 agricultores han perdido sus cultivos a raíz de las lluvias por el Fenómeno El Niño."
+    },
+    {
+      "id": "regional-4-Pachamama_Radio_Puno_Cara",
+      "title": "Carabaya: falta de relación de pasajeros impide conocer cuántas personas siguen desaparecidas tras el huaico",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/carabaya-falta-de-relacion-de-pasajeros-impide-conocer-cuantas-personas-siguen-desaparecidas-tras-el-huaico/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/falta-de-relacion-de-pasajeros-FI.avif",
+      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Carabaya_falta_de_relacion_de_pasa.jpg",
+      "date": "2026-12-23T15:16:56",
+      "date_formatted": "Hoy • 3:16 PM",
+      "date_full": "23 de Diciembre de 2026, 3:16 PM",
+      "timestamp": 1798057016,
+      "summary": "Huaico en San Gabán deja 32 fallecidos y 61 heridos, mientras la falta de listas de pasajeros impide precisar cuántos siguen desaparecidos"
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Villa_Maria_",
+      "title": "Villa María del Triunfo: vecinos denuncian acumulación de basura a pocas horas de la Navidad",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/villa-maria-del-triunfo-vecinos-denuncian-acumulacion-de-basura-a-pocas-horas-de-la-navidad-noticia-1724131",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/sura-2026-12-23-15-02-28-29686-1942173mp4_1942174.jpg",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Villa_Maria_del_Triunfo_vecinos_de.jpg",
+      "date": "Wed, 23 Dec 2026 15:08:03 -0500",
+      "date_formatted": "Hoy • 3:08 PM",
+      "date_full": "23 de Diciembre de 2026, 3:08 PM",
+      "timestamp": 1798056483,
+      "summary": "La zona más afectada es San Gabriel, donde la población salió a las calles para exigir al municipio el recojo inmediato de los desperdicios."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Tribunal_Con",
+      "title": "Tribunal Constitucional declara infundadas las demandas que buscaban frenar la reestructuración de Petroperú",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/tribunal-constitucional-rechaza-demandas-que-buscaban-frenar-la-reestructuracion-de-petroperu-noticia-1724124",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/570757_1942175.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Tribunal_Constitucional_declara_inf.jpg",
+      "date": "Wed, 23 Dec 2026 15:00:13 -0500",
+      "date_formatted": "Hoy • 3:00 PM",
+      "date_full": "23 de Diciembre de 2026, 3:00 PM",
+      "timestamp": 1798056013,
+      "summary": "El Tribunal Constitucional respaldó la reorganización patrimonial de Petroperú y pidió al Gobierno sustentar fiscalmente cualquier nuevo apoyo económico a la empresa."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_El_verano_ar",
+      "title": "El verano arrancó con fuerza: sensación térmica en Lima bordea los 40 °C, reportó el Senamhi",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/senamhi-sensacion-termica-bordea-los-40-0c-en-lima-noticia-1724129",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/254825_1942171.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_El_verano_arranco_con_fuerza_sensa.jpg",
+      "date": "Wed, 23 Dec 2026 14:45:58 -0500",
+      "date_formatted": "Hoy • 2:45 PM",
+      "date_full": "23 de Diciembre de 2026, 2:45 PM",
+      "timestamp": 1798055158,
+      "summary": "Las estaciones del Senamhi en Carabayllo y La Molina reportaron sensaciones térmicas de 39.5 °C y 39.4 °C, respectivamente."
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
@@ -117,22 +342,7 @@
       "summary": "El Gobierno activó un puente aéreo para evacuar a los heridos de gravedad que dejó el huaico en el sector Tiuni, distrito"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Volvera_a_la",
-      "title": "¿Volverá a la Liga1? Joao Grimaldo fue descartado por el Sparta Praga, según prensa checa",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/oao-grimaldo-dejara-el-sparta-praga-el-extremo-peruano-regresara-a-la-liga-1-para-la-temporada-2027-noticia-1724115",
-      "image_url": "https://f.rpp-noticias.io/2026/12/23/324332_1942146.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Volvera_a_la_Liga1_Joao_Grimaldo.jpg",
-      "date": "Wed, 23 Dec 2026 14:14:22 -0500",
-      "date_formatted": "Hoy • 2:14 PM",
-      "date_full": "23 de Diciembre de 2026, 2:14 PM",
-      "timestamp": 1798053262,
-      "summary": "El atacante nacional no entra en los planes del conjunto checo para la segunda mitad de la temporada 2026-27. Según la prensa de República Checa, el club ya comunicó a su entorno que debe encontrar una nueva institución."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_En_i",
+      "id": "internacional-5-France_24_en_Espanol_En_i",
       "title": "En imágenes: del vaquero solitario al antihéroe legendario, Clint Eastwood en diez papeles clave",
       "category": "internacional",
       "category_label": "Internacional",
@@ -147,7 +357,7 @@
       "summary": "Clint Eastwood falleció a los 96 años. Fue una de las figuras más destacadas del cine estadounidense. Primero como actor y luego como director, creó personajes de antihéroes que traspasaron los límites de los géneros, de..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Fran",
+      "id": "internacional-6-France_24_en_Espanol_Fran",
       "title": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1º de mayo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -177,22 +387,7 @@
       "summary": "Pese a que las lluvias y vientos previstos favorecerán la presencia de menores niveles de contaminantes, la nubosidad nocturna y la niebla"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Keiko_Fujimo",
-      "title": "Keiko Fujimori declina invitación de Donald Trump por emergencia de El Niño y delega representación a Luis Galarreta",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-declina-invitacion-de-donald-trump-por-emergencia-de-el-nino-y-delega-representacion-a-luis-galarreta-noticia-1724116",
-      "image_url": "https://f.rpp-noticias.io/2026/12/23/26-12-23-13-47-56-11850-1942147mp4_1942148.jpg",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Keiko_Fujimori_declina_invitacion_d.jpg",
-      "date": "Wed, 23 Dec 2026 14:00:44 -0500",
-      "date_formatted": "Hoy • 2:00 PM",
-      "date_full": "23 de Diciembre de 2026, 2:00 PM",
-      "timestamp": 1798052444,
-      "summary": "La presidenta agradeció al mandatario estadounidense por convocarla a la Cena de Líderes del Escudo de las Américas, prevista para el martes 29 de diciembre en Mar-a-Lago, Florida, pero informó que permanecerá en el país..."
-    },
-    {
-      "id": "internacional-3-France_24_en_Espanol_Liba",
+      "id": "internacional-7-France_24_en_Espanol_Liba",
       "title": "Líbano: Hezbolá sigue protestando en las calles contra la orden del Gobierno de entregar las armas",
       "category": "internacional",
       "category_label": "Internacional",
@@ -205,36 +400,6 @@
       "date_full": "23 de Diciembre de 2026, 1:59 PM",
       "timestamp": 1798052380,
       "summary": "Por tercera semana consecutiva, los simpatizantes y miembros del movimiento chiita libanés bloquearon vías y carreteras para pronunciarse contra el pedido del Gobierno para que el grupo deje la lucha armada. En medio de ..."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Casey_Frost_",
-      "title": "Casey Frost, modelo británica y creadora de contenido en OnlyFans, murió en un accidente a bordo de un Ferrari",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/tragedia-en-inglaterra-modelo-onlyfans-murio-a-los-30-anos-tras-accidente-en-un-ferrari-noticia-1724099",
-      "image_url": "https://f.rpp-noticias.io/2026/12/23/262526_1942130.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Casey_Frost_modelo_britanica_y_cre.jpg",
-      "date": "Wed, 23 Dec 2026 13:55:38 -0500",
-      "date_formatted": "Hoy • 1:55 PM",
-      "date_full": "23 de Diciembre de 2026, 1:55 PM",
-      "timestamp": 1798052138,
-      "summary": "La joven viajaba como pasajera en el automóvil que se salió de la carretera y chocó con un árbol en North Yorkshire, Inglaterra."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Primer_telef",
-      "title": "Primer teleférico de Lima se inauguró en Miraflores: conoce la ruta, los horarios y el costo de los boletos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/miraflores-se-inauguro-el-primer-teleferico-de-lima-con-tarifa-promocional-video-noticia-1724109",
-      "image_url": "https://f.rpp-noticias.io/2026/12/23/044004_1942142.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Primer_teleferico_de_Lima_se_inaugu.jpg",
-      "date": "Wed, 23 Dec 2026 13:45:44 -0500",
-      "date_formatted": "Hoy • 1:45 PM",
-      "date_full": "23 de Diciembre de 2026, 1:45 PM",
-      "timestamp": 1798051544,
-      "summary": "En diálogo con RPP, Carlos Canales, alcalde de Miraflores, dio detalles de los precios promocionales por la semana de inauguración del teleférico."
     },
     {
       "id": "internacional-4-El_Pais_Internacional_La_",
@@ -252,22 +417,7 @@
       "summary": "La nueva mayoría de PP y Vox en el órgano de gobierno de la Cámara acuerda también suprimir la figura del coordinador del Grupo Mixto"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Para",
-      "title": "Paraguay declara la \"catástrofe climática\" durante 120 días por las inundaciones que dejan al menos 26 muertos",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-paraguay-declara-la-cat%C3%A1strofe-clim%C3%A1tica-durante-120-d%C3%ADas-por-las-inundaciones-que-dejan-al-menos-26-muertos",
-      "image_url": "https://s.france24.com/media/display/7e7a9a80-fd78-11f1-b717-b345180e84f4/w:1024/p:16x9/b0d1e0febb516e41f433409fc97474d208ce2376.jpg",
-      "local_image": "images/today/2026-12-23_France_24_en_Espanol_Paraguay_declara_la_catastrofe_cli.jpg",
-      "date": "Wed, 23 Dec 2026 17:58:33 GMT",
-      "date_formatted": "Hoy • 12:58 PM",
-      "date_full": "23 de Diciembre de 2026, 12:58 PM",
-      "timestamp": 1798048713,
-      "summary": "El presidente de Paraguay, Pedro Alliana, declaró el estado de \"catástrofe climática\" en todo el país durante 120 días, ante el avance de las inundaciones provocadas por las intensas lluvias asociadas al fenómeno de El N..."
-    },
-    {
-      "id": "regional-1-Pachamama_Radio_Puno_Huai",
+      "id": "regional-5-Pachamama_Radio_Puno_Huai",
       "title": "Huaico en San Gabán reabre debate sobre construcción de puente en Tihuni",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,7 +432,7 @@
       "summary": "Huaico en San Gabán pudo tener otro desenlace si existiera un puente en Tihuni, según el alcalde de Carabaya, Edmundo Cáceres"
     },
     {
-      "id": "regional-2-Pachamama_Radio_Puno_Ayac",
+      "id": "regional-6-Pachamama_Radio_Puno_Ayac",
       "title": "Ayacucho: Frente de Defensa cuestiona gestión saliente por obras inconclusas y sin presupuesto",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -297,7 +447,7 @@
       "summary": "La gestión regional de Wilfredo Oscorima deja obras inconclusas y proyectos sin presupuesto asegurado, según la evaluación del nuevo presidente del Frente de Defensa del Pueblo de Ayacucho, Yosep Paucar…"
     },
     {
-      "id": "regional-3-Pachamama_Radio_Puno_Huan",
+      "id": "regional-7-Pachamama_Radio_Puno_Huan",
       "title": "Huancayo: Pollo sube hasta S/11, pavo llega a S/18, lechuga carola cuesta S/5 y elevan el costo de la cena navideña",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -312,7 +462,7 @@
       "summary": "A un día de la Nochebuena, las familias que acuden a los mercados de Huancayo para comprar los ingredientes de la cena navideña se encuentran con precios más altos. El…"
     },
     {
-      "id": "regional-4-Pachamama_Radio_Puno_Cusc",
+      "id": "regional-8-Pachamama_Radio_Puno_Cusc",
       "title": "Cusco: Contraloría advierte desactivación de cinco proyectos y pago por duplicidad en San Sebastián",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -327,49 +477,19 @@
       "summary": "La Contraloría General de la República advirtió que cinco proyectos de inversión de la Municipalidad Distrital de San Sebastián fueron desactivados de manera permanente en el Banco de Inversiones, debido…"
     },
     {
-      "id": "regional-5-Pachamama_Radio_Puno_Alca",
-      "title": "Alcalde de Carabaya afirma que gobernador Richard Hancco no coordinó apoyo para rescatar a víctimas del huaico en San Gabán",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/alcalde-de-carabaya-afirma-que-gobernador-richard-hancco-no-coordino-apoyo-para-rescatar-a-victimas-del-huaico-en-san-gaban/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Alcalde-de-Carabaya-afirma-que-gobernador-Richard-Hancco-no-coordino-apoyo-FI.avif",
-      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Alcalde_de_Carabaya_afirma_que_gobe.jpg",
-      "date": "2026-12-23T12:25:09",
-      "date_formatted": "Hoy • 12:25 PM",
-      "date_full": "23 de Diciembre de 2026, 12:25 PM",
-      "timestamp": 1798046709,
-      "summary": "Huaico en San Gabán: alcalde Edmundo Cáceres denuncia falta de comunicación con Richard Hancco durante la emergencia en Carabaya"
-    },
-    {
-      "id": "regional-6-Pachamama_Radio_Puno_Areq",
-      "title": "Arequipa: Derrumbe de rocas restringe el tránsito en el kilómetro 733 de la Panamericana Sur en Ático",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/arequipa-derrumbe-de-rocas-restringe-el-transito-en-el-kilometro-733-de-la-panamericana-sur-en-atico/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/arequipa-derrumbe-panamericana-sur-atico-caraveli.avif",
-      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Arequipa_Derrumbe_de_rocas_restrin.jpg",
-      "date": "2026-12-23T12:21:57",
-      "date_formatted": "Hoy • 12:21 PM",
-      "date_full": "23 de Diciembre de 2026, 12:21 PM",
-      "timestamp": 1798046517,
-      "summary": "Un derrumbe de rocas alteró la circulación en la carretera Panamericana Sur desde las 05:00 horas de este miércoles 23 de diciembre. El evento ocurrió en el sector de Quebrada Honda, a la altura del kilómetro 733, dentro..."
-    },
-    {
-      "id": "internacional-5-France_24_en_Espanol_Espa",
-      "title": "España conforma el nuevo Poder Legislativo con el PP y Vox a la cabeza",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
-      "image_url": "https://s.france24.com/media/display/8557f9a6-fedb-11f1-b41a-93f4f5b28d02/w:1024/p:16x9/2026-12-23T103545Z-569219241-RC2MDPAJK4LQ-RTRMADP-3-SPAIN-ELECTION-PARLIAMENT.jpg",
-      "local_image": "images/today/2026-12-23_France_24_en_Espanol_Espana_conforma_el_nuevo_Poder_Legi.jpg",
-      "date": "Wed, 23 Dec 2026 17:05:11 GMT",
-      "date_formatted": "Hoy • 12:05 PM",
-      "date_full": "23 de Diciembre de 2026, 12:05 PM",
-      "timestamp": 1798045511,
-      "summary": "El Congreso de los Diputados y el Senado de España escogieron a sus nuevos dirigentes y posesionaron a sus integrantes después de los resultados de las elecciones del 29 de noviembre. Tanto en la cámara baja como en la a..."
+      "id": "nacional-7-RPP_Noticias_Ministerio_d",
+      "title": "Ministerio de Desarrollo Agrario y Riego inicia reestructuración y reduce sus direcciones generales: ¿cómo queda?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/ministerio-de-desarrollo-agrario-y-riego-inicia-reestructuracion-y-reduce-sus-direcciones-generales-como-queda-noticia-1724089",
+      "image_url": "https://f.rpp-noticias.io/2026/12/23/383838_1942079.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Ministerio_de_Desarrollo_Agrario_y.jpg",
+      "date": "Wed, 23 Dec 2026 12:14:36 -0500",
+      "date_formatted": "Hoy • 12:14 PM",
+      "date_full": "23 de Diciembre de 2026, 12:14 PM",
+      "timestamp": 1798046076,
+      "summary": "El Gobierno aprobó una nueva estructura organizacional para el Midagri que concentra funciones en cinco direcciones generales. Redefine responsabilidades en materia de financiamiento, seguros agrarios, formalización de t..."
     },
     {
       "id": "internacional-5-El_Pais_Internacional_El_",
@@ -387,7 +507,7 @@
       "summary": "Las fuerzas progresistas exhiben unidad y se coordinan para la votación de los miembros de la Mesa"
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_JNE",
+      "id": "regional-3-Diario_Los_Andes_Puno_JNE",
       "title": "JNE define fechas para primarias y elección en los comicios complementarios de 2027",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -417,7 +537,7 @@
       "summary": "A 54 se eleva el número de personas fallecidas tras el huaico ocurrido en el sector Thiuni del distrito de San Gabán,"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Million_Dollar_",
+      "id": "internacional-4-BBC_Mundo_Million_Dollar_",
       "title": "\"Million Dollar Baby\" y otras 5 películas emblemáticas de Clint Eastwood",
       "category": "internacional",
       "category_label": "Internacional",
@@ -432,7 +552,7 @@
       "summary": "La desaparecida estrella no solo demostró ser un actor polifacético y versátil, sino también un director singular."
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Gob",
+      "id": "regional-4-Diario_Los_Andes_Puno_Gob",
       "title": "Gobierno declarará en emergencia el sistema eléctrico nacional desde enero de 2027",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -477,7 +597,7 @@
       "summary": "El presidente de Paraguay, Pedro Alliana, declaró estado de catástrofe climática en todo el país por un periodo de 120 días, debido"
     },
     {
-      "id": "regional-3-Diario_Los_Andes_Puno_Hua",
+      "id": "regional-5-Diario_Los_Andes_Puno_Hua",
       "title": "Huaico en San Gabán: se eleva a 34 la cifra de fallecidos y declaran 3 días de duelo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -492,7 +612,7 @@
       "summary": "A 34 se elevó la cifra de fallecidos por el huaico que arrasó vehículos en la carretera Interoceánica, en el distrito de San Gabán, provincia de Carabaya. Las últimas víctimas halladas son una mujer y el conductor de una..."
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_Tra",
+      "id": "regional-6-Diario_Los_Andes_Puno_Tra",
       "title": "Trabajadores del sector público tendrán nuevo horario de 7:00 a. m. a 3:00 p. m.",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -550,36 +670,6 @@
       "date_full": "23 de Diciembre de 2026, 11:00 AM",
       "timestamp": 1798041643,
       "summary": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de personas que ya enfrentan dific..."
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_Cont",
-      "title": "Contaminación en Indonesia: los microplásticos, el enemigo invisible",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/programas/en-foco/20261223-contaminaci%C3%B3n-en-indonesia-los-micropl%C3%A1sticos-el-enemigo-invisible",
-      "image_url": "https://s.france24.com/media/display/ee2df6b6-f872-11f1-897b-4b5ec1be76a1/w:1024/p:16x9/capture-151ba64d.jpg",
-      "local_image": "images/today/2026-12-23_France_24_en_Espanol_Contaminacion_en_Indonesia_los_mic.jpg",
-      "date": "Wed, 23 Dec 2026 16:00:23 GMT",
-      "date_formatted": "Hoy • 11:00 AM",
-      "date_full": "23 de Diciembre de 2026, 11:00 AM",
-      "timestamp": 1798041623,
-      "summary": "15 gramos de microplásticos —el equivalente a tres tarjetas bancarias—: eso es lo que un indonesio en promedio ingiere cada mes sin saberlo, según un estudio de la Universidad de Cornell, en Estados Unidos. Esta cifra co..."
-    },
-    {
-      "id": "regional-7-Pachamama_Radio_Puno_Puno",
-      "title": "Puno: Albergue infantil de Capachica espera proyecto para ampliar sus ambientes",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/puno-albergue-infantil-de-capachica-espera-proyecto-para-ampliar-sus-ambientes/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Luz-Mery-Vilca-JAC.avif",
-      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Puno_Albergue_infantil_de_Capachic.jpg",
-      "date": "2026-12-23T10:48:32",
-      "date_formatted": "Hoy • 10:48 AM",
-      "date_full": "23 de Diciembre de 2026, 10:48 AM",
-      "timestamp": 1798040912,
-      "summary": "Albergue infantil de Capachica atiende a 24 menores y espera ampliar su infraestructura para recibir a más niños en situación vulnerable"
     },
     {
       "id": "internacional-1-El_Pais_Internacional_Alv",
@@ -642,7 +732,7 @@
       "summary": "Será apasionante averiguar cuántas cosas que escandalizaban al PP van a terminar aburriéndolos de tanto escucharlas y, finalmente, de pronunciarlas ellos mismos"
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_DIA",
+      "id": "regional-7-Diario_Los_Andes_Puno_DIA",
       "title": "DIARIO LOS ANDES PUNO: 23/12/26",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -657,7 +747,7 @@
       "summary": "DIARIO LOS ANDES PUNO: 23/12/26"
     },
     {
-      "id": "regional-6-Diario_Los_Andes_Puno_DIA",
+      "id": "regional-8-Diario_Los_Andes_Puno_DIA",
       "title": "DIARIO LOS ANDES AREQUIPA: 23/12/26",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -670,21 +760,6 @@
       "date_full": "23 de Diciembre de 2026, 7:43 AM",
       "timestamp": 1798029812,
       "summary": "DIARIO LOS ANDES AREQUIPA: 23/12/26"
-    },
-    {
-      "id": "regional-8-Pachamama_Radio_Puno_Puno",
-      "title": "Puno: Decano electo del colegio médico plantea fiscalizar la gestión de salud pública",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/puno-decano-electo-del-colegio-medico-plantea-fiscalizar-la-gestion-de-salud-publica/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Wilfredo-Antonio-Olave-Benitez-JAC-.avif",
-      "local_image": "images/today/2026-12-23_Pachamama_Radio_Puno_Puno_Decano_electo_del_colegio_med.jpg",
-      "date": "2026-12-23T07:35:36",
-      "date_formatted": "Hoy • 7:35 AM",
-      "date_full": "23 de Diciembre de 2026, 7:35 AM",
-      "timestamp": 1798029336,
-      "summary": "Colegio Médico de Puno, liderado por Wilfredo Olave, exigirá funcionarios con perfiles adecuados y mejoras en hospitales y centros de salud"
     },
     {
       "id": "internacional-8-El_Pais_Internacional_San",
@@ -732,7 +807,7 @@
       "summary": "Como presidente de la Mesa de edad, el diputado de Abascal ha puesto la unidad nacional como límite a la pluralidad política"
     },
     {
-      "id": "nacional-3-RPP_Noticias_Precio_del_d",
+      "id": "nacional-9-RPP_Noticias_Precio_del_d",
       "title": "Precio del dólar Perú y tipo de cambio hoy 23 de diciembre del 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -745,21 +820,6 @@
       "date_full": "23 de Diciembre de 2026, 6:05 AM",
       "timestamp": 1798023939,
       "summary": "En Perú, el tipo de cambio para hoy miércoles 23 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Argentina_do",
-      "title": "Argentina: dólar blue hoy a cuánto cotiza este miércoles 23 de diciembre",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-23-de-diciembre-noticia-1724030",
-      "image_url": "https://f.rpp-noticias.io/2025/09/10/432943_1790265.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-23_RPP_Noticias_Argentina_dolar_blue_hoy_a_cuanto.jpg",
-      "date": "Wed, 23 Dec 2026 05:59:39 -0500",
-      "date_formatted": "Hoy • 5:59 AM",
-      "date_full": "23 de Diciembre de 2026, 5:59 AM",
-      "timestamp": 1798023579,
-      "summary": "La cotización del dólar blue, hoy miércoles 23 de diciembre en el país de Argentina es de $1685 compra y $1705 la venta."
     },
     {
       "id": "internacional-5-BBC_Mundo_6_de_los_mayore",
@@ -792,7 +852,7 @@
       "summary": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca."
     },
     {
-      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-10-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy miércoles 23 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -807,7 +867,7 @@
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
-      "id": "internacional-4-BBC_Mundo_Muere_a_los_96_",
+      "id": "internacional-7-BBC_Mundo_Muere_a_los_96_",
       "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
       "category": "internacional",
       "category_label": "Internacional",
@@ -820,6 +880,21 @@
       "date_full": "22 de Diciembre de 2026, 8:51 PM",
       "timestamp": 1797990716,
       "summary": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Asciende_a_2",
+      "title": "Asciende a 29 la cifra de muertos por huaico en San Gabán, confirma alcalde",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/puno/huaico-en-puno-aumenta-cifra-de-muertos-en-san-gaban-noticia-1724007",
+      "image_url": "https://f.rpp-noticias.io/2026/12/22/403540_1941926.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-23_RPP_Noticias_Asciende_a_29_la_cifra_de_muertos_p.jpg",
+      "date": "Tue, 22 Dec 2026 20:40:21 -0500",
+      "date_formatted": "22 Dic • 8:40 PM",
+      "date_full": "22 de Diciembre de 2026, 8:40 PM",
+      "timestamp": 1797990021,
+      "summary": "El alcalde Antonio Escobar confirmó 29 cuerpos recuperados y 60 heridos en el centro de salud local. Además, indicó que más de 10 000 habitantes siguen aislados tras el bloqueo de 2.4 km de la Interoceánica."
     },
     {
       "id": "internacional-6-BBC_Mundo_4_claves_para_e",
@@ -835,36 +910,6 @@
       "date_full": "22 de Diciembre de 2026, 6:49 PM",
       "timestamp": 1797983368,
       "summary": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?"
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_Sin",
-      "title": "Sin fecha para restablecer el tránsito en la interoceánica tras huaico en San Gabán",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/sin-fecha-para-restablecer-el-transito-en-la-interoceanica-tras-huaico-en-san-gaban/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-20-1.jpg",
-      "local_image": "images/today/2026-12-23_Diario_Los_Andes_Puno_Sin_fecha_para_restablecer_el_trans.jpg",
-      "date": "2026-12-22T18:44:43",
-      "date_formatted": "22 Dic • 6:44 PM",
-      "date_full": "22 de Diciembre de 2026, 6:44 PM",
-      "timestamp": 1797983083,
-      "summary": "Las labores para recuperar el tránsito en la carretera Interoceánica Sur continúan en el distrito de San Gabán, provincia de Carabaya, región Puno, luego del huaico que cubrió de lodo y piedras aproximadamente el sector ..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Hua",
-      "title": "Huaico en San Gabán deja 23 fallecidos y 42 heridos",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/huaico-en-san-gaban-deja-23-fallecidos-y-42-heridos/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-19-1.jpg",
-      "local_image": "images/today/2026-12-23_Diario_Los_Andes_Puno_Huaico_en_San_Gaban_deja_23_falleci.jpg",
-      "date": "2026-12-22T18:29:26",
-      "date_formatted": "22 Dic • 6:29 PM",
-      "date_full": "22 de Diciembre de 2026, 6:29 PM",
-      "timestamp": 1797982166,
-      "summary": "Un huaico de grandes proporciones registrado la noche del lunes 21 de diciembre arrasó seis vehículos, entre ellos dos buses interprovinciales, en el sector de Tiuni, centro poblado de Chacaneque, distrito de San Gabán, ..."
     }
   ]
 }
