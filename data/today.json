@@ -1,12 +1,12 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-25",
-  "updated_at": "25 de Diciembre de 2026 a las 1:14 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-25T13:14:04.364864-05:00",
+  "updated_at": "25 de Diciembre de 2026 a las 2:25 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-25T14:25:07.670941-05:00",
   "stats": {
-    "total": 49,
+    "total": 55,
     "portadas": 4,
-    "regional": 16,
+    "regional": 22,
     "nacional": 9,
     "internacional": 20
   },
@@ -23,7 +23,7 @@
       "date": "2026-12-25",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 25 de Diciembre de 2026",
-      "timestamp": 1798222444,
+      "timestamp": 1798226707,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 25 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-25",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 25 de Diciembre de 2026",
-      "timestamp": 1798222444,
+      "timestamp": 1798226707,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 25 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-25",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 25 de Diciembre de 2026",
-      "timestamp": 1798222444,
+      "timestamp": 1798226707,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 25 de Diciembre de 2026."
     },
     {
@@ -68,11 +68,101 @@
       "date": "2026-12-25",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 25 de Diciembre de 2026",
-      "timestamp": 1798222444,
+      "timestamp": 1798226707,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 25 de Diciembre de 2026."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Un_regalo_de",
+      "id": "nacional-1-RPP_Noticias_Influencer_v",
+      "title": "Influencer viajó a Turquía para una liposucción, pero terminó con implantes en el pecho que no había solicitado",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/celebridades/fue-a-turquia-para-una-cirugia-estetica-y-desperto-con-implantes-en-el-pecho-que-no-habia-solicitado-noticia-1724387",
+      "image_url": "https://f.rpp-noticias.io/2026/12/25/130513_1942597.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Influencer_viajo_a_Turquia_para_una.jpg",
+      "date": "Fri, 25 Dec 2026 14:14:34 -0500",
+      "date_formatted": "Hoy • 2:14 PM",
+      "date_full": "25 de Diciembre de 2026, 2:14 PM",
+      "timestamp": 1798226074,
+      "summary": "El brasileño Reciel Xarson, de 35 años, contó que lo ocurrido afectó su bienestar emocional y lo llevó a recibir terapia."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Shei",
+      "title": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
+      "image_url": "https://s.france24.com/media/display/a93e3c3e-0090-11f2-9b27-c96e65c7c051/w:1024/p:16x9/AP26337197460786-1.jpg",
+      "local_image": "images/today/2026-12-25_France_24_en_Espanol_Sheikh_Hasina_prepara_su_regreso_a.jpg",
+      "date": "Fri, 25 Dec 2026 18:56:01 GMT",
+      "date_formatted": "Hoy • 1:56 PM",
+      "date_full": "25 de Diciembre de 2026, 1:56 PM",
+      "timestamp": 1798224961,
+      "summary": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las tensiones políticas, con..."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Nuevo huaico derriba torre de alta tensión y deja pueblos sin energía",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/25/nuevo-huaico-derriba-torre-de-alta-tension-y-deja-pueblos-sin-energia/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-25T133327.210.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Sin_Fronteras_Puno_Nuevo_huaico_derriba_torre_de_alta.jpg",
+      "date": "2026-12-25T13:34:00",
+      "date_formatted": "Hoy • 1:34 PM",
+      "date_full": "25 de Diciembre de 2026, 1:34 PM",
+      "timestamp": 1798223640,
+      "summary": "Un nuevo huaico registrado la noche del 23 de diciembre provocó la caída de una torre de alta tensión en el centro"
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Carretera_Ce",
+      "title": "Carretera Central sigue bloqueada por huaico en Huarochirí: fila de vehículos varados se extiende por varios kilómetros",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/lima/carretera-central-sigue-bloqueada-por-huaico-en-huarochiri-fila-de-vehiculos-varados-se-extiende-por-varios-kilometros-noticia-1724375",
+      "image_url": "https://f.rpp-noticias.io/2026/12/25/2026-12-25-13-21-22-19024-video-convertercom-1942591mp4_1942592.jpg",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Carretera_Central_sigue_bloqueada_p.jpg",
+      "date": "Fri, 25 Dec 2026 13:30:38 -0500",
+      "date_formatted": "Hoy • 1:30 PM",
+      "date_full": "25 de Diciembre de 2026, 1:30 PM",
+      "timestamp": 1798223438,
+      "summary": "El deslizamiento de rocas y lodo se registró poco antes de la Navidad a la altura del kilómetro 95 de la Carretera Central, en el distrito de San Mateo."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Loreto_hombr",
+      "title": "Loreto: hombres armados asaltaron un puesto de vigilancia y robaron fusiles y municiones",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/loreto-15-hombres-armados-asaltaron-un-puesto-de-vigilancia-robaron-fusiles-y-municiones-noticia-1724370",
+      "image_url": "https://f.rpp-noticias.io/2026/12/25/385638_1942587.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Loreto_hombres_armados_asaltaron_u.jpg",
+      "date": "Fri, 25 Dec 2026 13:13:25 -0500",
+      "date_formatted": "Hoy • 1:13 PM",
+      "date_full": "25 de Diciembre de 2026, 1:13 PM",
+      "timestamp": 1798222405,
+      "summary": "Según información preliminar, los atacantes, presuntamente de nacionalidad brasileña, ataron y amordazaron a siete efectivos policiales y los encerraron al interior del calabozo."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Reino_Unido_",
+      "title": "Reino Unido registra el día de Navidad más cálido de su historia, con mínimas de 12,8°C",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/reino-unido-registra-el-dia-de-navidad-mas-calido-de-su-historia-con-minimas-de-1280c-noticia-1724374",
+      "image_url": "https://f.rpp-noticias.io/2026/12/25/561256_1942590.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Reino_Unido_registra_el_dia_de_Navi.jpg",
+      "date": "Fri, 25 Dec 2026 13:11:48 -0500",
+      "date_formatted": "Hoy • 1:11 PM",
+      "date_full": "25 de Diciembre de 2026, 1:11 PM",
+      "timestamp": 1798222308,
+      "summary": "El termómetro marcó hoy 12,8 °C en la localidad galesa de Abergwyngregan, convirtiéndose provisionalmente en la temperatura mínima más alta de todo el Reino Unido jamás registrada para un 25 de diciembre."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_Un_regalo_de",
       "title": "¡Un regalo de Navidad! Mía Isabela es la primera bebé nacida el 25 de diciembre en el Instituto Nacional Materno Perinatal",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -87,22 +177,7 @@
       "summary": "La pequeña pesó 3 kilos y 307 gramos. Su madre, Jenny Macahuachi, llegó al establecimiento de salud después de experimentar fuertes contracciones durante Nochebuena."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Un_sismo_de_",
-      "title": "Un sismo de magnitud 4.9 remeció la frontera entre México y Guatemala este viernes",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/latinoamerica/sismo-de-magnitud-49-remecio-la-frontera-entre-mexico-y-guatemala-este-viernes-noticia-1724373",
-      "image_url": "https://f.rpp-noticias.io/2026/12/25/325532_1942586.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Un_sismo_de_magnitud_4_9_remecio_la.jpg",
-      "date": "Fri, 25 Dec 2026 12:45:45 -0500",
-      "date_formatted": "Hoy • 12:45 PM",
-      "date_full": "25 de Diciembre de 2026, 12:45 PM",
-      "timestamp": 1798220745,
-      "summary": "El epicentro del sismo se ubicó en el mar, a 135 kilómetros al suroeste de la localidad de Puerto Madero, en el estado mexicano de Chiapas, reportó el Servicio Geológico de Estados Unidos."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_En_i",
+      "id": "internacional-2-France_24_en_Espanol_En_i",
       "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -117,82 +192,7 @@
       "summary": "Papá Noel, los árboles de Navidad, y los gorros rojos y blancos han ido apareciendo en lugares inesperados de todo en medio de la celebración. En Grecia, Santa cambió su trineo por una tabla de paddle surf; en San Peters..."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Ejecutivo_ap",
-      "title": "Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369",
-      "image_url": "https://f.rpp-noticias.io/2026/12/25/422442_1942581.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Ejecutivo_aprobo_el_viaje_de_Luis_G.jpg",
-      "date": "Fri, 25 Dec 2026 12:25:36 -0500",
-      "date_formatted": "Hoy • 12:25 PM",
-      "date_full": "25 de Diciembre de 2026, 12:25 PM",
-      "timestamp": 1798219536,
-      "summary": "El ministro de Defensa, Rafael Belaunde, asumirá temporalmente el despacho de la PCM durante la ausencia de Galarreta Velarde."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Alfredo_Aros",
-      "title": "Alfredo Arosemena y los objetivos que busca alcanzar Alianza Lima en el 2027 con la renovación de Pablo Guede",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-alfredo-arosemena-y-los-objetivos-que-busca-alcanzar-en-el-2027-con-la-renovacion-de-pablo-guede-liga-1-copa-libertadores-noticia-1724362",
-      "image_url": "https://f.rpp-noticias.io/2026/12/25/431043_1942580.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Alfredo_Arosemena_y_los_objetivos_q.jpg",
-      "date": "Fri, 25 Dec 2026 12:12:28 -0500",
-      "date_formatted": "Hoy • 12:12 PM",
-      "date_full": "25 de Diciembre de 2026, 12:12 PM",
-      "timestamp": 1798218748,
-      "summary": "El gerente general de Alianza Lima habló sobre los motivos de la renovación de Pablo Guede."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_El_mejor_reg",
-      "title": "\"El mejor regalo de Navidad\": Tony Succar y su esposa Lauren Christine esperan a su segundo hijo [VIDEO]",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/farandula/tony-succar-y-su-esposa-lauren-christine-esperan-a-su-segundo-hijo-asi-anunciaron-la-noticia-video-noticia-1724360",
-      "image_url": "https://f.rpp-noticias.io/2026/12/25/152815_1942569.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_El_mejor_regalo_de_Navidad_Tony.jpg",
-      "date": "Fri, 25 Dec 2026 12:05:28 -0500",
-      "date_formatted": "Hoy • 12:05 PM",
-      "date_full": "25 de Diciembre de 2026, 12:05 PM",
-      "timestamp": 1798218328,
-      "summary": "El productor musical peruano compartió un divertido video en Instagram para dar a conocer que agrandará su familia."
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_Corte_de_agu",
-      "title": "Corte de agua en Lima hoy 25 de diciembre: Distritos y horarios afectados",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-25-de-diciembre-distritos-y-horarios-afectados-noticia-1724367",
-      "image_url": "https://f.rpp-noticias.io/2025/03/06/022702_1714109.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Corte_de_agua_en_Lima_hoy_25_de_dic.jpg",
-      "date": "Fri, 25 Dec 2026 12:00:27 -0500",
-      "date_formatted": "Hoy • 12:00 PM",
-      "date_full": "25 de Diciembre de 2026, 12:00 PM",
-      "timestamp": 1798218027,
-      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_Independenci",
-      "title": "Independencia: dictan diez años de prisión contra chofer informal que extorsionaba a sus propios compañeros",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/judiciales/independencia-dictan-diez-anos-de-prision-contra-chofer-informal-que-extorsionaba-a-sus-propios-companeros-noticia-1724368",
-      "image_url": "https://f.rpp-noticias.io/2026/12/25/585958_1942575.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Independencia_dictan_diez_anos_de.jpg",
-      "date": "Fri, 25 Dec 2026 12:00:06 -0500",
-      "date_formatted": "Hoy • 12:00 PM",
-      "date_full": "25 de Diciembre de 2026, 12:00 PM",
-      "timestamp": 1798218006,
-      "summary": "El hoy condenado tenía en su poder un teléfono cuya línea era utilizada para amenazar a las víctimas y recibir los pagos extorsivos."
-    },
-    {
-      "id": "internacional-2-France_24_en_Espanol_Chin",
+      "id": "internacional-3-France_24_en_Espanol_Chin",
       "title": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba",
       "category": "internacional",
       "category_label": "Internacional",
@@ -222,7 +222,7 @@
       "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Ucra",
+      "id": "internacional-4-France_24_en_Espanol_Ucra",
       "title": "Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
       "category": "internacional",
       "category_label": "Internacional",
@@ -237,7 +237,7 @@
       "summary": "Los soldados tienen un respiro en la línea de frente por la tregua navideña entre Ucrania y Rusia. A pesar del cese el fuego, al sur del territorio ucraniano los militares reportan la presencia de drones y al oeste del p..."
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Papa",
+      "id": "internacional-5-France_24_en_Espanol_Papa",
       "title": "Papa pide por la paz en Ucrania, Gaza y Sudán en su discurso de Navidad",
       "category": "internacional",
       "category_label": "Internacional",
@@ -252,7 +252,7 @@
       "summary": "Desde la plaza de San Pedro, el papa León XIV dedicó su tradicional bendición 'Urbi et Orbi' pidiendo por la paz y evocando el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Esto adem..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Leon",
+      "id": "internacional-6-France_24_en_Espanol_Leon",
       "title": "León XIV pide a los fieles \"actuar con humanidad\" en su mensaje de Navidad",
       "category": "internacional",
       "category_label": "Internacional",
@@ -267,7 +267,7 @@
       "summary": "El papa León XIV dedicó su homilía de Navidad a pedir el fin de las guerras, las injusticias y la regulación de la inteligencia artificial. El sumo pontífice pidió a los fieles \"despertar\" y \"recordar lo que es ser human..."
     },
     {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Rondas campesinas recuperan miniván robada tras intensa búsqueda",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,7 +282,7 @@
       "summary": "La rápida intervención de las rondas campesinas de Crucero permitió recuperar la miniván de placa VCT-950, perteneciente a la empresa de transportes"
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Huaico inunda viviendas y deja sin servicio eléctrico a sector de Pucchún, en Camaná",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -297,7 +297,7 @@
       "summary": "Las intensas lluvias registradas este 25 de diciembre provocaron la caída de un huaico en el sector de Pucchún, Santa Mónica–Rolf Laumer,"
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Derrumbes de rocas interrumpen el tránsito en la Panamericana Sur, en el sector de Quebrada Honda, Atico",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -340,21 +340,6 @@
       "date_full": "25 de Diciembre de 2026, 8:59 AM",
       "timestamp": 1798207155,
       "summary": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar."
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_El_p",
-      "title": "El papa pide en su discurso de Navidad por la paz en Ucrania, Gaza y Sudán y el “despertar de las conciencias”",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/europa/20261225-el-papa-pide-en-su-discurso-de-navidad-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-y-el-despertar-de-las-conciencias",
-      "image_url": "https://s.france24.com/media/display/985041a8-0066-11f2-b240-216aed18483f/w:1024/p:16x9/2026-12-25T112805Z-3042660-RC2ZEPA0OL0L-RTRMADP-3-CHRISTMAS-SEASON-POPE.jpg",
-      "local_image": "images/today/2026-12-25_France_24_en_Espanol_El_papa_pide_en_su_discurso_de_Navi.jpg",
-      "date": "Fri, 25 Dec 2026 13:57:18 GMT",
-      "date_formatted": "Hoy • 8:57 AM",
-      "date_full": "25 de Diciembre de 2026, 8:57 AM",
-      "timestamp": 1798207038,
-      "summary": "Desde la plaza de San Pedro, el Sumo Pontífice pidió por la paz en su tradicional bendición Urbi et Orbi y evocó el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Además, hizo énfasis..."
     },
     {
       "id": "internacional-3-BBC_Mundo_La_verdadera_hi",
@@ -402,6 +387,36 @@
       "summary": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”"
     },
     {
+      "id": "nacional-3-RPP_Noticias_Precio_del_d",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 25 de diciembre del 2026",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-25-de-diciembre-del-2026-noticia-1724332",
+      "image_url": "https://f.rpp-noticias.io/2025/08/25/423342_1784718.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
+      "date": "Fri, 25 Dec 2026 06:05:39 -0500",
+      "date_formatted": "Hoy • 6:05 AM",
+      "date_full": "25 de Diciembre de 2026, 6:05 AM",
+      "timestamp": 1798196739,
+      "summary": "En Perú, el tipo de cambio para hoy viernes 25 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Argentina_do",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este viernes 25 de diciembre",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/argentina/argentina-dolar-blue-hoy-a-cuanto-cotiza-este-viernes-25-de-diciembre-noticia-1724331",
+      "image_url": "https://f.rpp-noticias.io/2025/09/10/432943_1790265.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Argentina_dolar_blue_hoy_a_cuanto.jpg",
+      "date": "Fri, 25 Dec 2026 05:59:39 -0500",
+      "date_formatted": "Hoy • 5:59 AM",
+      "date_full": "25 de Diciembre de 2026, 5:59 AM",
+      "timestamp": 1798196379,
+      "summary": "La cotización del dólar blue, hoy viernes 25 de diciembre en el país de Argentina es de $1685 compra y $1705 la venta."
+    },
+    {
       "id": "internacional-4-BBC_Mundo_El_abusador_det",
       "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
       "category": "internacional",
@@ -432,7 +447,7 @@
       "summary": "Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias"
     },
     {
-      "id": "nacional-1-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-4-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy viernes 25 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -460,6 +475,21 @@
       "date_full": "24 de Diciembre de 2026, 11:58 PM",
       "timestamp": 1798174723,
       "summary": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Cual_fue_el_",
+      "title": "Cúal fue el último temblor en México hoy 25 de diciembre según SSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-24-de-diciembre-segun-ssn-live-3773",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/111411_1666676.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-25_RPP_Noticias_Cual_fue_el_ultimo_temblor_en_Mexic.jpg",
+      "date": "Thu, 24 Dec 2026 23:33:35 -0500",
+      "date_formatted": "24 Dic • 11:33 PM",
+      "date_full": "24 de Diciembre de 2026, 11:33 PM",
+      "timestamp": 1798173215,
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 25 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
     },
     {
       "id": "internacional-6-El_Pais_Internacional_Nue",
@@ -492,7 +522,7 @@
       "summary": "Compañeros, pero no iguales: están los que aglutinan, los emocionalmente dependientes, los que proponen o los que aportan mayor capital social. No todos ocupamos el mismo lugar dentro de estas estructuras informales"
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Villa Panamericana sería habilitada para atender a pacientes con dengue",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -507,7 +537,37 @@
       "summary": "El avance del dengue continúa poniendo a prueba la capacidad del sistema de salud. Según las cifras presentadas por EsSalud, el país"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-1-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES PUNO: 25/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-puno-25-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-21-scaled.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_25_12_26.jpg",
+      "date": "2026-12-24T22:48:35",
+      "date_formatted": "24 Dic • 10:48 PM",
+      "date_full": "24 de Diciembre de 2026, 10:48 PM",
+      "timestamp": 1798170515,
+      "summary": "DIARIO LOS ANDES PUNO: 25/12/26"
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES AREQUIPA: 25/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-arequipa-25-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-24-scaled.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_25_12_26.jpg",
+      "date": "2026-12-24T22:48:00",
+      "date_formatted": "24 Dic • 10:48 PM",
+      "date_full": "24 de Diciembre de 2026, 10:48 PM",
+      "timestamp": 1798170480,
+      "summary": "DIARIO LOS ANDES AREQUIPA: 25/12/26"
+    },
+    {
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Astronautas realizan caminata espacial en Nochebuena para reparar la EEI",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -522,7 +582,7 @@
       "summary": "En plena víspera de Navidad, los astronautas Anil Menon y Joshua Kutryk realizaron una caminata espacial para iniciar los trabajos de reparación"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Asaltan a pasajeros a balazos en la carretera, en vísperas de Navidad",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -537,7 +597,7 @@
       "summary": "Al promediar las 11:45 horas de hoy, ocho delincuentes encapuchados y vestidos con chalecos similares a los de la Policía de la"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Keiko Fujimori envía mensaje de Navidad y expresa solidaridad con familias afectadas por emergencias",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -627,21 +687,6 @@
       "summary": "Artesanos del puerto muelle de Puno reportan bajas ventas navideñas por la competencia y la escasa afluencia de compradores"
     },
     {
-      "id": "nacional-8-RPP_Noticias_Temblor_en_P",
-      "title": "Temblor en Perú, hoy 25 de diciembre: magnitud y epicentro del sismo según IGP",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-24-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3772",
-      "image_url": "https://f.rpp-noticias.io/2024/11/04/372237_1665153.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-25_RPP_Noticias_Temblor_en_Peru_hoy_25_de_diciembr.jpg",
-      "date": "Thu, 24 Dec 2026 19:09:58 -0500",
-      "date_formatted": "24 Dic • 7:09 PM",
-      "date_full": "24 de Diciembre de 2026, 7:09 PM",
-      "timestamp": 1798157398,
-      "summary": "Actualización EN VIVO del último sismo en Perú hoy, viernes 25 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP"
-    },
-    {
       "id": "regional-6-Pachamama_Radio_Puno_Come",
       "title": "Comerciante denuncia hostigamiento por reubicación de mercado San Luis",
       "category": "regional",
@@ -687,21 +732,6 @@
       "summary": "Consejeros de Puno cuestionan la gestión de Richard Hancco por hospitales inconclusos, obras paralizadas y S/ 90 millones destinados a expedientes técnicos"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Agro Rural entrega 281 toneladas de alimento para ganado a más de 1.400 productores",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/24/agro-rural-entrega-281-toneladas-de-alimento-para-ganado-a-mas-de-1-400-productores/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/IMG_20261224_171259_800_x_533_pixel.jpg",
-      "local_image": "images/today/2026-12-25_Diario_Sin_Fronteras_Puno_Agro_Rural_entrega_281_toneladas_d.jpg",
-      "date": "2026-12-24T17:15:42",
-      "date_formatted": "24 Dic • 5:15 PM",
-      "date_full": "24 de Diciembre de 2026, 5:15 PM",
-      "timestamp": 1798150542,
-      "summary": "Un total de 1.405 pequeños productores de la provincia de Yunguyo, en Puno, recibieron 281 toneladas de alimento suplementario para su ganado,"
-    },
-    {
       "id": "internacional-2-El_Pais_Internacional_Esp",
       "title": "Espíritu de equipo",
       "category": "internacional",
@@ -745,6 +775,66 @@
       "date_full": "24 de Diciembre de 2026, 3:10 PM",
       "timestamp": 1798143019,
       "summary": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar"
+    },
+    {
+      "id": "regional-3-Diario_Los_Andes_Puno_Chi",
+      "title": "China inaugura una gigantesca ciudad de hielo con castillos y un tobogán de 521 metros",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/china-inaugura-una-gigantesca-ciudad-de-hielo-con-castillos-y-un-tobogan-de-521-metros/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-99.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_China_inaugura_una_gigantesca_ciuda.jpg",
+      "date": "2026-12-24T14:33:37",
+      "date_formatted": "24 Dic • 2:33 PM",
+      "date_full": "24 de Diciembre de 2026, 2:33 PM",
+      "timestamp": 1798140817,
+      "summary": "Una gigantesca ciudad construida con hielo y nieve abrió sus puertas en China y se convirtió en uno de los principales atractivos turísticos de la temporada invernal. Se trata del Harbin Ice and Snow World, que inauguró ..."
+    },
+    {
+      "id": "regional-4-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa-Puno: dos fallecidos tras choque de automóvil contra camión malogrado",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-puno-dos-fallecidos-tras-choque-de-automovil-contra-camion-malogrado/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-98.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_Arequipa-Puno_dos_fallecidos_tras.jpg",
+      "date": "2026-12-24T14:23:28",
+      "date_formatted": "24 Dic • 2:23 PM",
+      "date_full": "24 de Diciembre de 2026, 2:23 PM",
+      "timestamp": 1798140208,
+      "summary": "Dos personas fallecieron y otras dos resultaron gravemente heridas tras un accidente de tránsito ocurrido esta mañana en la carretera Arequipa-Puno. Un automóvil impactó contra la parte posterior de un camión que permane..."
+    },
+    {
+      "id": "regional-5-Diario_Los_Andes_Puno_Nav",
+      "title": "Navidad en Yura: pavo se vende a S/17 el kilo en feria del kilómetro 16",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/navidad-en-yura-pavo-se-vende-a-s-17-el-kilo-en-feria-del-kilometro-16/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-97.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_Navidad_en_Yura_pavo_se_vende_a_S.jpg",
+      "date": "2026-12-24T14:06:05",
+      "date_formatted": "24 Dic • 2:06 PM",
+      "date_full": "24 de Diciembre de 2026, 2:06 PM",
+      "timestamp": 1798139165,
+      "summary": "A pocas horas de la celebración de Nochebuena, la Feria Navidad y Emprendedores, instalada en el distrito de Yura, ofrece pavo a S/ 17 el kilogramo. Los comerciantes también permiten comprarlo por partes a S/ 18 el kilo...."
+    },
+    {
+      "id": "regional-6-Diario_Los_Andes_Puno_Cer",
+      "title": "Cerro Colorado: accidente entre camión y automóvil deja un herido en Peruarbo",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/cerro-colorado-accidente-entre-camion-y-automovil-deja-un-herido-en-peruarbo/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-96.jpg",
+      "local_image": "images/today/2026-12-25_Diario_Los_Andes_Puno_Cerro_Colorado_accidente_entre_cam.jpg",
+      "date": "2026-12-24T13:48:38",
+      "date_formatted": "24 Dic • 1:48 PM",
+      "date_full": "24 de Diciembre de 2026, 1:48 PM",
+      "timestamp": 1798138118,
+      "summary": "Un accidente de tránsito entre un camión y un automóvil dejó a un hombre herido en la zona de ingreso a Peruarbo, en el distrito de Cerro Colorado, Arequipa. El hecho ocurrió durante la mañana del 24 de diciembre. Debido..."
     }
   ]
 }
