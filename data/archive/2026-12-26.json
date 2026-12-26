@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-26",
-  "updated_at": "26 de Diciembre de 2026 a las 12:14 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-26T12:14:18.498391-05:00",
+  "updated_at": "26 de Diciembre de 2026 a las 1:16 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-26T13:16:16.310792-05:00",
   "stats": {
-    "total": 41,
+    "total": 44,
     "portadas": 4,
-    "regional": 6,
+    "regional": 11,
     "nacional": 8,
-    "internacional": 23
+    "internacional": 21
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-26",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 26 de Diciembre de 2026",
-      "timestamp": 1798305258,
+      "timestamp": 1798308976,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 26 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-26",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 26 de Diciembre de 2026",
-      "timestamp": 1798305258,
+      "timestamp": 1798308976,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 26 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-26",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 26 de Diciembre de 2026",
-      "timestamp": 1798305258,
+      "timestamp": 1798308976,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 26 de Diciembre de 2026."
     },
     {
@@ -68,11 +68,146 @@
       "date": "2026-12-26",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 26 de Diciembre de 2026",
-      "timestamp": 1798305258,
+      "timestamp": 1798308976,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 26 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Piura_report",
+      "id": "internacional-1-France_24_en_Espanol_Emil",
+      "title": "'Emily in Paris': ¿qué repercusiones económicas y culturales ha tenido para Francia?",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/programas/francia-en-foco/20261226-emily-in-paris-qu%C3%A9-repercusiones-econ%C3%B3micas-y-culturales-ha-tenido-para-francia",
+      "image_url": "https://s.france24.com/media/display/782d31b6-f97b-11f1-930d-216aed18483f/w:1024/p:16x9/EMILY-IN-PARIS-2.jpg",
+      "local_image": "images/today/2026-12-26_France_24_en_Espanol_Emily_in_Paris_que_repercusione.jpg",
+      "date": "Sat, 26 Dec 2026 17:46:00 GMT",
+      "date_formatted": "Hoy • 12:46 PM",
+      "date_full": "26 de Diciembre de 2026, 12:46 PM",
+      "timestamp": 1798307160,
+      "summary": "Emily, la parisina más americana, vuelve con una sexta y última temporada. Desde su estreno en 2020, la serie se ha convertido en un éxito mundial. Con sus clichés y sus coloridos atuendos, Emily ha transformado el V dis..."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Se_repite_la",
+      "title": "Se repite la historia: Alejandro Garnacho quiere irse del Aston Villa y Unai Emery lo confirmó",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/alejandro-garnacho-se-va-del-aston-villa-unai-emery-confirmo-su-salida-y-su-futuro-es-una-incognita-premier-league-manchester-united-chelsea-noticia-1724470",
+      "image_url": "https://f.rpp-noticias.io/2026/12/26/113811_1942750.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-26_RPP_Noticias_Se_repite_la_historia_Alejandro_Ga.jpg",
+      "date": "Sat, 26 Dec 2026 12:45:59 -0500",
+      "date_formatted": "Hoy • 12:45 PM",
+      "date_full": "26 de Diciembre de 2026, 12:45 PM",
+      "timestamp": 1798307159,
+      "summary": "El extremo argentino no entra en los planes del técnico español y acumula ocho partidos consecutivos sin ser convocado. Su préstamo desde el Chelsea podría terminar antes de lo previsto."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Con_Oliver_S",
+      "title": "Con Oliver Sonne: Burnley perdió ante Bolton y está en puestos de descenso a la tercera división inglesa",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/oliver-sonne-burnley-perdio-2-1-ante-bolton-y-esta-penultimo-en-tabla-de-championship-2026-noticia-1724466",
+      "image_url": "https://f.rpp-noticias.io/2026/12/26/282628_1942742.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-26_RPP_Noticias_Con_Oliver_Sonne_Burnley_perdio_an.jpg",
+      "date": "Sat, 26 Dec 2026 12:40:06 -0500",
+      "date_formatted": "Hoy • 12:40 PM",
+      "date_full": "26 de Diciembre de 2026, 12:40 PM",
+      "timestamp": 1798306806,
+      "summary": "Burnley cayó 1-2 a manos del Bolton y el equipo de Oliver Sonne está en el penúltimo puesto de la Championship."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_Hua",
+      "title": "Huaico en San Gabán deja 72 fallecidos y mantiene bloqueada la vía Interoceánica",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/huaico-en-san-gaban-deja-72-fallecidos-y-mantiene-bloqueada-la-via-interoceanica/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-26T123021.536.jpg",
+      "local_image": "images/today/2026-12-26_Diario_Los_Andes_Puno_Huaico_en_San_Gaban_deja_72_falleci.jpg",
+      "date": "2026-12-26T12:32:05",
+      "date_formatted": "Hoy • 12:32 PM",
+      "date_full": "26 de Diciembre de 2026, 12:32 PM",
+      "timestamp": 1798306325,
+      "summary": "El huaico registrado el 21 de diciembre en el distrito de San Gabán, provincia de Carabaya, en Puno, dejó 72 personas fallecidas, 57 heridas y 31 desaparecidas. Así lo informó el Centro de Operaciones de Emergencia Regio..."
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: deflagración de gas en Hunter deja tercera víctima mortal en Navidad",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-deflagracion-de-gas-en-hunter-deja-tercera-victima-mortal-en-navidad/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-26T122746.864.jpg",
+      "local_image": "images/today/2026-12-26_Diario_Los_Andes_Puno_Arequipa_deflagracion_de_gas_en_Hu.jpg",
+      "date": "2026-12-26T12:28:39",
+      "date_formatted": "Hoy • 12:28 PM",
+      "date_full": "26 de Diciembre de 2026, 12:28 PM",
+      "timestamp": 1798306119,
+      "summary": "La deflagración de gas registrada en una vivienda del distrito de Jacobo Hunter, en Arequipa, cobró su tercera víctima mortal durante la Navidad. Klever Condori Paranco, de 16 años, falleció a la 1:00 de la madrugada del..."
+    },
+    {
+      "id": "regional-3-Diario_Los_Andes_Puno_Are",
+      "title": "Arequipa: viajes a Lima quedan suspendidos por derrumbes en la Panamericana Sur",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/arequipa-viajes-a-lima-quedan-suspendidos-por-derrumbes-en-la-panamericana-sur/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-26T122221.582.jpg",
+      "local_image": "images/today/2026-12-26_Diario_Los_Andes_Puno_Arequipa_viajes_a_Lima_quedan_susp.jpg",
+      "date": "2026-12-26T12:23:23",
+      "date_formatted": "Hoy • 12:23 PM",
+      "date_full": "26 de Diciembre de 2026, 12:23 PM",
+      "timestamp": 1798305803,
+      "summary": "La venta de pasajes de Arequipa hacia Lima permanece suspendida en varias empresas de transporte interprovincial debido a los derrumbes y huaicos registrados en la carretera Panamericana Sur. Durante un recorrido por el ..."
+    },
+    {
+      "id": "regional-4-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES PUNO: 26/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-puno-26-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-22-scaled.jpg",
+      "local_image": "images/today/2026-12-26_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_26_12_26.jpg",
+      "date": "2026-12-26T12:22:59",
+      "date_formatted": "Hoy • 12:22 PM",
+      "date_full": "26 de Diciembre de 2026, 12:22 PM",
+      "timestamp": 1798305779,
+      "summary": "DIARIO LOS ANDES PUNO: 26/12/26"
+    },
+    {
+      "id": "regional-5-Diario_Los_Andes_Puno_DIA",
+      "title": "DIARIO LOS ANDES AREQUIPA: 26/12/26",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/diario-los-andes-arequipa-26-12-26/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-25-scaled.jpg",
+      "local_image": "images/today/2026-12-26_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_26_12_26.jpg",
+      "date": "2026-12-26T12:22:44",
+      "date_formatted": "Hoy • 12:22 PM",
+      "date_full": "26 de Diciembre de 2026, 12:22 PM",
+      "timestamp": 1798305764,
+      "summary": "DIARIO LOS ANDES AREQUIPA: 26/12/26"
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Esta_en_ries",
+      "title": "¿Está en riesgo la producción de energía eléctrica en el Perú? Esto advierten especialistas",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/esta-en-riesgo-la-produccion-de-energia-electrica-en-el-peru-esto-advierten-los-especialistas-noticia-1724456",
+      "image_url": "https://f.rpp-noticias.io/2026/12/26/ergia-2026-12-26-10-00-10-28427-1942733mp4_1942734.jpg",
+      "local_image": "images/today/2026-12-26_RPP_Noticias_Esta_en_riesgo_la_produccion_de_en.jpg",
+      "date": "Sat, 26 Dec 2026 12:12:29 -0500",
+      "date_formatted": "Hoy • 12:12 PM",
+      "date_full": "26 de Diciembre de 2026, 12:12 PM",
+      "timestamp": 1798305149,
+      "summary": "Además, los especialistas respondieron si es que el Perú tendría los suficientes recursos para exportar energía eléctrica a otros países de la región."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Piura_report",
       "title": "Piura: reportan desborde del río Piura en el distrito de Tambogrande [VIDEO]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -85,6 +220,21 @@
       "date_full": "26 de Diciembre de 2026, 12:10 PM",
       "timestamp": 1798305020,
       "summary": "Rotafono de RPP | Decenas de casas en este distrito de Piura se han inundado tras el desborde del río Piura a causa de la intensa lluvia registradas este último viernes."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Ruma",
+      "title": "Rumania frente a la 'guerra híbrida' rusa: Bucarest en primera línea",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/programas/en-foco/20261226-rumania-frente-a-la-guerra-h%C3%ADbrida-rusa-bucarest-en-primera-l%C3%ADnea",
+      "image_url": "https://s.france24.com/media/display/dd51a3a4-f8a6-11f1-9c37-b345180e84f4/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-ROMANIA-HYBRID-WAR-BAIN-Lauren-transfer.jpg",
+      "local_image": "images/today/2026-12-26_France_24_en_Espanol_Rumania_frente_a_la_guerra_hibrida.jpg",
+      "date": "Sat, 26 Dec 2026 17:05:22 GMT",
+      "date_formatted": "Hoy • 12:05 PM",
+      "date_full": "26 de Diciembre de 2026, 12:05 PM",
+      "timestamp": 1798304722,
+      "summary": "Rumania es especialmente vulnerable ante las amenazas rusas de 'guerra híbrida'. El país ocupa una posición estratégica en el flanco oriental de la OTAN: comparte 600 kilómetros de frontera con Ucrania y acoge a 3.500 so..."
     },
     {
       "id": "internacional-3-BBC_Mundo_La_rareza_evolu",
@@ -102,7 +252,7 @@
       "summary": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Cazas_polaco",
+      "id": "nacional-8-RPP_Noticias_Cazas_polaco",
       "title": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -117,22 +267,22 @@
       "summary": "\"Los rusos vuelven a provocar a nuestra defensa aérea\", aseguró el ministro de Defensa de Polonia, Władysław Kosiniak-Kamysz."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Corte_de_agu",
-      "title": "Corte de agua en Lima hoy 26 de diciembre: Distritos y horarios afectados",
+      "id": "nacional-6-RPP_Noticias_Miguelito_Ba",
+      "title": "Miguelito Barraza fue diagnosticado con cáncer de esófago: \"No me voy a deprimir por la enfermedad\"",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-26-de-diciembre-distritos-y-horarios-afectados-noticia-1724465",
-      "image_url": "https://f.rpp-noticias.io/2025/03/06/112111_1714102.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-26_RPP_Noticias_Corte_de_agua_en_Lima_hoy_26_de_dic.jpg",
-      "date": "Sat, 26 Dec 2026 12:00:27 -0500",
+      "url": "https://rpp.pe/famosos/farandula/miguelito-barraza-revela-que-fue-diagnosticado-con-cancer-noticia-1724454",
+      "image_url": "https://f.rpp-noticias.io/2026/12/26/270527_1942717.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-26_RPP_Noticias_Miguelito_Barraza_fue_diagnosticado.jpg",
+      "date": "Sat, 26 Dec 2026 12:00:42 -0500",
       "date_formatted": "Hoy • 12:00 PM",
       "date_full": "26 de Diciembre de 2026, 12:00 PM",
-      "timestamp": 1798304427,
-      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
+      "timestamp": 1798304442,
+      "summary": "El comediante peruano recibirá sesiones de quimioterapia y radioterapia antes de someterse a una operación para extirpar el tumor. Pese al diagnóstico, aseguró que mantiene el optimismo y confía en su recuperación."
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Ucra",
+      "id": "internacional-3-France_24_en_Espanol_Ucra",
       "title": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -147,7 +297,7 @@
       "summary": "Miles de edificios residenciales de Kiev se han quedado sin calefacción este sábado tras la reanudación de los ataques rusos contra Ucrania nada más finalizar el alto el fuego de Navidad, que había permitido una clara re..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Orla",
+      "id": "internacional-4-France_24_en_Espanol_Orla",
       "title": "Orlando J. Pérez: \"Los movimientos militares de EE. UU. cerca a cuba hay que tomarlos en serio\"",
       "category": "internacional",
       "category_label": "Internacional",
@@ -162,22 +312,7 @@
       "summary": "El buque de guerra USS Hershel \"Woody\" Williams fue visto frente a la provincia cubana de Las Tunas, reavivando las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. Para Orlando J. Pérez, profes..."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Manchester_U",
-      "title": "Manchester United vs Nottingham Forest: ¿a qué hora juegan y dónde ver por la Premier League 2026?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-nottingham-forest-en-vivo-a-que-hora-juegan-y-donde-ver-online-tv-espn-gratis-partido-disney-fecha-17-premier-league-2026-partidos-de-hoy-noticia-1724457",
-      "image_url": "https://f.rpp-noticias.io/2026/12/26/164916_1942732.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-26_RPP_Noticias_Manchester_United_vs_Nottingham_For.jpg",
-      "date": "Sat, 26 Dec 2026 11:55:52 -0500",
-      "date_formatted": "Hoy • 11:55 AM",
-      "date_full": "26 de Diciembre de 2026, 11:55 AM",
-      "timestamp": 1798304152,
-      "summary": "Manchester United juega de local ante Nottingham Forest en Old Trafford con la necesidad de ganar para salir del fondo de tabla del fútbol inglés."
-    },
-    {
-      "id": "regional-1-Diario_Los_Andes_Puno_Nue",
+      "id": "regional-6-Diario_Los_Andes_Puno_Nue",
       "title": "Nuevos deslizamientos en San Gabán interrumpen el tránsito y mantienen la alerta en Chacaneque",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -192,7 +327,7 @@
       "summary": "Nuevos deslizamientos de tierra y rocas se registraron en el centro poblado de Chacaneque, distrito de San Gabán, provincia de Carabaya, región Puno. El fenómeno afectó parte de la vía de acceso a esta localidad e interr..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_MTPE_anuncia",
+      "id": "nacional-4-RPP_Noticias_MTPE_anuncia",
       "title": "MTPE anuncia que Sunafil tendrá una ventanilla de denuncias por medidas laborales ante el Fenómeno El Niño",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -205,36 +340,6 @@
       "date_full": "26 de Diciembre de 2026, 11:44 AM",
       "timestamp": 1798303448,
       "summary": "Los trabajadores podrán denunciar ante Sunafil si hay irregularidades de parte de sus empleadores en la aplicación de licencias, vacaciones anticipadas o suspensión perfecta, que son medidas temporales contempladas por l..."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Lambayeque_s",
-      "title": "Lambayeque supera los 150 fallecidos por dengue y registra más de 33 mil casos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/videos/actualidad/dengue-lambayeque-supera-los-150-fallecidos-y-registra-mas-de-33-mil-casos-noticia-1724461",
-      "image_url": "https://f.rpp-noticias.io/2026/12/26/ngue-lambayeque-2026-12-26-11-35-58-25536-1942728mp4_1942729.jpg",
-      "local_image": "images/today/2026-12-26_RPP_Noticias_Lambayeque_supera_los_150_fallecido.jpg",
-      "date": "Sat, 26 Dec 2026 11:40:57 -0500",
-      "date_formatted": "Hoy • 11:40 AM",
-      "date_full": "26 de Diciembre de 2026, 11:40 AM",
-      "timestamp": 1798303257,
-      "summary": "El personal de salud recorre distintos sectores para combatir al mosquito transmisor y solicita la colaboración de los vecinos."
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_Un_hombre_mu",
-      "title": "Un hombre murió y otro resultó herido en un ataque armado dentro de un bar de Ventanilla [VIDEO]",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/callao/ventanilla-hombre-murio-y-otro-resulto-herido-en-ataque-armado-dentro-de-bar-video-noticia-1724459",
-      "image_url": "https://f.rpp-noticias.io/2026/12/26/r-2026-12-26-10-57-41-30630-1942722mp4_1942723.jpg",
-      "local_image": "images/today/2026-12-26_RPP_Noticias_Un_hombre_murio_y_otro_resulto_heri.jpg",
-      "date": "Sat, 26 Dec 2026 11:33:14 -0500",
-      "date_formatted": "Hoy • 11:33 AM",
-      "date_full": "26 de Diciembre de 2026, 11:33 AM",
-      "timestamp": 1798302794,
-      "summary": "Dos sicarios irrumpieron en el local nocturno -que estaba lleno de clientes- y abordaron a las víctimas, a quienes dispararon a sangre fría."
     },
     {
       "id": "regional-1-Pachamama_Radio_Puno_Cobr",
@@ -297,7 +402,7 @@
       "summary": "El mejor escalador del siglo XXI solivianta a la comunidad con un ejercicio absurdo de polución sonora irrespetuosa con el medio ambiente"
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Sube",
+      "id": "internacional-5-France_24_en_Espanol_Sube",
       "title": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
       "category": "internacional",
       "category_label": "Internacional",
@@ -327,7 +432,7 @@
       "summary": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Un_b",
+      "id": "internacional-6-France_24_en_Espanol_Un_b",
       "title": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
       "category": "internacional",
       "category_label": "Internacional",
@@ -340,21 +445,6 @@
       "date_full": "26 de Diciembre de 2026, 9:25 AM",
       "timestamp": 1798295143,
       "summary": "El avistamiento del buque de guerra USS Hershel \"Woody\" Williams frente a la provincia cubana de Las Tunas reavivó las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. El Comando Sur estadounide..."
-    },
-    {
-      "id": "internacional-5-France_24_en_Espanol_Trag",
-      "title": "Tragedias y emergencias: así golpea El Niño a los países de Suramérica",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-tragedias-y-emergencias-as%C3%AD-golpea-el-ni%C3%B1o-a-los-pa%C3%ADses-de-suram%C3%A9rica",
-      "image_url": "https://s.france24.com/media/display/29e6bd1c-00c7-11f2-9378-dda51d11c6f2/w:1024/p:16x9/2026-12-24T041157Z-670053679-RC2TDPAN1BS9-RTRMADP-3-PARAGUAY-WEATHER.jpg",
-      "local_image": "images/today/2026-12-26_France_24_en_Espanol_Tragedias_y_emergencias_asi_golpea.jpg",
-      "date": "Sat, 26 Dec 2026 13:31:32 GMT",
-      "date_formatted": "Hoy • 8:31 AM",
-      "date_full": "26 de Diciembre de 2026, 8:31 AM",
-      "timestamp": 1798291892,
-      "summary": "Las intensas lluvias, inundaciones y deslizamientos asociados al fenómeno de El Niño han desatado una ola de emergencias en Suramérica, con decenas de muertos, miles de damnificados y comunidades enteras afectadas en Ecu..."
     },
     {
       "id": "internacional-6-BBC_Mundo_Peggy_Guggenhei",
@@ -417,7 +507,7 @@
       "summary": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la poblac..."
     },
     {
-      "id": "nacional-3-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-1-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy sábado 26 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -552,21 +642,6 @@
       "summary": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana"
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Un_b",
-      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-      "image_url": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
-      "local_image": "images/today/2026-12-26_France_24_en_Espanol_Un_buque_de_guerra_de_EE_UU_fue_v.jpg",
-      "date": "Sat, 26 Dec 2026 03:05:15 GMT",
-      "date_formatted": "25 Dic • 10:05 PM",
-      "date_full": "25 de Diciembre de 2026, 10:05 PM",
-      "timestamp": 1798254315,
-      "summary": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, l..."
-    },
-    {
       "id": "internacional-4-BBC_Mundo_China_advierte_",
       "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "category": "internacional",
@@ -582,21 +657,6 @@
       "summary": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
     },
     {
-      "id": "internacional-7-France_24_en_Espanol_Ataq",
-      "title": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
-      "image_url": "https://s.france24.com/media/display/7f8539a8-00ca-11f2-82c1-c96e65c7c051/w:1024/p:16x9/Captura-de-pantalla-2026-12-25-a-la-s-8-19-26-p-m.png",
-      "local_image": "images/today/2026-12-26_France_24_en_Espanol_Ataques_aereos_israelies_en_Gaza_go.jpg",
-      "date": "Sat, 26 Dec 2026 01:34:51 GMT",
-      "date_formatted": "25 Dic • 8:34 PM",
-      "date_full": "25 de Diciembre de 2026, 8:34 PM",
-      "timestamp": 1798248891,
-      "summary": "Los palestinos de Gaza se despertaron este 25 de diciembre ante un panorama de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio. Los residentes afirmaron que se les había adv..."
-    },
-    {
       "id": "internacional-7-BBC_Mundo_La_nina_de_8_an",
       "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
       "category": "internacional",
@@ -610,21 +670,6 @@
       "date_full": "25 de Diciembre de 2026, 7:03 AM",
       "timestamp": 1798200216,
       "summary": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo."
-    },
-    {
-      "id": "internacional-8-BBC_Mundo_El_abusador_det",
-      "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg",
-      "local_image": "images/today/2026-12-26_BBC_Mundo_El_abusador_detenido_despues_de_que.jpg",
-      "date": "Fri, 25 Dec 2026 10:10:32 GMT",
-      "date_formatted": "25 Dic • 5:10 AM",
-      "date_full": "25 de Diciembre de 2026, 5:10 AM",
-      "timestamp": 1798193432,
-      "summary": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar."
     }
   ]
 }
