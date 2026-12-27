@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-27",
-  "updated_at": "27 de Diciembre de 2026 a las 3:14 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-27T15:14:44.713723-05:00",
+  "updated_at": "27 de Diciembre de 2026 a las 5:31 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-27T17:31:38.771975-05:00",
   "stats": {
     "total": 52,
     "portadas": 4,
     "regional": 20,
-    "nacional": 7,
-    "internacional": 21
+    "nacional": 8,
+    "internacional": 20
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-27",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 27 de Diciembre de 2026",
-      "timestamp": 1798402484,
+      "timestamp": 1798410698,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 27 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-27",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 27 de Diciembre de 2026",
-      "timestamp": 1798402484,
+      "timestamp": 1798410698,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 27 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-27",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 27 de Diciembre de 2026",
-      "timestamp": 1798402484,
+      "timestamp": 1798410698,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 27 de Diciembre de 2026."
     },
     {
@@ -68,56 +68,146 @@
       "date": "2026-12-27",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 27 de Diciembre de 2026",
-      "timestamp": 1798402484,
+      "timestamp": 1798410698,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 27 de Diciembre de 2026."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Para_ser_cam",
-      "title": "Para ser campeón: Sporting Cristal presentó a sus fichajes de cara a la temporada 2027",
+      "id": "nacional-1-RPP_Noticias_Un_informe_s",
+      "title": "Un informe secreto reveló que la Fuerza Aérea de EE. UU. no estaba preparada para la guerra contra Irán, según el NYT",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-presento-a-sus-fichajes-de-cara-a-la-temporada-2027-santiago-arias-francisco-arancibia-erick-canales-y-alec-deneumostier-noticia-1724582",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/073207_1942953.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Para_ser_campeon_Sporting_Cristal.jpg",
-      "date": "Sun, 27 Dec 2026 14:54:38 -0500",
-      "date_formatted": "Hoy • 2:54 PM",
-      "date_full": "27 de Diciembre de 2026, 2:54 PM",
-      "timestamp": 1798401278,
-      "summary": "Canales, Arancibia, Deneumostier y Arias fueron presentados por Sporting Cristal en conferencia de prensa."
+      "url": "https://rpp.pe/mundo/actualidad/un-informe-secreto-revelo-que-la-fuerza-aerea-de-ee-uu-no-estaba-preparada-para-la-guerra-contra-iran-segun-el-nyt-noticia-1724600",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/582458_1942983.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Un_informe_secreto_revelo_que_la_Fu.jpg",
+      "date": "Sun, 27 Dec 2026 17:25:07 -0500",
+      "date_formatted": "Hoy • 5:25 PM",
+      "date_full": "27 de Diciembre de 2026, 5:25 PM",
+      "timestamp": 1798410307,
+      "summary": "El estudio identificó deficiencias que lastraron los primeros 40 días del conflicto y advirtió de que, si no se corrigen, podrían dejar a Estados Unidos vulnerable ante un enfrentamiento con un adversario de mayor enverg..."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Hospital_Reb",
-      "title": "Hospital Rebagliati: familia pide ayuda para conseguir medicamentos para combatir bacteria en adulta mayor con leucemia",
+      "id": "nacional-3-RPP_Noticias_Ancash_nina_",
+      "title": "Áncash: niña de 9 años que presenta grave cuadro de dengue y neumonía fue trasladada de emergencia a Lima",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/rotafono/servicios-publicos/hospital-rebagliati-familia-pide-ayuda-para-conseguir-medicamentos-para-combatir-bacteria-en-adulta-mayor-con-leucemia-essalud-noticia-1724583",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/102910_1942951.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Hospital_Rebagliati_familia_pide_a.jpg",
-      "date": "Sun, 27 Dec 2026 14:32:10 -0500",
-      "date_formatted": "Hoy • 2:32 PM",
-      "date_full": "27 de Diciembre de 2026, 2:32 PM",
-      "timestamp": 1798399930,
-      "summary": "Rotafono de RPP | La paciente de 70 años sigue esperando por este medicamento de nombre Ceftazidima/Avibactam en el hospital Rebagliati de EsSalud desde hace más de una semana."
+      "url": "https://rpp.pe/peru/ancash/ancash-nina-de-9-anos-que-presenta-grave-cuadro-de-dengue-y-neumonia-fue-trasladada-de-emergencia-a-lima-noticia-1724596",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/515451_1942981.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Ancash_nina_de_9_anos_que_presenta.jpg",
+      "date": "Sun, 27 Dec 2026 17:12:41 -0500",
+      "date_formatted": "Hoy • 5:12 PM",
+      "date_full": "27 de Diciembre de 2026, 5:12 PM",
+      "timestamp": 1798409561,
+      "summary": "Según la Diresa Áncash, los casos de dengue superan los 9400 y la cifra de fallecidos por esta enfermedad aumentó a 32 en la región."
     },
     {
-      "id": "nacional-4-RPP_Noticias_Mexico_se_op",
-      "title": "México se opone a una eventual intervención militar de EE. UU. en Cuba y pide paz en América Latina y el Caribe",
+      "id": "nacional-4-RPP_Noticias_Cuba_agradec",
+      "title": "Cuba agradece el apoyo internacional ante una eventual agresión militar de EE. UU.: \"No tendría justificación ni legitimidad\"",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/actualidad/mexico-se-opone-a-una-eventual-intervencion-militar-de-ee-uu-en-cuba-y-pide-paz-en-america-latina-y-el-caribe-noticia-1724581",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/572757_1942950.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Mexico_se_opone_a_una_eventual_inte.jpg",
-      "date": "Sun, 27 Dec 2026 14:31:26 -0500",
-      "date_formatted": "Hoy • 2:31 PM",
-      "date_full": "27 de Diciembre de 2026, 2:31 PM",
-      "timestamp": 1798399886,
-      "summary": "La preocupación de México se da en medio de las tensiones que han surgido en las últimas semanas por parte del gobierno de Donald Trump contra la isla."
+      "url": "https://rpp.pe/mundo/actualidad/cuba-agradece-el-apoyo-internacional-ante-una-eventual-agresion-militar-de-ee-uu-no-tendria-justificacion-ni-legitimidad-noticia-1724591",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/404740_1942980.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Cuba_agradece_el_apoyo_internaciona.jpg",
+      "date": "Sun, 27 Dec 2026 16:48:50 -0500",
+      "date_formatted": "Hoy • 4:48 PM",
+      "date_full": "27 de Diciembre de 2026, 4:48 PM",
+      "timestamp": 1798408130,
+      "summary": "El presidente cubano, Miguel Díaz-Canel aseguró que, a lo largo de la historia, la isla siempre ha buscado mantener una relación de respeto y beneficio mutuo con Estados Unidos."
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Terc",
+      "id": "internacional-5-El_Pais_Internacional_Tru",
+      "title": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
+      "local_image": "images/today/2026-12-27_El_Pais_Internacional_Trump_afirma_que_EE_UU_tiene_la_op.jpg",
+      "date": "Sun, 27 Dec 2026 21:47:58 GMT",
+      "date_formatted": "Hoy • 4:47 PM",
+      "date_full": "27 de Diciembre de 2026, 4:47 PM",
+      "timestamp": 1798408078,
+      "summary": "El presidente cubano reiteró que defenderán su soberanía, mientras Washington realiza maniobras cerca de la costa cubana, lo que agudiza las expectativas de una acción militar"
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Tacna_transi",
+      "title": "Tacna: tránsito cerrado en los kilómetros 68 y 108 de la vía Costanera por las fuertes lluvias",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/tacna-transito-cerrado-en-los-kilometros-68-y-108-de-la-via-costanera-por-las-fuertes-lluvias-noticia-1724592",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/423642_1942977.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Tacna_transito_cerrado_en_los_kilo.jpg",
+      "date": "Sun, 27 Dec 2026 16:42:31 -0500",
+      "date_formatted": "Hoy • 4:42 PM",
+      "date_full": "27 de Diciembre de 2026, 4:42 PM",
+      "timestamp": 1798407751,
+      "summary": "Ante esta situación, las autoridades recomendaron a los conductores transitar con precaución, utilizar vías alternas y evitar cruzar zonas inundadas para prevenir accidentes."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Esta",
+      "title": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
+      "image_url": "https://s.france24.com/media/display/d2e203f4-01a3-11f2-ac47-c96e65c7c051/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
+      "local_image": "images/today/2026-12-27_France_24_en_Espanol_Estados_Unidos_moviliza_mas_de_20_a.jpg",
+      "date": "Sun, 27 Dec 2026 21:18:00 GMT",
+      "date_formatted": "Hoy • 4:18 PM",
+      "date_full": "27 de Diciembre de 2026, 4:18 PM",
+      "timestamp": 1798406280,
+      "summary": "Al menos 22 aviones cisterna fueron desplegados por el Ejército de Estados Unidos en bases de Florida, el estado más cercano a Cuba, el sábado 26 de diciembre, según un informe de la agencia AFP. Este movimiento tiene lu..."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Harry_Potter",
+      "title": "'Harry Potter y la piedra filosofal', episodio 3: cuándo se estrena el nuevo capítulo en HBO Max",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/tv/streaming/harry-potter-y-la-piedra-filosofal-episodio-3-a-que-hora-se-estrena-en-hbo-max-noticia-1724590",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/044304_1942964.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Harry_Potter_y_la_piedra_filosofal.jpg",
+      "date": "Sun, 27 Dec 2026 16:08:13 -0500",
+      "date_formatted": "Hoy • 4:08 PM",
+      "date_full": "27 de Diciembre de 2026, 4:08 PM",
+      "timestamp": 1798405693,
+      "summary": "La nueva serie de HBO Max continuará con el estreno semanal de sus capítulos después del lanzamiento doble de Navidad. Conoce cuándo estará disponible el tercer episodio en Perú, Latinoamérica y Estados Unidos."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Alivio_en_Ma",
+      "title": "Alivio en Manchester United: Pochettino destacó el juego de su equipo luego de la victoria ante Nottingham Forest",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-mauricio-pochettino-destaco-juego-de-su-equipo-tras-victoria-2-0-ante-nottingham-forest-premier-league-2026-noticia-1724587",
+      "image_url": "https://f.rpp-noticias.io/2026/12/27/575557_1942974.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Alivio_en_Manchester_United_Pochet.jpg",
+      "date": "Sun, 27 Dec 2026 16:07:53 -0500",
+      "date_formatted": "Hoy • 4:07 PM",
+      "date_full": "27 de Diciembre de 2026, 4:07 PM",
+      "timestamp": 1798405673,
+      "summary": "El trunfo del Manchester United le permitió al equipo del DT argentino salir de puestos de descenso en la Premier League 2026-27."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Alfredo Zegarra Tejada recibe credenciales como Gobernador Regional electo de Arequipa para el periodo 2027-2030",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/27/alfredo-zegarra-tejada-recibe-credenciales-como-gobernador-regional-electo-de-arequipa-para-el-periodo-2027-2030/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-27T153037.636.jpg",
+      "local_image": "images/today/2026-12-27_Diario_Sin_Fronteras_Puno_Alfredo_Zegarra_Tejada_recibe_cred.jpg",
+      "date": "2026-12-27T15:31:21",
+      "date_formatted": "Hoy • 3:31 PM",
+      "date_full": "27 de Diciembre de 2026, 3:31 PM",
+      "timestamp": 1798403481,
+      "summary": "La mañana de hoy, el Jurado Electoral Especial (JEE) de Arequipa realizó la entrega de credenciales al Dr. Alfredo Zegarra Tejada, como"
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Terc",
       "title": "Tercer sábado de violentas manifestaciones en Israel contra el Gobierno de Eisenkot",
       "category": "internacional",
       "category_label": "Internacional",
@@ -132,7 +222,7 @@
       "summary": "Los disturbios del sábado 26 de diciembre dejaron al menos 37 agentes heridos y más de un centenar de detenidos, según las autoridades israelíes. La concentración, celebrada en Tel Aviv por tercer sábado consecutivo, est..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Info",
+      "id": "internacional-3-France_24_en_Espanol_Info",
       "title": "Informe desde Tokio: Japón aprueba presupuesto récord para defensa",
       "category": "internacional",
       "category_label": "Internacional",
@@ -147,22 +237,7 @@
       "summary": "Japón aprobó un presupuesto récord para el próximo año fiscal con un importante aumento en materia de defensa, en medio de un contexto de tensiones con China y Corea del Norte. La primera ministra, Sanae Takaichi, fijó l..."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Puede_Donald",
-      "title": "¿Puede Donald Trump ordenar un ataque a Cuba sin autorización del Congreso?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/actualidad/puede-donald-trump-ordenar-un-ataque-a-cuba-sin-autorizacion-del-congreso-noticia-1724580",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/275027_1942949.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Puede_Donald_Trump_ordenar_un_ataq.jpg",
-      "date": "Sun, 27 Dec 2026 13:55:45 -0500",
-      "date_formatted": "Hoy • 1:55 PM",
-      "date_full": "27 de Diciembre de 2026, 1:55 PM",
-      "timestamp": 1798397745,
-      "summary": "Aumentan los rumores de que la Administración Trump podría ordenar de forma inminente una intervención militar en la isla sin el aval previo del Congreso."
-    },
-    {
-      "id": "internacional-3-France_24_en_Espanol_Que_",
+      "id": "internacional-4-France_24_en_Espanol_Que_",
       "title": "¿Qué implican los nuevos ataques de Israel contra Líbano bajo el nuevo Gobierno de Eisenkot?",
       "category": "internacional",
       "category_label": "Internacional",
@@ -177,22 +252,7 @@
       "summary": "Las Fuerzas Armadas de Israel llevaron a cabo múltiples ataques en territorio libanés, logrando neutralizar al comandante militar de Hezbolá, Mohammed Allí Sharif, también conocido como Bilal Abu Isa. Para el analista in..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Manchester_U",
-      "title": "Manchester United renace: le ganó 2-0 a Nottingham Forest y sale del último puesto en la Premier League",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-nottingham-forest-en-vivo-a-que-hora-juegan-y-donde-ver-online-tv-espn-gratis-partido-disney-fecha-17-premier-league-2026-partidos-de-hoy-noticia-1724457",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/411141_1942945.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Manchester_United_renace_le_gano_2.jpg",
-      "date": "Sun, 27 Dec 2026 13:25:52 -0500",
-      "date_formatted": "Hoy • 1:25 PM",
-      "date_full": "27 de Diciembre de 2026, 1:25 PM",
-      "timestamp": 1798395952,
-      "summary": "Manchester United se impuso en condición de local y llegó a los 14 puntos en la tabla de la liga inglesa de primera división."
-    },
-    {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Arequipa: Fuerzas Armadas evacuaron a 248 personas varadas por derrumbes en la Panamericana Sur",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -207,7 +267,7 @@
       "summary": "Un total de 248 personas que permanecían varadas por los derrumbes registrados en la carretera Panamericana Sur, entre los distritos de Atico"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_El_C",
+      "id": "internacional-5-France_24_en_Espanol_El_C",
       "title": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
       "category": "internacional",
       "category_label": "Internacional",
@@ -222,7 +282,7 @@
       "summary": "El Consejo Electoral Provisional de Haití ha publicado la lista de candidatos avalados para participar en las elecciones a la Presidencia, programadas para el 18 de julio de 2027. El organismo rechazó 14 de las 33 candid..."
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Continúa puente aéreo entre Atico y Ocoña para trasladar a cerca de 100 personas",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -237,22 +297,7 @@
       "summary": "Continúa el puente aéreo entre los distritos de Atico y Ocoña, en la región Arequipa, para facilitar el traslado de alrededor de"
     },
     {
-      "id": "nacional-5-RPP_Noticias_Arequipa_FF_",
-      "title": "Arequipa: FF. AA.  evacuaron esta mañana a 248 personas varadas tras derrumbes en la Panamericana Sur",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/arequipa/arequipa-ff-aa-evacuaron-esta-manana-a-248-personas-varadas-tras-derrumbes-en-la-panamericana-su-noticia-1724575",
-      "image_url": "https://f.rpp-noticias.io/2026/12/27/063506_1942926.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-27_RPP_Noticias_Arequipa_FF_AA_evacuaron_esta_m.jpg",
-      "date": "Sun, 27 Dec 2026 12:35:48 -0500",
-      "date_formatted": "Hoy • 12:35 PM",
-      "date_full": "27 de Diciembre de 2026, 12:35 PM",
-      "timestamp": 1798392948,
-      "summary": "Estas operaciones se suman a la realizada ayer, cuando se logró evacuar por vía aérea a otras 81 personas."
-    },
-    {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Condenan a exdirector del Hospital de Ventanilla y a exjefe de logística por malversar más de S/ 118 mil",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,7 +327,7 @@
       "summary": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?"
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "JEE de Puno entregó credenciales a gobernador y vicegobernadora electos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -297,7 +342,22 @@
       "summary": "El gobernador electo del Gobierno Regional de Puno, Eduardo Quispe Pandia y la vicegobernadora regional electa Yannina Arias Huaco, recibieron sus credenciales"
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Una_",
+      "id": "nacional-8-RPP_Noticias_Corte_de_agu",
+      "title": "Corte de agua en Lima hoy 27 de diciembre: Distritos y horarios afectados",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-27-de-diciembre-distritos-y-horarios-afectados-noticia-1724572",
+      "image_url": "https://f.rpp-noticias.io/2025/03/06/122912_1714110.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-27_RPP_Noticias_Corte_de_agua_en_Lima_hoy_27_de_dic.jpg",
+      "date": "Sun, 27 Dec 2026 12:00:27 -0500",
+      "date_formatted": "Hoy • 12:00 PM",
+      "date_full": "27 de Diciembre de 2026, 12:00 PM",
+      "timestamp": 1798390827,
+      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
+    },
+    {
+      "id": "internacional-6-France_24_en_Espanol_Una_",
       "title": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -312,37 +372,7 @@
       "summary": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante franco-congoleño Tiakola. El primer ..."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Serb",
-      "title": "Serbia va a las urnas con candidato de la Lista de Estudiantes como favorito",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito",
-      "image_url": "https://s.france24.com/media/display/3f65c4fc-0208-11f2-9080-b345180e84f4/w:1024/p:16x9/ES-20261227-073554-073808-CS.jpg",
-      "local_image": "images/today/2026-12-27_France_24_en_Espanol_Serbia_va_a_las_urnas_con_candidato.jpg",
-      "date": "Sun, 27 Dec 2026 16:23:32 GMT",
-      "date_formatted": "Hoy • 11:23 AM",
-      "date_full": "27 de Diciembre de 2026, 11:23 AM",
-      "timestamp": 1798388612,
-      "summary": "Serbia va a las urnas tras una campaña silenciosa luego de una mortal explosión en una fábrica de municiones. Radomir Saicic, profesor de Química respaldado por el movimiento Lista de Estudiantes, parte como favorito des..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Isra",
-      "title": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
-      "image_url": "https://s.france24.com/media/display/22db56ce-0205-11f2-b999-dda51d11c6f2/w:1024/p:16x9/ES-20261227-073201-073327-CS.jpg",
-      "local_image": "images/today/2026-12-27_France_24_en_Espanol_Israel_retoma_ataques_contra_Libano.jpg",
-      "date": "Sun, 27 Dec 2026 16:17:41 GMT",
-      "date_formatted": "Hoy • 11:17 AM",
-      "date_full": "27 de Diciembre de 2026, 11:17 AM",
-      "timestamp": 1798388261,
-      "summary": "El Ejército israelí retomó los ataques contra territorio libanés el sábado 26 de diciembre. En su ofensiva, Israel aseguró que mató al jefe de Estado Mayor del grupo chií libanés Hezbolá, Bilal Abu Isa, en un escondite e..."
-    },
-    {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "PJ rechaza acuerdo de terminación anticipada de Heber López por conducir en estado de ebriedad",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -372,7 +402,7 @@
       "summary": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista."
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Entregan cinco toneladas de alimentos a afectados por emergencia en Ocoña, Camaná y Atico",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -387,7 +417,7 @@
       "summary": "Cinco toneladas de alimentos serán distribuidas entre los pasajeros varados y demás personas afectadas por la emergencia que dificulta la transitabilidad en"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Bombardeo ruso en ciudad ucraniana de Kremenchuk deja un muerto y tres heridos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -447,7 +477,7 @@
       "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
     },
     {
-      "id": "nacional-1-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy domingo 27 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -520,21 +550,6 @@
       "date_full": "26 de Diciembre de 2026, 11:45 PM",
       "timestamp": 1798346701,
       "summary": "La preocupación crece en el continente ante la posibilidad de que los ataques híbridos de Putin contra los países que prestan apoyo a Kiev deriven en algún momento en una escalada más allá de Ucrania"
-    },
-    {
-      "id": "internacional-5-El_Pais_Internacional_Pal",
-      "title": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/FGKKTYEA4BGPFNZM5C2N6EN4KY.jpg?auth=a5c625052e186de2f70e58ca3228eac0cc93ac7e74f94f3e03e81ba530792f42",
-      "local_image": "images/today/2026-12-27_El_Pais_Internacional_Palizas_a_los_presos_palestinos_vi.jpg",
-      "date": "Sun, 27 Dec 2026 04:45:01 GMT",
-      "date_formatted": "26 Dic • 11:45 PM",
-      "date_full": "26 de Diciembre de 2026, 11:45 PM",
-      "timestamp": 1798346701,
-      "summary": "El maltrato a los reclusos en las prisiones y centros militares de detención, agravado desde 2023, vuelve al foco con el cambio de Gobierno en Israel"
     },
     {
       "id": "internacional-2-El_Pais_Internacional_Vox",
@@ -640,21 +655,6 @@
       "date_full": "26 de Diciembre de 2026, 8:15 PM",
       "timestamp": 1798334121,
       "summary": "Puente de Chejoña sigue bloqueado en Puno y vecinos denuncian 13 años de incumplimiento municipal para ejecutar obras de drenaje"
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Choque frontal entre combi y automóvil deja fallecidos y varios heridos en Platería",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/26/choque-frontal-entre-combi-y-automovil-deja-fallecidos-y-varios-heridos-en-plateria/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/IMG_20261226_191446_800_x_533_pixel.jpg",
-      "local_image": "images/today/2026-12-27_Diario_Sin_Fronteras_Puno_Choque_frontal_entre_combi_y_autom.jpg",
-      "date": "2026-12-26T19:17:55",
-      "date_formatted": "26 Dic • 7:17 PM",
-      "date_full": "26 de Diciembre de 2026, 7:17 PM",
-      "timestamp": 1798330675,
-      "summary": "Un choque frontal entre una combi que trasladaba pasajeros y un automóvil rojo dejó, de manera preliminar, al menos dos personas fallecidas"
     },
     {
       "id": "regional-3-Diario_Los_Andes_Puno_Hua",
