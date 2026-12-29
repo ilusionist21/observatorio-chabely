@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-29",
-  "updated_at": "29 de Diciembre de 2026 a las 3:55 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-29T15:55:32.950136-05:00",
+  "updated_at": "29 de Diciembre de 2026 a las 4:57 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-29T16:57:02.711227-05:00",
   "stats": {
-    "total": 61,
+    "total": 54,
     "portadas": 5,
     "regional": 24,
     "nacional": 9,
-    "internacional": 23
+    "internacional": 16
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2026-12-29",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 29 de Diciembre de 2026",
-      "timestamp": 1798577732,
+      "timestamp": 1798581422,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 29 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-29",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 29 de Diciembre de 2026",
-      "timestamp": 1798577732,
+      "timestamp": 1798581422,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 29 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-29",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 29 de Diciembre de 2026",
-      "timestamp": 1798577732,
+      "timestamp": 1798581422,
       "summary": "Primera plana y portada oficial del diario La Razón (Perú) correspondiente al 29 de Diciembre de 2026."
     },
     {
@@ -68,7 +68,7 @@
       "date": "2026-12-29",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 29 de Diciembre de 2026",
-      "timestamp": 1798577732,
+      "timestamp": 1798581422,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 29 de Diciembre de 2026."
     },
     {
@@ -83,7 +83,7 @@
       "date": "2026-12-29",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 29 de Diciembre de 2026",
-      "timestamp": 1798577732,
+      "timestamp": 1798581422,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 29 de Diciembre de 2026."
     },
     {
@@ -95,11 +95,161 @@
       "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
       "image_url": "https://imagenes.elpais.com/resizer/v2/JFIUL4GIAJFY7PH7ITUO4PXU2Y.JPG?auth=9a272c906ca0a3805edb42acbe20cb3f9bb54e9ce6f853cf8ac59692a092d7dd",
       "local_image": "images/today/2026-12-29_El_Pais_Internacional_Ataque_de_EE_UU_a_Cuba_en_vivo_C.jpg",
-      "date": "Tue, 29 Dec 2026 20:51:49 GMT",
-      "date_formatted": "Hoy • 3:51 PM",
-      "date_full": "29 de Diciembre de 2026, 3:51 PM",
-      "timestamp": 1798577509,
+      "date": "Tue, 29 Dec 2026 21:54:03 GMT",
+      "date_formatted": "Hoy • 4:54 PM",
+      "date_full": "29 de Diciembre de 2026, 4:54 PM",
+      "timestamp": 1798581243,
       "summary": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional”| El embajador de EE UU defiende la operación | La UE expresa “preocupación” por el ataque, p..."
+    },
+    {
+      "id": "internacional-2-BBC_Mundo_Por_que_los_exp",
+      "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/7826/live/1973c100-03bf-11f2-bfc2-5b451b65723c.jpg",
+      "local_image": "images/today/2026-12-29_BBC_Mundo_Por_que_los_expertos_concluyen_que.jpg",
+      "date": "Tue, 29 Dec 2026 21:48:51 GMT",
+      "date_formatted": "Hoy • 4:48 PM",
+      "date_full": "29 de Diciembre de 2026, 4:48 PM",
+      "timestamp": 1798580931,
+      "summary": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas d..."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_China_en_la_",
+      "title": "China, en la ONU tras el ataque de EE. UU. a Cuba: \"El uso de la fuerza abrirá una caja de Pandora\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/china-en-la-onu-tras-el-ataque-de-ee-uu-a-cuba-el-uso-de-la-fuerza-abrira-una-caja-de-pandora-noticia-1724897",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/224322_1943524.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_China_en_la_ONU_tras_el_ataque_de.jpg",
+      "date": "Tue, 29 Dec 2026 16:47:54 -0500",
+      "date_formatted": "Hoy • 4:47 PM",
+      "date_full": "29 de Diciembre de 2026, 4:47 PM",
+      "timestamp": 1798580874,
+      "summary": "En una reunión del Consejo de Seguridad, el representante de China ante la ONU, Fu Cong, invocó la Carta de Naciones Unidas y consideró que el ataque de Estados Unidos contra la isla supone una amenaza para la paz y la s..."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Lee_Jong-suk",
+      "title": "Lee Jong-suk, actor de 'La emperatriz divorciada', llegará por primera vez a Perú en 2027",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/celebridades/lee-jong-suk-actor-de-la-emperatriz-divorciada-llegara-por-primera-vez-a-peru-en-2027-noticia-1724890",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/521652_1943511.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Lee_Jong-suk_actor_de_La_emperatr.jpg",
+      "date": "Tue, 29 Dec 2026 16:43:12 -0500",
+      "date_formatted": "Hoy • 4:43 PM",
+      "date_full": "29 de Diciembre de 2026, 4:43 PM",
+      "timestamp": 1798580592,
+      "summary": "El protagonista del exitoso k-drama de Disney+ incluyó a Lima en su gira internacional de encuentros con fans. El recorrido también contempla otras cuatro ciudades en Latinoamérica."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Tacna_acumul",
+      "title": "Tacna acumula en diciembre lluvias equivalentes a más de dos años, según el Senamhi",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/tacna-acumula-en-diciembre-lluvias-equivalentes-a-mas-de-dos-anos-segun-el-senamhi-noticia-1724888",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/212021_1943516.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Tacna_acumula_en_diciembre_lluvias.jpg",
+      "date": "Tue, 29 Dec 2026 16:41:34 -0500",
+      "date_formatted": "Hoy • 4:41 PM",
+      "date_full": "29 de Diciembre de 2026, 4:41 PM",
+      "timestamp": 1798580494,
+      "summary": "El Senamhi señaló que las intensas lluvias han afectado las principales avenidas de la ciudad de Tacna, por lo que vecinos de diversas localidades construyeron barreras para evitar que los volúmenes de agua ingresen a su..."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Anton Stach impulsó la victoria 5-0 de Leeds United frente a Hull City con dos goles",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-hull-city-y-leeds-united-se-encuentran-en-la-fecha-18-noticia-1724672",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/1943521.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Premier_League_Anton_Stach_impulso.jpg",
+      "date": "Tue, 29 Dec 2026 16:35:01 -0500",
+      "date_formatted": "Hoy • 4:35 PM",
+      "date_full": "29 de Diciembre de 2026, 4:35 PM",
+      "timestamp": 1798580101,
+      "summary": "Hull City vs Leeds United se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_Una_tensa_se",
+      "title": "Una tensa sesión de la ONU rechaza el ataque de EE. UU. a Cuba y pide levantar el embargo",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/una-tensa-sesion-de-la-onu-rechaza-el-ataque-de-ee-uu-a-cuba-y-pide-levantar-el-embargo-noticia-1724886",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/311131_1943508.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Una_tensa_sesion_de_la_ONU_rechaza.jpg",
+      "date": "Tue, 29 Dec 2026 16:33:41 -0500",
+      "date_formatted": "Hoy • 4:33 PM",
+      "date_full": "29 de Diciembre de 2026, 4:33 PM",
+      "timestamp": 1798580021,
+      "summary": "La reunión, que se extendió más de tres horas y en la que comparecieron más de 30 países, fue convocada por vía de emergencia a petición de Cuba con el apoyo de Rusia y China, después de que EE. UU. atacara este lunes un..."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_Senamhi_reve",
+      "title": "Senamhi revela distritos con mayor acumulación de agua tras llovizna: ¿cuál tuvo el registro más alto?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/senamhi-revela-distritos-con-mayor-acumulacion-de-agua-tras-llovizna-cual-tuvo-el-registro-mas-alto-noticia-1724895",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/184018_1943523.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Senamhi_revela_distritos_con_mayor.jpg",
+      "date": "Tue, 29 Dec 2026 16:32:19 -0500",
+      "date_formatted": "Hoy • 4:32 PM",
+      "date_full": "29 de Diciembre de 2026, 4:32 PM",
+      "timestamp": 1798579939,
+      "summary": "Desde el Senamhi dieron cuenta sobre los acumulados de la precipitación registrada durante la mañana en diversos distritos. En esa línea, recomendaron a la ciudadanía a tomar precauciones al desplazarse por vías húmedas ..."
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Tottenham no pudo en casa ante Brighton and Hove y empataron 1-1",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-brighton-and-hove-quiere-aumentar-su-racha-positiva-con-otra-victoria-noticia-1724673",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/1943517.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Premier_League_Tottenham_no_pudo_e.jpg",
+      "date": "Tue, 29 Dec 2026 16:30:04 -0500",
+      "date_formatted": "Hoy • 4:30 PM",
+      "date_full": "29 de Diciembre de 2026, 4:30 PM",
+      "timestamp": 1798579804,
+      "summary": "Tottenham vs Brighton and Hove se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Perupetro_ap",
+      "title": "Perupetro aprobó cuatro contratos petroleros en 2026 y busca captar hasta cinco nuevos proyectos cada año",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/perupetro-aprobo-cuatro-contratos-petroleros-en-2026-y-busca-captar-hasta-cinco-nuevos-proyectos-cada-ano-noticia-1724893",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/263426_1943520.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Perupetro_aprobo_cuatro_contratos_p.jpg",
+      "date": "Tue, 29 Dec 2026 16:29:40 -0500",
+      "date_formatted": "Hoy • 4:29 PM",
+      "date_full": "29 de Diciembre de 2026, 4:29 PM",
+      "timestamp": 1798579780,
+      "summary": "Los nuevos acuerdos involucran lotes de explotación y exploración de hidrocarburos ubicados en el norte del país, mientras que la entidad apunta a ampliar las reservas nacionales de petróleo y gas y reducir la dependenci..."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Piura_conduc",
+      "title": "Piura: conductores varados piden ayuda tras colapso del puente Pariñas",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/rotafono/emergencias/piura-conductores-varados-piden-ayuda-tras-colapso-del-puente-parinas-noticia-1724889",
+      "image_url": "https://f.rpp-noticias.io/2026/12/29/atsapp-video-2026-12-29-at-85840-am-1943509mp4_1943510.jpg",
+      "local_image": "images/today/2026-12-29_RPP_Noticias_Piura_conductores_varados_piden_ay.jpg",
+      "date": "Tue, 29 Dec 2026 16:12:37 -0500",
+      "date_formatted": "Hoy • 4:12 PM",
+      "date_full": "29 de Diciembre de 2026, 4:12 PM",
+      "timestamp": 1798578757,
+      "summary": "Rotafono de RPP | Más de 3 kilómetros de vehículos se encuentran detenidos tras erosionar un tramo de la vía Sullana – Talara debido a las intensas lluvias en la región Piura."
     },
     {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
@@ -132,21 +282,6 @@
       "summary": "Templo Santiago Apóstol de Pomata será evaluado por la DDC Puno y el alcalde electo para definir acciones de conservación"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Por_las_nube",
-      "title": "Por las nubes: se incrementa el precio del arroz y azúcar en el Mercado de Productores de Santa Anita",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/videos/la-rotativa-del-aire/santa-anita-se-incrementa-el-precio-de-arroz-y-del-azucar-en-el-mercado-de-productores-noticia-1724882",
-      "image_url": "https://f.rpp-noticias.io/2026/12/29/6-en-vivo-presidenta-keiko-fujimori-informa-sobre-ac-1943499mp4_1943501.jpg",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Por_las_nubes_se_incrementa_el_pre.jpg",
-      "date": "Tue, 29 Dec 2026 15:35:57 -0500",
-      "date_formatted": "Hoy • 3:35 PM",
-      "date_full": "29 de Diciembre de 2026, 3:35 PM",
-      "timestamp": 1798576557,
-      "summary": "Comerciantes indicaron que los precios del arroz y del azúcar aumentaron por las lluvias en el norte del país."
-    },
-    {
       "id": "regional-2-Pachamama_Radio_Puno_Muje",
       "title": "Mujeres con discapacidad presentan cortometraje “Sueños sin barreras” para promover el respeto a sus derechos",
       "category": "regional",
@@ -177,36 +312,6 @@
       "summary": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos"
     },
     {
-      "id": "nacional-5-RPP_Noticias_Servicio_del",
-      "title": "Servicio del Metropolitano no se vio afectado por intensa lluvia, dice presidente de la ATU",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/servicio-del-metropolitano-no-se-vio-afectado-por-intensa-lluvia-dice-presidente-de-la-atu-noticia-1724874",
-      "image_url": "https://f.rpp-noticias.io/2026/12/29/26-12-29-15-07-54-9398-1943498mp4_1943500.jpg",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Servicio_del_Metropolitano_no_se_vi.jpg",
-      "date": "Tue, 29 Dec 2026 15:31:03 -0500",
-      "date_formatted": "Hoy • 3:31 PM",
-      "date_full": "29 de Diciembre de 2026, 3:31 PM",
-      "timestamp": 1798576263,
-      "summary": "Pese a que la precipitación alcanzó los cinco milímetros, David Hernández señaló que se tomaron las precauciones para evitar que la acumulación de agua perjudique la operatividad del servicio."
-    },
-    {
-      "id": "nacional-1-RPP_Noticias_Fichajes_de_",
-      "title": "Fichajes de la Liga1 2027 EN VIVO: así se mueve el mercado peruano con altas y bajas de los equipos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966",
-      "image_url": "https://f.rpp-noticias.io/2026/11/26/242024_1933345.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Fichajes_de_la_Liga1_2027_EN_VIVO.jpg",
-      "date": "Tue, 29 Dec 2026 15:30:20 -0500",
-      "date_formatted": "Hoy • 3:30 PM",
-      "date_full": "29 de Diciembre de 2026, 3:30 PM",
-      "timestamp": 1798576220,
-      "summary": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027."
-    },
-    {
       "id": "regional-3-Pachamama_Radio_Puno_Diri",
       "title": "Dirigente pega cartel con fotografías de los 13 regidores en la Municipalidad de San Román y los declara personas no gratas para Juliaca",
       "category": "regional",
@@ -220,21 +325,6 @@
       "date_full": "29 de Diciembre de 2026, 3:30 PM",
       "timestamp": 1798576209,
       "summary": "Antero Pimentel declara personas no gratas a los 13 regidores de San Román y cuestiona su fiscalización ante problemas de Juliaca"
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Sean_Diddy_C",
-      "title": "Sean 'Diddy' Combs saldrá de prisión antes de lo previsto: esta es su nueva fecha de liberación",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/sean-diddy-combs-saldra-de-prision-antes-de-lo-previsto-noticia-1724880",
-      "image_url": "https://f.rpp-noticias.io/2026/12/29/130913_1943497.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Sean_Diddy_Combs_saldra_de_prisio.jpg",
-      "date": "Tue, 29 Dec 2026 15:29:23 -0500",
-      "date_formatted": "Hoy • 3:29 PM",
-      "date_full": "29 de Diciembre de 2026, 3:29 PM",
-      "timestamp": 1798576163,
-      "summary": "La fecha de liberación del rapero ha cambiado en varias oportunidades desde que fue condenado en octubre de 2025."
     },
     {
       "id": "regional-4-Pachamama_Radio_Puno_Lluv",
@@ -327,66 +417,6 @@
       "summary": "Centro de salud Santa Catalina suspende atención regular tras inundación con aguas servidas y exige nuevos ambientes en Juliaca"
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_El_l",
-      "title": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-el-lulismo-vuelve-a-triunfar-en-brasil-c%C3%B3mo-se-explica-la-remontada",
-      "image_url": "https://s.france24.com/media/display/2af14f18-f8ae-11f1-8cc0-c96e65c7c051/w:1024/p:16x9/WEB-PORTADA-ESPECIALES-15DIC-BRASIL-LULA.png",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_El_lulismo_vuelve_a_triunfar_en_B.jpg",
-      "date": "Tue, 29 Dec 2026 19:49:50 GMT",
-      "date_formatted": "Hoy • 2:49 PM",
-      "date_full": "29 de Diciembre de 2026, 2:49 PM",
-      "timestamp": 1798573790,
-      "summary": "Luiz Inácio Lula da Silva escribió una nueva página en la historia de Brasil con una remontada electoral sin precedentes que desafió a las encuestas, al bolsonarismo y a la tendencia política regional. A sus 81 años, el ..."
-    },
-    {
-      "id": "internacional-2-France_24_en_Espanol_Juan",
-      "title": "Juan Belikow: \"A EE. UU. parece no importarle la reacción internacional\"",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261229-juan-belikow-a-ee-uu-parece-no-importarle-la-recci%C3%B3n-internacional",
-      "image_url": "https://s.france24.com/media/display/9bd43ede-03bc-11f2-9f89-c96e65c7c051/w:1024/p:16x9/ES-20261229-090646-091206-CS.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_Juan_Belikow_A_EE_UU_parece_no.jpg",
-      "date": "Tue, 29 Dec 2026 19:47:41 GMT",
-      "date_formatted": "Hoy • 2:47 PM",
-      "date_full": "29 de Diciembre de 2026, 2:47 PM",
-      "timestamp": 1798573661,
-      "summary": "Pocas horas después del ataque de Estados Unidos contra Cuba, decenas de mandatarios, entre ellos los representantes de Rusia, China y Francia, alzaron la voz para repudiar la acción militar en la isla. Incluso la ONU co..."
-    },
-    {
-      "id": "internacional-3-France_24_en_Espanol_El_i",
-      "title": "El interés histórico de Estados Unidos sobre Cuba",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba",
-      "image_url": "https://s.france24.com/media/display/86de9c38-03bf-11f2-9e94-b345180e84f4/w:1024/p:16x9/ES-20261229-110441-110852-CS.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_El_interes_historico_de_Estados_Uni.jpg",
-      "date": "Tue, 29 Dec 2026 19:47:10 GMT",
-      "date_formatted": "Hoy • 2:47 PM",
-      "date_full": "29 de Diciembre de 2026, 2:47 PM",
-      "timestamp": 1798573630,
-      "summary": "Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba, y estas características forman parte de las razones de su..."
-    },
-    {
-      "id": "internacional-4-France_24_en_Espanol_Emma",
-      "title": "Emmanuel Macron: una década en el poder y un legado difícil de definir",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-emmanuel-macron-una-d%C3%A9cada-en-el-poder-y-un-legado-dif%C3%ADcil-de-definir",
-      "image_url": "https://s.france24.com/media/display/498f22a6-03bc-11f2-aa41-dda51d11c6f2/w:1024/p:16x9/WEB-PORTADA-14DIC-10-AN%CC%83OS-MACRON-1.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_Emmanuel_Macron_una_decada_en_el_p.jpg",
-      "date": "Tue, 29 Dec 2026 19:42:09 GMT",
-      "date_formatted": "Hoy • 2:42 PM",
-      "date_full": "29 de Diciembre de 2026, 2:42 PM",
-      "timestamp": 1798573329,
-      "summary": "En 2017, Emmanuel Macron llegó al Elíseo como el presidente más joven de la Quinta República, con la promesa de superar las divisiones tradicionales y modernizar Francia. Diez años y dos mandatos después, su balance está..."
-    },
-    {
       "id": "regional-1-Diario_Los_Andes_Puno_Are",
       "title": "Arequipa: SERFOR alerta por uso de quirquinchos en rituales de Año Nuevo",
       "category": "regional",
@@ -402,34 +432,19 @@
       "summary": "El Servicio Nacional Forestal y de Fauna Silvestre (SERFOR) alertó sobre el uso ilegal de quirquinchos andinos en rituales de fin de año en Arequipa y otras regiones del país. La entidad advirtió que estos animales son u..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Coba",
-      "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-      "image_url": "https://s.france24.com/media/display/187ce0f8-03a9-11f2-b3a5-b345180e84f4/w:1024/p:16x9/img-usa-cuba-nickel-cobalt-v1.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_Cobalto_niquel_y_otros_recursos_na.jpg",
-      "date": "Tue, 29 Dec 2026 19:34:19 GMT",
-      "date_formatted": "Hoy • 2:34 PM",
-      "date_full": "29 de Diciembre de 2026, 2:34 PM",
-      "timestamp": 1798572859,
-      "summary": "Cuba cuenta con importantes reservas de minerales críticos, que son codiciados en el sector tecnológico, la fabricación de acero inoxidable y la industria aeroespacial, entre otros sectores. Si bien se trata de recursos ..."
-    },
-    {
       "id": "internacional-3-El_Pais_Internacional_La_",
       "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "El País Internacional",
       "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/XMZLHL25ONL6RD44QF4HFD7R2A.jpg?auth=bbbec0f3b110329ec911f79daa419c80b040d6acc7501c9a18e1b2c927457446",
-      "local_image": "images/today/2026-12-29_El_Pais_Internacional_La_ONU_escenifica_el_aislamiento_in.jpg",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1254058_191832_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1254058_191832_video_1800.mp4",
       "date": "Tue, 29 Dec 2026 19:20:19 GMT",
       "date_formatted": "Hoy • 2:20 PM",
       "date_full": "29 de Diciembre de 2026, 2:20 PM",
       "timestamp": 1798572019,
-      "summary": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critican que vulnera la legalidad"
+      "summary": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critica que vulnera la legalidad"
     },
     {
       "id": "regional-2-Diario_Los_Andes_Puno_Cal",
@@ -445,36 +460,6 @@
       "date_full": "29 de Diciembre de 2026, 2:08 PM",
       "timestamp": 1798571322,
       "summary": "Una mujer de 29 años, identificada como Deyanira Fabiola Benítez Flores, fue hallada sin vida dentro de una vivienda ubicada en la urbanización Ciudad del Pescador, en el distrito de Bellavista, provincia constitucional ..."
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_Las_",
-      "title": "Las reacciones al ataque de Estados Unidos contra Cuba se multiplican por todo el mundo",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261229-las-reacciones-al-ataque-de-estados-unidos-contra-cuba-se-multiplican-por-todo-el-mundo",
-      "image_url": "https://s.france24.com/media/display/cfba1d66-03b9-11f2-85f9-dda51d11c6f2/w:1024/p:16x9/capture-e0faf3d8.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_Las_reacciones_al_ataque_de_Estados.jpg",
-      "date": "Tue, 29 Dec 2026 19:02:03 GMT",
-      "date_formatted": "Hoy • 2:02 PM",
-      "date_full": "29 de Diciembre de 2026, 2:02 PM",
-      "timestamp": 1798570923,
-      "summary": "En grandes ciudades de Estados Unidos y Europa decenas de personas se reúnen en las calles para denunciar el ataque de la Administración de Donald Trump contra Cuba. El mandatario estadounidense declaró el lunes en una r..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Trum",
-      "title": "Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261229-trump-asegura-que-el-ej%C3%A9rcito-estadounidense-atac%C3%B3-cuba-para-destruir-drones",
-      "image_url": "https://s.france24.com/media/display/6be89e7a-03b9-11f2-9dc0-c96e65c7c051/w:1024/p:16x9/capture-4a6fce17.jpg",
-      "local_image": "images/today/2026-12-29_France_24_en_Espanol_Trump_asegura_que_el_Ejercito_estad.jpg",
-      "date": "Tue, 29 Dec 2026 18:57:47 GMT",
-      "date_formatted": "Hoy • 1:57 PM",
-      "date_full": "29 de Diciembre de 2026, 1:57 PM",
-      "timestamp": 1798570667,
-      "summary": "Donald Trump justificó el ataque de este lunes 28 de diciembre contra La Habana señalando la historia de Cuba como base de actividades de espionaje de adversarios estadounidenses y alegando que la isla había estado desar..."
     },
     {
       "id": "regional-3-Diario_Los_Andes_Puno_Ped",
@@ -537,7 +522,7 @@
       "summary": "La Fiscalía de Prevención del Delito intervino esta mañana la sede del Gobierno Regional de Puno para recabar documentación relacionada con denuncias"
     },
     {
-      "id": "internacional-4-BBC_Mundo_3_de_los_moment",
+      "id": "internacional-6-BBC_Mundo_3_de_los_moment",
       "title": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
       "category": "internacional",
       "category_label": "Internacional",
@@ -552,7 +537,7 @@
       "summary": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo."
     },
     {
-      "id": "internacional-2-BBC_Mundo_Las_imagenes_sa",
+      "id": "internacional-4-BBC_Mundo_Las_imagenes_sa",
       "title": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
       "category": "internacional",
       "category_label": "Internacional",
@@ -610,21 +595,6 @@
       "date_full": "29 de Diciembre de 2026, 10:59 AM",
       "timestamp": 1798559995,
       "summary": "En declaraciones a la CNN y otros medios, la activista pide a sus familiares en la isla que acepten negociar"
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_Viceministro",
-      "title": "Viceministro de Electricidad afirma que sobrecosto que pagarán hogares \"será insignificante\"",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/viceministro-de-electricidad-afirma-que-sobrecosto-que-pagaran-hogares-sera-insignificante-noticia-1724824",
-      "image_url": "https://f.rpp-noticias.io/2026/12/29/342134_1943407.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Viceministro_de_Electricidad_afirma.jpg",
-      "date": "Tue, 29 Dec 2026 10:45:41 -0500",
-      "date_formatted": "Hoy • 10:45 AM",
-      "date_full": "29 de Diciembre de 2026, 10:45 AM",
-      "timestamp": 1798559141,
-      "summary": "El funcionario del Ministerio de Energía y Minas, Osterman Bravo, sostuvo que el eventual alquiler de generadores eléctricos como medida temporal para aliviar la sobrecarga de las redes de distribución tendrá un \"costo d..."
     },
     {
       "id": "regional-5-Diario_Sin_Fronteras_Puno",
@@ -717,21 +687,6 @@
       "summary": "Dos jóvenes de 18 años fueron detenidos por la Policía Nacional del Perú tras ser sindicados de estar involucrados en un presunto delito contra la libertad sexual en agravio de una adolescente de 17 años, en el distrito ..."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Fenomeno_El_",
-      "title": "Fenómeno El Niño EN VIVO: evento meteorológico golpea distintas regiones del Perú",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/fenomeno-el-nino-en-vivo-evento-meteorologico-golpea-distintas-regiones-del-peru-live-3779",
-      "image_url": "https://f.rpp-noticias.io/2026/12/29/quebrada_1943379.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Fenomeno_El_Nino_EN_VIVO_evento_me.jpg",
-      "date": "Tue, 29 Dec 2026 08:53:17 -0500",
-      "date_formatted": "Hoy • 8:53 AM",
-      "date_full": "29 de Diciembre de 2026, 8:53 AM",
-      "timestamp": 1798552397,
-      "summary": "Equipos de RPP desplegados a nivel nacional reportan los estragos causados por el Fenómeno El Niño, evento meteorológico que se prolongará hasta mediados del 2027, según el ENFEN."
-    },
-    {
       "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Senamhi emite alerta roja por lluvias de fuerte a extrema intensidad en la costa de Arequipa",
       "category": "regional",
@@ -762,7 +717,7 @@
       "summary": "Un huaico ingresó al sector Las Mellizas, en el distrito de Mollendo, provincia de Islay, tras las intensas lluvias registradas en la"
     },
     {
-      "id": "internacional-3-BBC_Mundo_Por_que_a_Trump",
+      "id": "internacional-1-BBC_Mundo_Por_que_a_Trump",
       "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
       "category": "internacional",
       "category_label": "Internacional",
@@ -777,22 +732,7 @@
       "summary": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórm..."
     },
     {
-      "id": "nacional-7-RPP_Noticias_Susana_Baca_",
-      "title": "“Susana Baca me enseñó a vivir de nuevo”: Sofía Kourtesis habla de su proceso creativo, su tercera participación en Glastonbury y su nuevo álbum antes de su show en Lima",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/musica/nacional/sofia-kourtesis-habla-de-su-proceso-creativo-su-tercera-participacion-en-glastonbury-y-su-nuevo-album-antes-de-su-show-en-lima-noticia-1724762",
-      "image_url": "https://f.rpp-noticias.io/2026/12/28/135513_1943303.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Susana_Baca_me_enseno_a_vivir_de_n.jpg",
-      "date": "Tue, 29 Dec 2026 07:56:59 -0500",
-      "date_formatted": "Hoy • 7:56 AM",
-      "date_full": "29 de Diciembre de 2026, 7:56 AM",
-      "timestamp": 1798549019,
-      "summary": "La DJ y productora peruana alista Testamento, su nuevo álbum de estudio, en el que explora renovados ritmos musicales. Hablamos con ella sobre sus próximos proyectos y sus conciertos en Lima."
-    },
-    {
-      "id": "internacional-6-BBC_Mundo_Analisis_BBC_Tr",
+      "id": "internacional-7-BBC_Mundo_Analisis_BBC_Tr",
       "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
       "category": "internacional",
       "category_label": "Internacional",
@@ -807,22 +747,7 @@
       "summary": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara."
     },
     {
-      "id": "nacional-8-RPP_Noticias_Precio_del_d",
-      "title": "Precio del dólar Perú y tipo de cambio hoy 29 de diciembre del 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-29-de-diciembre-del-2026-noticia-1724786",
-      "image_url": "https://f.rpp-noticias.io/2025/08/25/472947_1784711.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
-      "date": "Tue, 29 Dec 2026 06:05:39 -0500",
-      "date_formatted": "Hoy • 6:05 AM",
-      "date_full": "29 de Diciembre de 2026, 6:05 AM",
-      "timestamp": 1798542339,
-      "summary": "En Perú, el tipo de cambio para hoy martes 29 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
-    },
-    {
-      "id": "internacional-1-BBC_Mundo_3_posibles_resp",
+      "id": "internacional-3-BBC_Mundo_3_posibles_resp",
       "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
       "category": "internacional",
       "category_label": "Internacional",
@@ -835,21 +760,6 @@
       "date_full": "29 de Diciembre de 2026, 5:57 AM",
       "timestamp": 1798541838,
       "summary": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington."
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_SENAMHI_Pron",
-      "title": "SENAMHI: Pronóstico del clima hoy martes 29 de diciembre 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-29-de-diciembre-2026-noticia-1724777",
-      "image_url": "https://f.rpp-noticias.io/2025/12/03/093109_1818084.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-29_RPP_Noticias_SENAMHI_Pronostico_del_clima_hoy_m.jpg",
-      "date": "Tue, 29 Dec 2026 04:00:45 -0500",
-      "date_formatted": "Hoy • 4:00 AM",
-      "date_full": "29 de Diciembre de 2026, 4:00 AM",
-      "timestamp": 1798534845,
-      "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
       "id": "internacional-6-El_Pais_Internacional_El_",
@@ -897,7 +807,7 @@
       "summary": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla."
     },
     {
-      "id": "internacional-7-BBC_Mundo_Por_que_es_tan_",
+      "id": "internacional-8-BBC_Mundo_Por_que_es_tan_",
       "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
       "category": "internacional",
       "category_label": "Internacional",
@@ -910,21 +820,6 @@
       "date_full": "28 de Diciembre de 2026, 1:14 PM",
       "timestamp": 1798481661,
       "summary": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas."
-    },
-    {
-      "id": "internacional-8-BBC_Mundo_Como_responden_",
-      "title": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra  Cuba",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/503d/live/bbe3eef0-02da-11f2-93fb-ad5532332e86.jpg",
-      "local_image": "images/today/2026-12-29_BBC_Mundo_Como_responden_America_Latina_y_el.jpg",
-      "date": "Mon, 28 Dec 2026 13:52:53 GMT",
-      "date_formatted": "28 Dic • 8:52 AM",
-      "date_full": "28 de Diciembre de 2026, 8:52 AM",
-      "timestamp": 1798465973,
-      "summary": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
     }
   ]
 }
