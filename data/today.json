@@ -1,13 +1,13 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-30",
-  "updated_at": "30 de Diciembre de 2026 a las 3:23 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-30T15:23:21.864591-05:00",
+  "updated_at": "30 de Diciembre de 2026 a las 4:42 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-30T16:42:49.208761-05:00",
   "stats": {
-    "total": 58,
+    "total": 60,
     "portadas": 4,
     "regional": 24,
-    "nacional": 8,
+    "nacional": 10,
     "internacional": 22
   },
   "media": [
@@ -23,7 +23,7 @@
       "date": "2026-12-30",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 30 de Diciembre de 2026",
-      "timestamp": 1798662201,
+      "timestamp": 1798666969,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 30 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-30",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 30 de Diciembre de 2026",
-      "timestamp": 1798662201,
+      "timestamp": 1798666969,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 30 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-30",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 30 de Diciembre de 2026",
-      "timestamp": 1798662201,
+      "timestamp": 1798666969,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 30 de Diciembre de 2026."
     },
     {
@@ -68,23 +68,308 @@
       "date": "2026-12-30",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 30 de Diciembre de 2026",
-      "timestamp": 1798662201,
+      "timestamp": 1798666969,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 30 de Diciembre de 2026."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Un_ano_mas_p",
-      "title": "Un año más para el ídolo ‘Dominó’: Bernardo Cuesta renovó contrato con Melgar para 2027",
+      "id": "nacional-3-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Brentford logró una destacada actuación al conseguir una victoria por 3 a 1 ante Coventry City",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/bernardo-cuesta-renovo-con-melgar-el-goleador-historico-seguira-en-el-club-durante-toda-la-temporada-2027-noticia-1725035",
-      "image_url": "https://f.rpp-noticias.io/2026/12/30/244824_1943831.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Un_ano_mas_para_el_idolo_Domino.jpg",
-      "date": "Wed, 30 Dec 2026 15:18:22 -0500",
-      "date_formatted": "Hoy • 3:18 PM",
-      "date_full": "30 de Diciembre de 2026, 3:18 PM",
-      "timestamp": 1798661902,
-      "summary": "El delantero argentino nacionalizado peruano continuará defendiendo la camiseta rojinegra y buscará ampliar su legado como máximo artillero en la historia del club arequipeño."
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-por-la-fecha-18-se-enfrentaran-coventry-city-y-brentford-noticia-1724817",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/1943855.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Premier_League_Brentford_logro_una.jpg",
+      "date": "Wed, 30 Dec 2026 16:35:02 -0500",
+      "date_formatted": "Hoy • 4:35 PM",
+      "date_full": "30 de Diciembre de 2026, 4:35 PM",
+      "timestamp": 1798666502,
+      "summary": "Coventry City vs Brentford se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Con doblete de Harvey Barnes, Newcastle United sacó el empate ante Nottingham Forest",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-nottingham-forest-se-enfrentara-a-newcastle-united-por-la-fecha-18-noticia-1724819",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/1943854.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Premier_League_Con_doblete_de_Harv.jpg",
+      "date": "Wed, 30 Dec 2026 16:35:01 -0500",
+      "date_formatted": "Hoy • 4:35 PM",
+      "date_full": "30 de Diciembre de 2026, 4:35 PM",
+      "timestamp": 1798666501,
+      "summary": "Newcastle United vs Nottingham Forest se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_Manchester_U",
+      "title": "Manchester United toma aire: venció 2-0 al Sunderland y da un paso hacia la salvación en la Premier League",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-sunderland-en-vivo-a-que-hora-juegan-y-donde-ver-tv-espn-disney-en-directo-fecha-18-premier-league-2026-partidos-de-hoy-noticia-1724967",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/322532_1943850.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Manchester_United_toma_aire_vencio.jpg",
+      "date": "Wed, 30 Dec 2026 16:30:06 -0500",
+      "date_formatted": "Hoy • 4:30 PM",
+      "date_full": "30 de Diciembre de 2026, 4:30 PM",
+      "timestamp": 1798666206,
+      "summary": "Manchester United supo defender su localía ante el Sunderland en Old Trafford y obtuvo una victoria clave para comenzar a alejarse de la pelea por el descenso."
+    },
+    {
+      "id": "nacional-6-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Derrota de Sunderland por 2-0 ante Manchester United",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-manchester-united-se-enfrentara-ante-sunderland-por-la-fecha-18-noticia-1724816",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/1943853.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Premier_League_Derrota_de_Sunderla.jpg",
+      "date": "Wed, 30 Dec 2026 16:30:04 -0500",
+      "date_formatted": "Hoy • 4:30 PM",
+      "date_full": "30 de Diciembre de 2026, 4:30 PM",
+      "timestamp": 1798666204,
+      "summary": "Manchester United vs Sunderland se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Premier_Leag",
+      "title": "Premier League: Arsenal le dio vuelta el partido a Fulham con un 2-1",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-quiere-mantenerse-en-la-punta-del-campeonato-noticia-1724818",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/1943852.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Premier_League_Arsenal_le_dio_vuel.jpg",
+      "date": "Wed, 30 Dec 2026 16:30:03 -0500",
+      "date_formatted": "Hoy • 4:30 PM",
+      "date_full": "30 de Diciembre de 2026, 4:30 PM",
+      "timestamp": 1798666203,
+      "summary": "Fulham vs Arsenal se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Arequipa_Aut",
+      "title": "Arequipa: Autoridades piden a ciudadanos evitar viajes a las playas por Año Nuevo ante lluvias y riesgos sanitarios",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/arequipa/arequipa-gore-exhorta-a-ciudadanos-evitar-viajes-a-las-playas-por-ano-nuevo-ante-lluvias-y-riesgos-sanitarios-noticia-1725045",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/251725_1943848.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Arequipa_Autoridades_piden_a_ciuda.jpg",
+      "date": "Wed, 30 Dec 2026 16:26:19 -0500",
+      "date_formatted": "Hoy • 4:26 PM",
+      "date_full": "30 de Diciembre de 2026, 4:26 PM",
+      "timestamp": 1798665979,
+      "summary": "Debido a las constantes lluvias y huaicos en la región Arequipa se recomienda buscar otras alternativas para pasar las fiestas de forma segura."
+    },
+    {
+      "id": "regional-1-Pachamama_Radio_Puno_Denu",
+      "title": "Denuncia ciudadana: 5 tractores municipales estarían abandonados y fuera de servicio en Huancané",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/denuncia-ciudadana-5-tractores-municipales-estarian-abandonados-y-fuera-de-servicio-en-huancane/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/5-tractores-municipales-estarian-abandonados-DF.avif",
+      "local_image": "images/today/2026-12-30_Pachamama_Radio_Puno_Denuncia_ciudadana_5_tractores_mun.jpg",
+      "date": "2026-12-30T16:24:33",
+      "date_formatted": "Hoy • 4:24 PM",
+      "date_full": "30 de Diciembre de 2026, 4:24 PM",
+      "timestamp": 1798665873,
+      "summary": "Tractores abandonados en Rosaspata preocupan a pobladores, cinco unidades estarían inoperativas y esperan verificar los bienes municipales"
+    },
+    {
+      "id": "nacional-9-RPP_Noticias_La_bola_negr",
+      "title": "'La bola negra' se convierte en la segunda película española más taquillera de la historia",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/cine/internacional/la-bola-negra-se-convierte-en-la-segunda-pelicula-espanola-mas-taquillera-de-la-historia-noticia-1725047",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/121612_1943847.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_La_bola_negra_se_convierte_en_la.jpg",
+      "date": "Wed, 30 Dec 2026 16:23:08 -0500",
+      "date_formatted": "Hoy • 4:23 PM",
+      "date_full": "30 de Diciembre de 2026, 4:23 PM",
+      "timestamp": 1798665788,
+      "summary": "La película dirigida por Javier Calvo y Javier Ambrossi ha recaudado más de 42,4 millones de euros en España y superó a Lo imposible, de J. A. Bayona. Solo está por detrás de Ocho apellidos vascos."
+    },
+    {
+      "id": "nacional-10-RPP_Noticias_Yuya_y_Siddh",
+      "title": "Yuya y Siddhartha se casaron: la influencer compartió las primeras fotos de su boda en la playa",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/celebridades/yuya-y-siddhartha-se-casaron-la-influencer-compartio-las-primeras-fotos-de-su-boda-en-la-playa-noticia-1725044",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/145114_1943841.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Yuya_y_Siddhartha_se_casaron_la_in.jpg",
+      "date": "Wed, 30 Dec 2026 16:19:06 -0500",
+      "date_formatted": "Hoy • 4:19 PM",
+      "date_full": "30 de Diciembre de 2026, 4:19 PM",
+      "timestamp": 1798665546,
+      "summary": "La creadora de contenido mexicana publicó imágenes y videos de su matrimonio con el cantante, con quien tiene un hijo llamado Mar. La pareja mostró algunos momentos de la celebración, aunque no reveló la fecha exacta ni ..."
+    },
+    {
+      "id": "regional-1-Diario_Los_Andes_Puno_La_",
+      "title": "La Oroya: 1.387 demandantes recibirán US$ 150 millones tras casi 20 años de litigio contra Doe Run",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/la-oroya-1-387-demandantes-recibiran-us-150-millones-tras-casi-20-anos-de-litigio-contra-doe-run/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-30T161543.173.jpg",
+      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_La_Oroya_1_387_demandantes_recibir.jpg",
+      "date": "2026-12-30T16:16:42",
+      "date_formatted": "Hoy • 4:16 PM",
+      "date_full": "30 de Diciembre de 2026, 4:16 PM",
+      "timestamp": 1798665402,
+      "summary": "Un tribunal federal de Estados Unidos autorizó la distribución de US$ 150 millones entre 1.387 demandantes de La Oroya, región Junín, quienes denunciaron afectaciones a su salud por la exposición a plomo y otros metales ..."
+    },
+    {
+      "id": "regional-2-Diario_Los_Andes_Puno_Gob",
+      "title": "Gobierno evalúa declarar emergencia nivel 5 por lluvias y huaicos asociados al Fenómeno El Niño",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/gobierno-evalua-declarar-emergencia-nivel-5-por-lluvias-y-huaicos-asociados-al-fenomeno-el-nino/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-30T160849.396.jpg",
+      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_Gobierno_evalua_declarar_emergencia.jpg",
+      "date": "2026-12-30T16:10:16",
+      "date_formatted": "Hoy • 4:10 PM",
+      "date_full": "30 de Diciembre de 2026, 4:10 PM",
+      "timestamp": 1798665016,
+      "summary": "El Gobierno evalúa declarar el nivel de emergencia 5 ante los impactos del Fenómeno El Niño y las intensas lluvias que afectan diferentes regiones del país. El ministro de Transportes y Comunicaciones, Angello Tangherlin..."
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Irak",
+      "title": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
+      "image_url": "https://s.france24.com/media/display/9fcade3a-0493-11f2-8e77-c96e65c7c051/w:1024/p:16x9/ES-20261230-151256-151448-CS.jpg",
+      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Irak_20_anos_despues_de_la_ejecuci.jpg",
+      "date": "Wed, 30 Dec 2026 21:07:04 GMT",
+      "date_formatted": "Hoy • 4:07 PM",
+      "date_full": "30 de Diciembre de 2026, 4:07 PM",
+      "timestamp": 1798664824,
+      "summary": "A 20 años de la ejecución de Saddam Hussein, Irak sigue enfrentando importantes desafíos políticos, económicos y sociales. Pese a los avances democráticos tras la caída de su régimen en 2003, la corrupción, el desempleo ..."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Isra",
+      "title": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
+      "image_url": "https://s.france24.com/media/display/7a2fc664-0492-11f2-a0d8-59ec80bf33d0/w:1024/p:16x9/ES-20261230-131243-131436-CS.jpg",
+      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Israel_debate_nuevos_asentamientos.jpg",
+      "date": "Wed, 30 Dec 2026 21:04:07 GMT",
+      "date_formatted": "Hoy • 4:04 PM",
+      "date_full": "30 de Diciembre de 2026, 4:04 PM",
+      "timestamp": 1798664647,
+      "summary": "El nuevo Gobierno de Israel evalúa planes para construir 427 viviendas en asentamientos de Cisjordania, una iniciativa presentada durante la administración de Benjamin Netanyahu. Mientras comunidades palestinas denuncian..."
+    },
+    {
+      "id": "internacional-3-France_24_en_Espanol_Rusi",
+      "title": "Rusia y Ucrania esperan con incertidumbre la tregua de Año Nuevo",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261230-rusia-y-ucrania-esperan-el-alto-el-fuego-de-a%C3%B1o-nuevo-entre-la-esperanza-y-el-escepticismo",
+      "image_url": "https://s.france24.com/media/display/9e2038d4-0491-11f2-8def-595a5dbdf734/w:1024/p:16x9/ES-20261230-130955-131129-CS.jpg",
+      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Rusia_y_Ucrania_esperan_con_incerti.jpg",
+      "date": "Wed, 30 Dec 2026 21:01:58 GMT",
+      "date_formatted": "Hoy • 4:01 PM",
+      "date_full": "30 de Diciembre de 2026, 4:01 PM",
+      "timestamp": 1798664518,
+      "summary": "Rusia y Ucrania se preparan para recibir el 2027 con una tregua de 48 horas por Año Nuevo, tras casi cinco años de guerra. Mientras los habitantes de San Petersburgo expresan su cansancio por el conflicto, en Kiev persis..."
+    },
+    {
+      "id": "internacional-4-France_24_en_Espanol_Cuba",
+      "title": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
+      "image_url": "https://s.france24.com/media/display/4b9855e8-0490-11f2-9ec1-595a5dbdf734/w:1024/p:16x9/ES-20261230-130512-130729-CS.jpg",
+      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Cuba_frente_a_Trump_el_poder_de_lo.jpg",
+      "date": "Wed, 30 Dec 2026 20:59:22 GMT",
+      "date_formatted": "Hoy • 3:59 PM",
+      "date_full": "30 de Diciembre de 2026, 3:59 PM",
+      "timestamp": 1798664362,
+      "summary": "La tensión entre Estados Unidos y Cuba aumenta tras el bombardeo estadounidense contra la isla. Mientras Donald Trump advierte que su paciencia se agota, el Gobierno cubano descarta una rendición o transición política. E..."
+    },
+    {
+      "id": "internacional-6-BBC_Mundo_El_agua_llenaba",
+      "title": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/bf3f/live/db36beb0-048b-11f2-b462-6bbda1ac84cb.jpg",
+      "local_image": "images/today/2026-12-30_BBC_Mundo_El_agua_llenaba_las_casas_hasta_el.jpg",
+      "date": "Wed, 30 Dec 2026 20:53:34 GMT",
+      "date_formatted": "Hoy • 3:53 PM",
+      "date_full": "30 de Diciembre de 2026, 3:53 PM",
+      "timestamp": 1798664014,
+      "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos."
+    },
+    {
+      "id": "internacional-5-BBC_Mundo_Muere_a_los_25_",
+      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo de 11 meses y su esposa",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f59c/live/e63ca270-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+      "local_image": "images/today/2026-12-30_BBC_Mundo_Muere_a_los_25_anos_Diogenes_arque.jpg",
+      "date": "Wed, 30 Dec 2026 20:47:13 GMT",
+      "date_formatted": "Hoy • 3:47 PM",
+      "date_full": "30 de Diciembre de 2026, 3:47 PM",
+      "timestamp": 1798663633,
+      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Precio_mayor",
+      "title": "Precio mayorista del limón se triplica en solo un día y en mercados minoristas de Lima alcanza los S/8,40, ¿qué pasó?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/economia/economia/precio-mayorista-del-limon-se-triplica-en-solo-un-dia-y-en-mercados-minoristas-alcanza-los-s-840-que-paso-noticia-1725046",
+      "image_url": "https://f.rpp-noticias.io/2026/12/30/492649_1943851.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-30_RPP_Noticias_Precio_mayorista_del_limon_se_tripl.jpg",
+      "date": "Wed, 30 Dec 2026 15:45:01 -0500",
+      "date_formatted": "Hoy • 3:45 PM",
+      "date_full": "30 de Diciembre de 2026, 3:45 PM",
+      "timestamp": 1798663501,
+      "summary": "Entre el martes 29 y miércoles 30 de diciembre, el precio del limón en los mercados mayoristas pasó de S/1,90 a S/5,50 en promedio, un alza de 182% en apenas 24 horas. Y en los mercados minoristas subió de S/5,20 el kilo..."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Palmera cae sobre auto de un policía y agente se salva de milagro en el Rímac",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/30/palmera-cae-sobre-auto-de-un-policia-y-agente-se-salva-de-milagro-en-el-rimac/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/orig-1798653375658.jpg",
+      "local_image": "images/today/2026-12-30_Diario_Sin_Fronteras_Puno_Palmera_cae_sobre_auto_de_un_polic.jpg",
+      "date": "2026-12-30T15:42:51",
+      "date_formatted": "Hoy • 3:42 PM",
+      "date_full": "30 de Diciembre de 2026, 3:42 PM",
+      "timestamp": 1798663371,
+      "summary": "Una vieja palmera se desplomó y cayó sobre el vehículo de un policía en la calle San Germán, en las inmediaciones del"
+    },
+    {
+      "id": "regional-3-Diario_Los_Andes_Puno_Bra",
+      "title": "Brasil: arquero del Santos muere en accidente de lancha junto a su hijo y su madre",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Los Andes (Puno)",
+      "url": "https://losandes.com.pe/brasil-arquero-del-santos-muere-en-accidente-de-lancha-junto-a-su-hijo-y-su-madre/",
+      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-30T153548.929.jpg",
+      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_Brasil_arquero_del_Santos_muere_en.jpg",
+      "date": "2026-12-30T15:37:35",
+      "date_formatted": "Hoy • 3:37 PM",
+      "date_full": "30 de Diciembre de 2026, 3:37 PM",
+      "timestamp": 1798663055,
+      "summary": "El fútbol brasileño está de luto tras la muerte de Diógenes Vinicius da Silva, arquero del Santos FC, quien falleció en un accidente marítimo en Armação dos Búzios, en el estado de Río de Janeiro. Los bomberos localizaro..."
     },
     {
       "id": "internacional-8-BBC_Mundo_Un_ejecutivo_de",
@@ -102,37 +387,7 @@
       "summary": "La empresa Kering señaló en los medios de comunicación que los comentarios de De Meo \"no reflejan el fondo ni el espíritu del debate\"."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Confirman_do",
-      "title": "Confirman dónde descansarán los restos de Clint Eastwood tras su fallecimiento",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/clint-eastwood-revelan-donde-permaneceran-sus-cenizas-tras-su-muerte-noticia-1725033",
-      "image_url": "https://f.rpp-noticias.io/2026/12/30/100310_1943835.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Confirman_donde_descansaran_los_res.jpg",
-      "date": "Wed, 30 Dec 2026 15:05:03 -0500",
-      "date_formatted": "Hoy • 3:05 PM",
-      "date_full": "30 de Diciembre de 2026, 3:05 PM",
-      "timestamp": 1798661103,
-      "summary": "El protagonista de Dirty Harry murió a los 96 años y su familia informó que su funeral se haría en privado."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Volodimir_Ze",
-      "title": "Volodímir Zelenski aseguró que Rusia lanzó misiles norcoreanos contra Ucrania este miércoles",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/actualidad/volodimir-zelenski-aseguro-que-rusia-lanzo-misiles-norcoreanos-contra-ucrania-este-miercoles-noticia-1725009",
-      "image_url": "https://f.rpp-noticias.io/2026/12/30/005100_1943832.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Volodimir_Zelenski_aseguro_que_Rusi.jpg",
-      "date": "Wed, 30 Dec 2026 14:55:00 -0500",
-      "date_formatted": "Hoy • 2:55 PM",
-      "date_full": "30 de Diciembre de 2026, 2:55 PM",
-      "timestamp": 1798660500,
-      "summary": "El presidente de Ucrania dijo que su país logró derribar 42 de los 44 misiles de crucero lanzados por Rusia, así como varios misiles balísticos."
-    },
-    {
-      "id": "regional-1-Pachamama_Radio_Puno_Lluv",
+      "id": "regional-2-Pachamama_Radio_Puno_Lluv",
       "title": "Lluvias continuarán hasta el 3 de enero en Puno y advierten riesgos de huaicos en Carabaya y Sandia",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -147,7 +402,7 @@
       "summary": "Lluvias en Puno tendrán entre 90 % y 95 % de probabilidad hasta el 3 de enero, advierte Senamhi para la población regional"
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Una_",
+      "id": "internacional-5-France_24_en_Espanol_Una_",
       "title": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
       "category": "internacional",
       "category_label": "Internacional",
@@ -162,22 +417,7 @@
       "summary": "Luego de dos términos al frente de Naciones Unidas, el secretario general António Guterres deja su cargo este jueves con un legado mixto. El dirigente portugués ha sido un firme defensor del multilateralismo en un escena..."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Periodista_d",
-      "title": "Periodista de RPP quedó atrapado tras huaico que bloqueó la Panamericana Sur en Arequipa: este es su testimonio",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/videos/la-rotativa-del-aire/periodista-de-rpp-quedo-atrapado-tras-huaico-que-bloqueo-la-panamericana-sur-en-arequipa-este-es-su-testimonio-noticia-1725039",
-      "image_url": "https://f.rpp-noticias.io/2026/12/30/26-12-30-14-48-19-13497-1943833mp4_1943834.jpg",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Periodista_de_RPP_quedo_atrapado_tr.jpg",
-      "date": "Wed, 30 Dec 2026 14:45:54 -0500",
-      "date_formatted": "Hoy • 2:45 PM",
-      "date_full": "30 de Diciembre de 2026, 2:45 PM",
-      "timestamp": 1798659954,
-      "summary": "Nuestro compañero Edwin Herrera quedó atrapado en una ladera durante varias horas cuando intentaba llegar a Chala, en la provincia de Caravelí, debido a la interrupción del tránsito."
-    },
-    {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Gobierno fija en S/ 5,700 el valor de la UIT para el 2027",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -192,7 +432,7 @@
       "summary": "El Gobierno estableció en S/ 5,700 el nuevo valor de la Unidad Impositiva Tributaria (UIT) que regirá durante el 2027. El monto"
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_El_S",
+      "id": "internacional-6-France_24_en_Espanol_El_S",
       "title": "El Supremo de Brasil decide mantener la pena de 27 años por golpismo para Bolsonaro",
       "category": "internacional",
       "category_label": "Internacional",
@@ -207,7 +447,7 @@
       "summary": "El magistrado Alexandre de Moraes concluyó que el expresidente no cumple los requisitos para beneficiarse de una nueva legislación aprobada por el Congreso, que tiene potencial para rebajar el tiempo en prisión para los ..."
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Arequipa: adulto mayor ingresa inconsciente al hospital y le encuentran S/ 7 mil y un revólver",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -222,7 +462,7 @@
       "summary": "Un adulto mayor de 85 años ingresó inconsciente al hospital regional Honorio Delgado Espinoza, en Arequipa, luego de ser encontrado en aparente"
     },
     {
-      "id": "regional-2-Pachamama_Radio_Puno_Cons",
+      "id": "regional-3-Pachamama_Radio_Puno_Cons",
       "title": "Consejo Regional de Ayacucho sobre el PIA 2027: “No podemos ser cómplices de una acción irresponsable”",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -237,7 +477,7 @@
       "summary": "El consejero regional Cristian Palomino cuestionó la reducción de recursos destinados a inversiones en el Presupuesto Institucional de Apertura (PIA) 2027 y sostuvo que el Consejo Regional no debería respaldar…"
     },
     {
-      "id": "regional-3-Pachamama_Radio_Puno_Huan",
+      "id": "regional-4-Pachamama_Radio_Puno_Huan",
       "title": "Huancayo: Plan apuesta por buses a gas natural y luego pasar a unidades eléctricas para el transporte público",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -252,7 +492,7 @@
       "summary": "El Plan de Movilidad Urbana Sostenible de Huancayo al 2045 propone reemplazar progresivamente el actual caótico modelo de transporte público por un sistema integrado con dos rutas troncales y catorce…"
     },
     {
-      "id": "regional-4-Pachamama_Radio_Puno_La_L",
+      "id": "regional-5-Pachamama_Radio_Puno_La_L",
       "title": "La Libertad: Alcalde de Trujillo responsabiliza a vecinos que no pagan arbitrios por crisis del recojo de basura",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -267,7 +507,7 @@
       "summary": "La crisis de limpieza pública vuelve a poner en evidencia los problemas de la gestión municipal de Trujillo. Esta vez, el alcalde Mario Reyna atribuyó el retraso en el recojo…"
     },
     {
-      "id": "regional-5-Pachamama_Radio_Puno_Ano_",
+      "id": "regional-6-Pachamama_Radio_Puno_Ano_",
       "title": "Año Nuevo en Arequipa: Geresa recomienda no viajar a playas, conoce los riesgos, precios y recomendaciones",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -282,7 +522,7 @@
       "summary": "A pocas horas de recibir el 2027, las autoridades sanitarias de Arequipa han encendido las alarmas frente a una posible tragedia en el litoral. Aunque los comerciantes de los balnearios…"
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Delincuentes armados roban S/100 mil a cooperativa en Coata",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -297,52 +537,7 @@
       "summary": "Un grupo de delincuentes armados asaltó un vehículo que trasladaba dinero de la cooperativa Caja Los Andes y se apoderó de aproximadamente"
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Peru",
-      "title": "Perú: habitantes de los Andes demandan a un gigante eléctrico por el deshielo de los glaciares",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261230-per%C3%BA-habitantes-de-los-andes-demandan-a-un-gigante-el%C3%A9ctrico-por-el-deshielo-de-los-glaciares",
-      "image_url": "https://s.france24.com/media/display/3bffeb76-03a7-11f2-a8d7-b345180e84f4/w:1024/p:16x9/Andes.jpg",
-      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Peru_habitantes_de_los_Andes_deman.jpg",
-      "date": "Wed, 30 Dec 2026 18:08:08 GMT",
-      "date_formatted": "Hoy • 1:08 PM",
-      "date_full": "30 de Diciembre de 2026, 1:08 PM",
-      "timestamp": 1798654088,
-      "summary": "En los Andes, la ciudad peruana de Huaraz está amenazada por el desbordamiento del lago glaciar Palcacocha. Según sus habitantes, el productor alemán de electricidad RWE sería responsable de esta situación, porque sus em..."
-    },
-    {
-      "id": "internacional-4-France_24_en_Espanol_Boli",
-      "title": "Bolivia: una comunidad indígena intoxicada por el mercurio de las minas de oro",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261230-bolivia-una-comunidad-ind%C3%ADgena-intoxicada-por-el-mercurio-de-las-minas-de-oro",
-      "image_url": "https://s.france24.com/media/display/0501d80c-046d-11f2-9f0d-c96e65c7c051/w:1024/p:16x9/Bolivia-pescado.jpg",
-      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Bolivia_una_comunidad_indigena_int.jpg",
-      "date": "Wed, 30 Dec 2026 18:04:54 GMT",
-      "date_formatted": "Hoy • 1:04 PM",
-      "date_full": "30 de Diciembre de 2026, 1:04 PM",
-      "timestamp": 1798653894,
-      "summary": "Como muchos habitantes de la comunidad de Eyiyoquibo, en el norte de Bolivia, este hombre ha pescado durante años en el río Beni, en el corazón de la Amazonía boliviana. Hoy vive con una discapacidad que atribuye al cons..."
-    },
-    {
-      "id": "internacional-5-France_24_en_Espanol_Bajo",
-      "title": "Bajo la lupa: las motivaciones de Trump para atacar Cuba",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261230-bajo-la-lupa-las-motivaciones-de-trump-para-atacar-cuba",
-      "image_url": "https://s.france24.com/media/display/14f56bc4-0478-11f2-943f-59ec80bf33d0/w:1024/p:16x9/ES-20261230-120444-121036-CS.jpg",
-      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Bajo_la_lupa_las_motivaciones_de_T.jpg",
-      "date": "Wed, 30 Dec 2026 17:57:34 GMT",
-      "date_formatted": "Hoy • 12:57 PM",
-      "date_full": "30 de Diciembre de 2026, 12:57 PM",
-      "timestamp": 1798653454,
-      "summary": "El ataque de Estados Unidos contra Cuba plantea interrogantes sobre las motivaciones de Donald Trump y el alcance de la operación. Mientras el Gobierno de Miguel Díaz-Canel denuncia una violación de la soberanía cubana, ..."
-    },
-    {
-      "id": "regional-6-Pachamama_Radio_Puno_Pide",
+      "id": "regional-7-Pachamama_Radio_Puno_Pide",
       "title": "Piden a nuevos alcaldes de Puno renovar sus equipos de funcionarios y transparentar las transferencias municipales",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -355,36 +550,6 @@
       "date_full": "30 de Diciembre de 2026, 12:57 PM",
       "timestamp": 1798653437,
       "summary": "Claudio Paredes pide a alcaldes electos evitar funcionarios de gestiones anteriores y verificar vehículos y maquinaria durante las transferencias municipales"
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_Mexi",
-      "title": "México despliega fuerzas especiales ante la ola de violencia en Sinaloa",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261230-m%C3%A9xico-despliega-fuerzas-especiales-ante-la-ola-de-violencia-en-sinaloa",
-      "image_url": "https://s.france24.com/media/display/c6a0ca94-0473-11f2-b46a-595a5dbdf734/w:1024/p:16x9/ES-20261230-080736-081038-CS.jpg",
-      "local_image": "images/today/2026-12-30_France_24_en_Espanol_Mexico_despliega_fuerzas_especiales.jpg",
-      "date": "Wed, 30 Dec 2026 17:52:22 GMT",
-      "date_formatted": "Hoy • 12:52 PM",
-      "date_full": "30 de Diciembre de 2026, 12:52 PM",
-      "timestamp": 1798653142,
-      "summary": "El Gobierno de Claudia Sheinbaum desplegó a cerca de 100 integrantes de las fuerzas especiales del ejército mexicano en Sinaloa para intentar contener la ola de violencia que azota al estado. En los últimos días se han r..."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Bono_FEN_de_",
-      "title": "Bono FEN de S/200: Gobierno inicia pagos por Interbank y Yape, ¿cómo saber si eres beneficiario y dónde cobrar?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/bono-fen-de-s-200-gobierno-inicia-pagos-por-interbank-y-yape-como-saber-si-eres-beneficiario-y-donde-cobrar-noticia-1725013",
-      "image_url": "https://f.rpp-noticias.io/2026/12/30/392039_1943767.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Bono_FEN_de_S_200_Gobierno_inicia.jpg",
-      "date": "Wed, 30 Dec 2026 12:33:27 -0500",
-      "date_formatted": "Hoy • 12:33 PM",
-      "date_full": "30 de Diciembre de 2026, 12:33 PM",
-      "timestamp": 1798652007,
-      "summary": "Más de 1,3 millones de personas ya recibieron esta ayuda económica, que se entrega por única vez a ciudadanos en situación de pobreza y pobreza extrema de 344 distritos priorizados ante el impacto del fenómeno El Niño."
     },
     {
       "id": "internacional-1-BBC_Mundo_Por_que_la_mone",
@@ -402,22 +567,7 @@
       "summary": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz."
     },
     {
-      "id": "internacional-5-BBC_Mundo_Muere_a_los_25_",
-      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/f59c/live/e63ca270-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-      "local_image": "images/today/2026-12-30_BBC_Mundo_Muere_a_los_25_anos_Diogenes_arque.jpg",
-      "date": "Wed, 30 Dec 2026 16:51:35 GMT",
-      "date_formatted": "Hoy • 11:51 AM",
-      "date_full": "30 de Diciembre de 2026, 11:51 AM",
-      "timestamp": 1798649495,
-      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes."
-    },
-    {
-      "id": "regional-7-Pachamama_Radio_Puno_Univ",
+      "id": "regional-8-Pachamama_Radio_Puno_Univ",
       "title": "Universidad Nacional del Altiplano abre nuevo examen de admisión para egresados de secundaria 2026",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -432,7 +582,7 @@
       "summary": "Examen de primera oportunidad UNA Puno será el 16 y 17 de enero para egresados de colegios públicos y privados de todo el país"
     },
     {
-      "id": "regional-1-Diario_Los_Andes_Puno_Per",
+      "id": "regional-4-Diario_Los_Andes_Puno_Per",
       "title": "Perú registra la mayor tasa de mortalidad por dengue en América",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -447,7 +597,7 @@
       "summary": "Perú presenta la tasa de mortalidad por dengue más alta de América, con 5.44 fallecidos por cada millón de habitantes, según la vigilancia mundial de la Organización Mundial de la Salud (OMS), con información al 1 de nov..."
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Ocho detenidos en mega operativo policial contra «Los peineros del lago»",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -462,7 +612,7 @@
       "summary": "Ocho presuntos integrantes de la organización criminal denominada “Los Peineros del Lago” o “Desvalijadores del Lago” fueron detenidos durante un megaoperativo policial"
     },
     {
-      "id": "regional-2-Diario_Los_Andes_Puno_Gri",
+      "id": "regional-5-Diario_Los_Andes_Puno_Gri",
       "title": "Grifo Primax en Arequipa baja el GLP de S/17 a S/12.49 tras quejas de conductores",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -477,22 +627,7 @@
       "summary": "El precio del GLP vehicular en un grifo Primax del Cono Norte de Arequipa pasó de S/17 a S/12.49 por galón. La reducción de S/4.51 se registró en el establecimiento ubicado en el kilómetro 10.5 de la carretera Arequipa-Y..."
     },
     {
-      "id": "regional-8-Pachamama_Radio_Puno_Entr",
-      "title": "Entre 7 y 8 obras de la Municipalidad de San Román quedarán pendientes para la próxima gestión",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/entre-7-y-8-obras-de-la-municipalidad-de-san-roman-quedaran-pendientes-para-la-proxima-gestion/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/08/Javier-Chura-Espirilla-ERPQ.avif",
-      "local_image": "images/today/2026-12-30_Pachamama_Radio_Puno_Entre_7_y_8_obras_de_la_Municipalid.jpg",
-      "date": "2026-12-30T10:35:35",
-      "date_formatted": "Hoy • 10:35 AM",
-      "date_full": "30 de Diciembre de 2026, 10:35 AM",
-      "timestamp": 1798644935,
-      "summary": "Obras inconclusas en Juliaca pasarán a la próxima gestión municipal, entre ellas el jirón Moquegua, que afecta a comerciantes y vecinos"
-    },
-    {
-      "id": "regional-3-Diario_Los_Andes_Puno_El_",
+      "id": "regional-6-Diario_Los_Andes_Puno_El_",
       "title": "El Niño amenaza llegada de turistas a la Candelaria 2027 pese a reservas hoteleras",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -507,7 +642,7 @@
       "summary": "Las posibles emergencias por lluvias y las dificultades en las carreteras generan preocupación en el sector turístico ante la Festividad Virgen de la Candelaria 2027. Luis Salvador Pilco, presidente del Grupo de Operador..."
     },
     {
-      "id": "regional-4-Diario_Los_Andes_Puno_UIT",
+      "id": "regional-7-Diario_Los_Andes_Puno_UIT",
       "title": "UIT sube a S/5.700 para el 2027 y aumentará multas, impuestos y trámites",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -537,7 +672,7 @@
       "summary": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Puno: Cambian a jefe de la región policial Puno, general recién ascendido este año será el nuevo jefe",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -552,7 +687,7 @@
       "summary": "El general PNP Gastón Vladimiro Alzamora Solórzano asumirá la jefatura de la Región Policial Puno en 2027, en reemplazo del general Jorge"
     },
     {
-      "id": "regional-5-Diario_Los_Andes_Puno_Dos",
+      "id": "regional-8-Diario_Los_Andes_Puno_Dos",
       "title": "Dos heridos tras choque entre motocarga y auto en Ilave",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -567,7 +702,7 @@
       "summary": "Momentos de preocupación se vivieron en el centro poblado de Ancoccollo, luego de que una motocarga roja y un automóvil negro, de placa Z6V-165, protagonizaran una colisión la noche del 29 de diciembre. El accidente de t..."
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Gobierno aprueba préstamo de US$ 77,2 millones para impulsar el corredor turístico Arequipa-Colca",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -582,7 +717,7 @@
       "summary": "El Gobierno aprobó un préstamo de hasta US$ 77,2 millones del Banco Mundial para financiar parcialmente un programa de fortalecimiento del corredor"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Arequipa lidera las preferencias de viaje para recibir el Año Nuevo 2027 en el Perú",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -595,36 +730,6 @@
       "date_full": "30 de Diciembre de 2026, 8:35 AM",
       "timestamp": 1798637712,
       "summary": "Arequipa, Ica y Cusco figuran entre los destinos más elegidos por los peruanos para viajar durante las celebraciones de Año Nuevo 2027,"
-    },
-    {
-      "id": "internacional-6-BBC_Mundo_La_muerte_es_pa",
-      "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/bf3f/live/db36beb0-048b-11f2-b462-6bbda1ac84cb.jpg",
-      "local_image": "images/today/2026-12-30_BBC_Mundo_La_muerte_es_para_todos_pero_no_p.jpg",
-      "date": "Wed, 30 Dec 2026 13:26:31 GMT",
-      "date_formatted": "Hoy • 8:26 AM",
-      "date_full": "30 de Diciembre de 2026, 8:26 AM",
-      "timestamp": 1798637191,
-      "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos."
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Juan Carlos Valle Torres asumirá la jefatura de la Región Policial de Arequipa desde enero",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/30/juan-carlos-valle-torres-asumira-la-jefatura-de-la-region-policial-de-arequipa-desde-enero/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/FOTOS-NOTAS-DSF-2026-12-30T080543.844.jpg",
-      "local_image": "images/today/2026-12-30_Diario_Sin_Fronteras_Puno_Juan_Carlos_Valle_Torres_asumira_l.jpg",
-      "date": "2026-12-30T08:06:20",
-      "date_formatted": "Hoy • 8:06 AM",
-      "date_full": "30 de Diciembre de 2026, 8:06 AM",
-      "timestamp": 1798635980,
-      "summary": "El general PNP Juan Carlos Valle Torres asumirá, desde el próximo 1 de enero, la jefatura de la Región Policial de Arequipa,"
     },
     {
       "id": "internacional-5-El_Pais_Internacional_Pri",
@@ -672,21 +777,6 @@
       "summary": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Precio_del_d",
-      "title": "Precio del dólar Perú y tipo de cambio hoy 30 de diciembre del 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-30-de-diciembre-del-2026-noticia-1724944",
-      "image_url": "https://f.rpp-noticias.io/2025/08/25/053105_1784712.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
-      "date": "Wed, 30 Dec 2026 06:05:39 -0500",
-      "date_formatted": "Hoy • 6:05 AM",
-      "date_full": "30 de Diciembre de 2026, 6:05 AM",
-      "timestamp": 1798628739,
-      "summary": "En Perú, el tipo de cambio para hoy miércoles 30 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
-    },
-    {
       "id": "internacional-8-El_Pais_Internacional_Mue",
       "title": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
       "category": "internacional",
@@ -717,7 +807,7 @@
       "summary": "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio"
     },
     {
-      "id": "nacional-8-RPP_Noticias_Fenomeno_El_",
+      "id": "nacional-7-RPP_Noticias_Fenomeno_El_",
       "title": "Fenómeno El Niño EN VIVO: evento climático golpea distintas regiones del Perú",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -730,21 +820,6 @@
       "date_full": "30 de Diciembre de 2026, 5:15 AM",
       "timestamp": 1798625754,
       "summary": "Equipos de RPP desplegados a nivel nacional reportan los estragos causados por el Fenómeno El Niño, evento meteorológico que se prolongará hasta mediados del 2027, según el ENFEN."
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_SENAMHI_Pron",
-      "title": "SENAMHI: Pronóstico del clima hoy miércoles 30 de diciembre 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-30-de-diciembre-2026-noticia-1724937",
-      "image_url": "https://f.rpp-noticias.io/2025/12/03/213221_1818086.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-30_RPP_Noticias_SENAMHI_Pronostico_del_clima_hoy_m.jpg",
-      "date": "Wed, 30 Dec 2026 04:00:45 -0500",
-      "date_formatted": "Hoy • 4:00 AM",
-      "date_full": "30 de Diciembre de 2026, 4:00 AM",
-      "timestamp": 1798621245,
-      "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
       "id": "internacional-2-El_Pais_Internacional_Tru",
@@ -760,36 +835,6 @@
       "date_full": "30 de Diciembre de 2026, 1:51 AM",
       "timestamp": 1798613500,
       "summary": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo"
-    },
-    {
-      "id": "regional-6-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES PUNO: 30/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-puno-30-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/PUNO-25-scaled.jpg",
-      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_PUNO_30_12_26.jpg",
-      "date": "2026-12-30T00:39:39",
-      "date_formatted": "Hoy • 12:39 AM",
-      "date_full": "30 de Diciembre de 2026, 12:39 AM",
-      "timestamp": 1798609179,
-      "summary": "DIARIO LOS ANDES PUNO: 30/12/26"
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_DIA",
-      "title": "DIARIO LOS ANDES AREQUIPA: 30/12/26",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/diario-los-andes-arequipa-30-12-26/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/AQP-29-scaled.jpg",
-      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_DIARIO_LOS_ANDES_AREQUIPA_30_12_26.jpg",
-      "date": "2026-12-30T00:37:33",
-      "date_formatted": "Hoy • 12:37 AM",
-      "date_full": "30 de Diciembre de 2026, 12:37 AM",
-      "timestamp": 1798609053,
-      "summary": "DIARIO LOS ANDES AREQUIPA: 30/12/26"
     },
     {
       "id": "internacional-3-BBC_Mundo_Como_Marco_Rubi",
@@ -865,21 +910,6 @@
       "date_full": "29 de Diciembre de 2026, 4:48 PM",
       "timestamp": 1798580931,
       "summary": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas d..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Are",
-      "title": "Arequipa: SERFOR alerta por uso de quirquinchos en rituales de Año Nuevo",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/arequipa-serfor-alerta-por-uso-de-quirquinchos-en-rituales-de-ano-nuevo/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/JRC-PORTADA-PLANTILLA-2026-2026-12-29T142625.636.jpg",
-      "local_image": "images/today/2026-12-30_Diario_Los_Andes_Puno_Arequipa_SERFOR_alerta_por_uso_de.jpg",
-      "date": "2026-12-29T14:38:16",
-      "date_formatted": "29 Dic • 2:38 PM",
-      "date_full": "29 de Diciembre de 2026, 2:38 PM",
-      "timestamp": 1798573096,
-      "summary": "El Servicio Nacional Forestal y de Fauna Silvestre (SERFOR) alertó sobre el uso ilegal de quirquinchos andinos en rituales de fin de año en Arequipa y otras regiones del país. La entidad advirtió que estos animales son u..."
     }
   ]
 }
