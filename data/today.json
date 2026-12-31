@@ -1,13 +1,13 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2026-12-31",
-  "updated_at": "31 de Diciembre de 2026 a las 3:38 PM (Hora Perú)",
-  "updated_at_iso": "2026-12-31T15:38:53.454896-05:00",
+  "updated_at": "31 de Diciembre de 2026 a las 4:37 PM (Hora Perú)",
+  "updated_at_iso": "2026-12-31T16:37:36.590624-05:00",
   "stats": {
-    "total": 61,
+    "total": 60,
     "portadas": 4,
     "regional": 24,
-    "nacional": 10,
+    "nacional": 9,
     "internacional": 23
   },
   "media": [
@@ -23,7 +23,7 @@
       "date": "2026-12-31",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 31 de Diciembre de 2026",
-      "timestamp": 1798749533,
+      "timestamp": 1798753056,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 31 de Diciembre de 2026."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2026-12-31",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 31 de Diciembre de 2026",
-      "timestamp": 1798749533,
+      "timestamp": 1798753056,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 31 de Diciembre de 2026."
     },
     {
@@ -53,7 +53,7 @@
       "date": "2026-12-31",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 31 de Diciembre de 2026",
-      "timestamp": 1798749533,
+      "timestamp": 1798753056,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 31 de Diciembre de 2026."
     },
     {
@@ -68,11 +68,131 @@
       "date": "2026-12-31",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 31 de Diciembre de 2026",
-      "timestamp": 1798749533,
+      "timestamp": 1798753056,
       "summary": "Primera plana y portada oficial del diario El País (España / Global) correspondiente al 31 de Diciembre de 2026."
     },
     {
+      "id": "internacional-2-BBC_Mundo_Por_que_Trump_h",
+      "title": "Por qué Trump ha prohibido la venta de coches chinos en EE.UU. hasta 2042",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "local_image": "images/today/2026-12-31_BBC_Mundo_Por_que_Trump_ha_prohibido_la_venta.jpg",
+      "date": "Thu, 31 Dec 2026 21:27:31 GMT",
+      "date_formatted": "Hoy • 4:27 PM",
+      "date_full": "31 de Diciembre de 2026, 4:27 PM",
+      "timestamp": 1798752451,
+      "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_El_ano_mas_e",
+      "title": "\"El año más especial de mi vida\": Ignacio Buse celebró el Año Nuevo luego de un 2026 inolvidable",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/tenis/mas-tenis/ignacio-buse-recibio-el-2027-en-australia-tras-una-temporada-historica-noticia-1725195",
+      "image_url": "https://f.rpp-noticias.io/2026/12/31/405940_1944144.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_El_ano_mas_especial_de_mi_vida_I.jpg",
+      "date": "Thu, 31 Dec 2026 16:23:58 -0500",
+      "date_formatted": "Hoy • 4:23 PM",
+      "date_full": "31 de Diciembre de 2026, 4:23 PM",
+      "timestamp": 1798752238,
+      "summary": "El tenista nacional ya celebró la llegada del 2027 en Brisbane, Australia, luego de conseguir dos títulos ATP y alcanzar el mejor ranking de su carrera."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Caroline_Tho",
+      "title": "Caroline Thompson, guionista de 'El joven manos de tijera' y 'El extraño mundo de Jack', murió a los 70 años",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/celebridades/murio-caroline-thompson-guionista-de-el-joven-manos-de-tijera-y-el-extrano-mundo-de-jack-a-los-70-anos-noticia-1725189",
+      "image_url": "https://f.rpp-noticias.io/2026/12/31/300130_1944145.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_Caroline_Thompson_guionista_de_El.jpg",
+      "date": "Thu, 31 Dec 2026 16:12:37 -0500",
+      "date_formatted": "Hoy • 4:12 PM",
+      "date_full": "31 de Diciembre de 2026, 4:12 PM",
+      "timestamp": 1798751557,
+      "summary": "La escritora y cineasta falleció el 29 de diciembre a causa de la esclerosis lateral amiotrófica (ELA). También participó en películas como El cadáver de la novia y Los locos Addams."
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Aumentan_a_2",
+      "title": "Aumentan a 2 879 los desplazados por las inundaciones en Uruguay",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/latinoamerica/uruguay-aumentan-a-2-879-los-desplazados-por-las-inundaciones-noticia-1725197",
+      "image_url": "https://f.rpp-noticias.io/2026/12/31/501150_1944148.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_Aumentan_a_2_879_los_desplazados_po.jpg",
+      "date": "Thu, 31 Dec 2026 16:05:26 -0500",
+      "date_formatted": "Hoy • 4:05 PM",
+      "date_full": "31 de Diciembre de 2026, 4:05 PM",
+      "timestamp": 1798751126,
+      "summary": "En las últimas horas, el número de desplazados aumentó en más de 300 personas a causa de las intensas precipitaciones que derivaron en inundaciones en el norte y centro de Uruguay."
+    },
+    {
       "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Cadena perpetua para hombre condenado por violencia sexual contra dos niñas",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2026/12/31/cadena-perpetua-para-hombre-condenado-por-violencia-sexual-contra-dos-ninas/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/violencia.jpg",
+      "local_image": "images/today/2026-12-31_Diario_Sin_Fronteras_Puno_Cadena_perpetua_para_hombre_conden.jpg",
+      "date": "2026-12-31T15:50:53",
+      "date_formatted": "Hoy • 3:50 PM",
+      "date_full": "31 de Diciembre de 2026, 3:50 PM",
+      "timestamp": 1798750253,
+      "summary": "El Juzgado Penal Colegiado de Cerro Colorado-Camaná condenó a cadena perpetua a Manuel Núñez, de 69 años, tras hallarlo responsable de violación"
+    },
+    {
+      "id": "internacional-1-El_Pais_Internacional_La_",
+      "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254545_144607_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254545_144607_video_1800.mp4",
+      "date": "Thu, 31 Dec 2026 20:50:41 GMT",
+      "date_formatted": "Hoy • 3:50 PM",
+      "date_full": "31 de Diciembre de 2026, 3:50 PM",
+      "timestamp": 1798750241,
+      "summary": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago"
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Elec",
+      "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+      "image_url": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1024/p:16x9/Macron-new-1.jpg",
+      "local_image": "images/today/2026-12-31_France_24_en_Espanol_Elecciones_a_la_vista_balance_de_s.jpg",
+      "date": "Thu, 31 Dec 2026 20:44:04 GMT",
+      "date_formatted": "Hoy • 3:44 PM",
+      "date_full": "31 de Diciembre de 2026, 3:44 PM",
+      "timestamp": 1798749844,
+      "summary": "Emmanuel Macron pronunció el jueves por la noche su último discurso de Año Nuevo antes de que finalice su mandato, en el que hizo un repaso de los principales desafíos que enfrentó durante 10 años en el Palacio del Elíse..."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_PJ_condena_a",
+      "title": "PJ condena a cadena perpetua a mujer que causó la muerte de un trabajador minero en Ate",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/ate-poder-judicial-condena-a-cadena-perpetua-a-mujer-que-causo-la-muerte-de-un-trabajador-minero-noticia-1725187",
+      "image_url": "https://f.rpp-noticias.io/2026/12/31/233223_1944138.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_PJ_condena_a_cadena_perpetua_a_muje.jpg",
+      "date": "Thu, 31 Dec 2026 15:35:43 -0500",
+      "date_formatted": "Hoy • 3:35 PM",
+      "date_full": "31 de Diciembre de 2026, 3:35 PM",
+      "timestamp": 1798749343,
+      "summary": "Pamela Rojas Flores fue acusada por el Ministerio Público de haberle puesto una sustancia tóxica a su víctima en una bebida con el fin de robarle."
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "De «Brindis» a «Año Nuevo»: los curiosos nombres que llevan cientos de peruanos, según Reniec",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -87,7 +207,7 @@
       "summary": "El Registro Nacional de Identificación y Estado Civil (Reniec) difundió una curiosa lista de peruanos cuyos nombres están relacionados con las celebraciones"
     },
     {
-      "id": "nacional-1-RPP_Noticias_Thibaut_Cour",
+      "id": "nacional-9-RPP_Noticias_Thibaut_Cour",
       "title": "Thibaut Courtois baja las alarmas por su lesión: apunta que es más un susto que algo grave",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -100,36 +220,6 @@
       "date_full": "31 de Diciembre de 2026, 3:28 PM",
       "timestamp": 1798748903,
       "summary": "Por medio de sus redes sociales, Thibaut Courtois comentó la lesión que lo tendrá de baja por tres semanas aproximadamente."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_Fuerza_Aerea",
-      "title": "Fuerza Aérea activa vuelos humanitarios de Tumbes a Talara",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/videos/la-rotativa-del-aire/fuerza-aerea-activa-vuelos-humanitarios-de-tumbes-a-talara-noticia-1725186",
-      "image_url": "https://f.rpp-noticias.io/2026/12/31/26-12-31-14-42-24-6466-1944135mp4_1944136.jpg",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Fuerza_Aerea_activa_vuelos_humanita.jpg",
-      "date": "Thu, 31 Dec 2026 15:00:01 -0500",
-      "date_formatted": "Hoy • 3:00 PM",
-      "date_full": "31 de Diciembre de 2026, 3:00 PM",
-      "timestamp": 1798747201,
-      "summary": "Desde este jueves, 31 de diciembre, se programarán tres vuelos diarios en esta ruta, priorizándose a ciudadanos que requieren tratamiento médico."
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_En_un_club_d",
-      "title": "En un club de Europa League: Alessandro Burlamaqui fue anunciado como nuevo fichaje del Torreense",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/alessandro-burlamaqui-ficho-por-el-torreense-de-portugal-tras-salir-de-alianza-lima-noticia-1725181",
-      "image_url": "https://f.rpp-noticias.io/2026/12/31/424142_1944131.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_En_un_club_de_Europa_League_Alessa.jpg",
-      "date": "Thu, 31 Dec 2026 14:50:29 -0500",
-      "date_formatted": "Hoy • 2:50 PM",
-      "date_full": "31 de Diciembre de 2026, 2:50 PM",
-      "timestamp": 1798746629,
-      "summary": "El mediocampista peruano continuará su carrera en la Segunda División de Portugal, donde su nuevo equipo disputa la Europa League 2026-27 tras conquistar la Copa de Portugal."
     },
     {
       "id": "internacional-3-El_Pais_Internacional_Ano",
@@ -145,21 +235,6 @@
       "date_full": "31 de Diciembre de 2026, 2:48 PM",
       "timestamp": 1798746489,
       "summary": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Luca_de_Meo_",
-      "title": "Luca de Meo y la polémica de Gucci: el CEO de Kering se disculpa tras comparar a sus clientes con \"vacas a las que ordeñar hasta el cansancio\"",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/polemica-en-gucci-ceo-de-kering-se-disculpa-tras-comparar-a-clientes-con-vacas-noticia-1725178",
-      "image_url": "https://f.rpp-noticias.io/2026/12/31/063006_1944129.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Luca_de_Meo_y_la_polemica_de_Gucci.jpg",
-      "date": "Thu, 31 Dec 2026 14:45:48 -0500",
-      "date_formatted": "Hoy • 2:45 PM",
-      "date_full": "31 de Diciembre de 2026, 2:45 PM",
-      "timestamp": 1798746348,
-      "summary": "Luca de Meo reconoció que sus declaraciones sobre los compradores de la firma italiana y sus trabajadores fueron equivocadas. La filtración de sus comentarios provocó críticas y una caída de las acciones del grupo francé..."
     },
     {
       "id": "internacional-4-El_Pais_Internacional_Que",
@@ -192,21 +267,6 @@
       "summary": "Integrantes de la Asociación de Transportistas de Cebolla de Arequipa organizaron una cadena humana de aproximadamente dos kilómetros para llevar alimentos a los conductores varados en Quebrada Honda, uno de los sectores..."
     },
     {
-      "id": "nacional-9-RPP_Noticias_Francia_homb",
-      "title": "Francia: hombre grita \"Alá es el más grande\" en la catedral de Estrasburgo y provoca momentos de tensión",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/europa/francia-hombre-grita-ala-es-el-mas-grande-en-la-catedral-de-estrasburgo-y-provoca-momentos-de-tension-noticia-1725179",
-      "image_url": "https://f.rpp-noticias.io/2026/12/31/191919_1944128.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Francia_hombre_grita_Ala_es_el_ma.jpg",
-      "date": "Thu, 31 Dec 2026 14:30:58 -0500",
-      "date_formatted": "Hoy • 2:30 PM",
-      "date_full": "31 de Diciembre de 2026, 2:30 PM",
-      "timestamp": 1798745458,
-      "summary": "La catedral de Estrasburgo, en Francia, fue evacuada tras una alerta de bomba luego de que un hombre de 51 años gritara repetidamente \"Alá es el más grande\" en árabe."
-    },
-    {
       "id": "regional-2-Diario_Los_Andes_Puno_Nue",
       "title": "Nuevos derrumbes bloquean otra vez la Panamericana Sur entre Ocoña y La Planchada",
       "category": "regional",
@@ -237,7 +297,7 @@
       "summary": "Rusia lanzó misiles contra Kiev durante la madrugada del miércoles 30 de diciembre, horas antes de la entrada en vigor de una tregua de 48 horas por Año Nuevo. Periodistas de la Agencia France-Presse (AFP) reportaron var..."
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Directores de Juli exigen al Minedu pago por función directiva durante los 12 meses",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -252,22 +312,7 @@
       "summary": "Cientos de directores de instituciones educativas llegaron a la UGEL Chucuito-Juli para exigir al Ministerio de Educación (Minedu) que restituya el pago"
     },
     {
-      "id": "nacional-10-RPP_Noticias_Fichajes_de_",
-      "title": "Fichajes de la Liga1 2027 EN VIVO: así se mueve el mercado peruano con altas y bajas de los equipos",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966",
-      "image_url": "https://f.rpp-noticias.io/2026/11/26/242024_1933345.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Fichajes_de_la_Liga1_2027_EN_VIVO.jpg",
-      "date": "Thu, 31 Dec 2026 14:00:20 -0500",
-      "date_formatted": "Hoy • 2:00 PM",
-      "date_full": "31 de Diciembre de 2026, 2:00 PM",
-      "timestamp": 1798743620,
-      "summary": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_Emma",
+      "id": "internacional-2-France_24_en_Espanol_Emma",
       "title": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -282,7 +327,7 @@
       "summary": "El presidente francés, Emmanuel Macron, pronunciará este jueves por la noche su último discurso de Año Nuevo antes de que concluya su segundo y último mandato. Según una fuente cercana al mandatario, se espera que aborde..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Iran",
+      "id": "internacional-3-France_24_en_Espanol_Iran",
       "title": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
       "category": "internacional",
       "category_label": "Internacional",
@@ -297,7 +342,7 @@
       "summary": "El ministro de Relaciones Exteriores iraní, Abbas Araqchi, advirtió que sus fuerzas armadas están \"preparadas y listas para hacer frente a cualquier nueva agresión\" de Estados Unidos. Esa fue su respuesta a los reportes ..."
     },
     {
-      "id": "internacional-2-BBC_Mundo_Que_es_el_agua_",
+      "id": "internacional-3-BBC_Mundo_Que_es_el_agua_",
       "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
       "category": "internacional",
       "category_label": "Internacional",
@@ -312,7 +357,7 @@
       "summary": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Bras",
+      "id": "internacional-4-France_24_en_Espanol_Bras",
       "title": "Brasil: la generación Z que impulsó la remontada electoral de Lula da Silva",
       "category": "internacional",
       "category_label": "Internacional",
@@ -372,21 +417,6 @@
       "summary": "El gobernador regional de Arequipa, Rohel Sánchez Sánchez, defendió los resultados de su administración 2023-2026 al cierre de su mandato. La autoridad regional anunció la publicación de un portal web…"
     },
     {
-      "id": "internacional-1-El_Pais_Internacional_La_",
-      "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254545_144607_video_1800.mp4",
-      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254545_144607_video_1800.mp4",
-      "date": "Thu, 31 Dec 2026 16:26:17 GMT",
-      "date_formatted": "Hoy • 11:26 AM",
-      "date_full": "31 de Diciembre de 2026, 11:26 AM",
-      "timestamp": 1798734377,
-      "summary": "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país"
-    },
-    {
       "id": "internacional-5-BBC_Mundo_La_historia_de_",
       "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
       "category": "internacional",
@@ -402,7 +432,7 @@
       "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país."
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Rusi",
+      "id": "internacional-5-France_24_en_Espanol_Rusi",
       "title": "Rusia y Ucrania concretan un nuevo canje de 700 prisioneros en medio de la breve tregua de Año Nuevo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -492,7 +522,7 @@
       "summary": "El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que menoscaba su propio n..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Que_",
+      "id": "internacional-6-France_24_en_Espanol_Que_",
       "title": "¿Qué desafíos enfrenta la ONU tras la salida de Guterres?",
       "category": "internacional",
       "category_label": "Internacional",
@@ -507,7 +537,7 @@
       "summary": "António Guterres concluye su mandato al frente de las Naciones Unidas en medio de numerosas crisis internacionales que han marcado su gestión. Sin un sucesor claro, el organismo afronta una etapa de incertidumbre. El dir..."
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Rusi",
+      "id": "internacional-7-France_24_en_Espanol_Rusi",
       "title": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -520,21 +550,6 @@
       "date_full": "31 de Diciembre de 2026, 10:17 AM",
       "timestamp": 1798730270,
       "summary": "Con la tregua de dos días en marcha, Rusia denuncia más de 400 violaciones del alto el fuego acordado con motivo del cambio de año. Se trata del segundo de tres acuerdos de cese del fuego auspiciados por Estados Unidos. ..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_La_F",
-      "title": "La FINUL pone fin a casi 50 años de presencia en el Líbano",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano",
-      "image_url": "https://s.france24.com/media/display/54e9784c-052c-11f2-a5ff-595a5dbdf734/w:1024/p:16x9/capture-693d6672.jpg",
-      "local_image": "images/today/2026-12-31_France_24_en_Espanol_La_FINUL_pone_fin_a_casi_50_anos_de.jpg",
-      "date": "Thu, 31 Dec 2026 15:12:29 GMT",
-      "date_formatted": "Hoy • 10:12 AM",
-      "date_full": "31 de Diciembre de 2026, 10:12 AM",
-      "timestamp": 1798729949,
-      "summary": "El mandato de la Fuerza Provisional de las Naciones Unidas (FINUL)) expira el jueves 31 de diciembre, cuando se verá obligada a suspender inmediatamente casi todas sus operaciones y comenzar su retirada tras casi cinco d..."
     },
     {
       "id": "regional-8-Diario_Los_Andes_Puno_Ano",
@@ -552,7 +567,7 @@
       "summary": "El Año Nuevo 2027 comenzó en el océano Pacífico, donde las diferencias horarias permiten que algunos territorios reciban el nuevo calendario antes que el resto del planeta. Kiritimati, también conocida como isla Christma..."
     },
     {
-      "id": "internacional-3-BBC_Mundo_De_un_increible",
+      "id": "internacional-4-BBC_Mundo_De_un_increible",
       "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
       "category": "internacional",
       "category_label": "Internacional",
@@ -567,7 +582,22 @@
       "summary": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado."
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "nacional-6-RPP_Noticias_Corte_de_agu",
+      "title": "Corte de agua en Lima hoy 31 de diciembre: Distritos y horarios afectados",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-31-de-diciembre-distritos-y-horarios-afectados-noticia-1725124",
+      "image_url": "https://f.rpp-noticias.io/2025/03/06/232523_1714108.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_Corte_de_agua_en_Lima_hoy_31_de_dic.jpg",
+      "date": "Thu, 31 Dec 2026 09:00:38 -0500",
+      "date_formatted": "Hoy • 9:00 AM",
+      "date_full": "31 de Diciembre de 2026, 9:00 AM",
+      "timestamp": 1798725638,
+      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
+    },
+    {
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Macusani: policía fue hallado sin vida dentro de comisaría",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -582,7 +612,7 @@
       "summary": "Un efectivo de la Policía Nacional del Perú (PNP), identificado como Gelbert Palomino Paricahua, fue encontrado sin vida en una habitación ubicada"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Escucha_BBC_Mun",
+      "id": "internacional-8-BBC_Mundo_Escucha_BBC_Mun",
       "title": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
       "category": "internacional",
       "category_label": "Internacional",
@@ -612,7 +642,7 @@
       "summary": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida por primera vez por ..."
     },
     {
-      "id": "nacional-8-RPP_Noticias_Emergencia_p",
+      "id": "nacional-7-RPP_Noticias_Emergencia_p",
       "title": "Emergencia por El Niño: desbordes de ríos, activaciones de quebradas y fuertes lluvias golpean distintas regiones [EN VIVO]",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -642,21 +672,6 @@
       "summary": "Los fuegos artificiales obtienen sus colores, formas y sonidos mediante reacciones cuidadosamente sincronizadas. A pesar del cariño que les tenemos, es posible que estos espectáculos no iluminen nuestros cielos para siem..."
     },
     {
-      "id": "nacional-2-RPP_Noticias_Precio_del_d",
-      "title": "Precio del dólar Perú y tipo de cambio hoy 31 de diciembre del 2026",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-31-de-diciembre-del-2026-noticia-1725102",
-      "image_url": "https://f.rpp-noticias.io/2025/08/25/213221_1784715.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
-      "date": "Thu, 31 Dec 2026 06:05:39 -0500",
-      "date_formatted": "Hoy • 6:05 AM",
-      "date_full": "31 de Diciembre de 2026, 6:05 AM",
-      "timestamp": 1798715139,
-      "summary": "En Perú, el tipo de cambio para hoy jueves 31 de diciembre es de  S/3.48 según el Banco Central de Reserva Del Perú."
-    },
-    {
       "id": "internacional-1-BBC_Mundo_Que_aprendi_sob",
       "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
       "category": "internacional",
@@ -672,7 +687,7 @@
       "summary": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la má..."
     },
     {
-      "id": "nacional-4-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy jueves 31 de diciembre 2026",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -687,7 +702,7 @@
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
-      "id": "internacional-4-BBC_Mundo_Por_que_Corea_d",
+      "id": "internacional-7-BBC_Mundo_Por_que_Corea_d",
       "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
       "category": "internacional",
       "category_label": "Internacional",
@@ -732,7 +747,22 @@
       "summary": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años"
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "nacional-2-RPP_Noticias_Cual_fue_el_",
+      "title": "Cúal fue el último temblor en México hoy 31 de diciembre según SSN",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-30-de-diciembre-segun-ssn-live-3784",
+      "image_url": "https://f.rpp-noticias.io/2024/11/07/111411_1666676.jpg?imgdimension=look",
+      "local_image": "images/today/2026-12-31_RPP_Noticias_Cual_fue_el_ultimo_temblor_en_Mexic.jpg",
+      "date": "Wed, 30 Dec 2026 23:27:35 -0500",
+      "date_formatted": "30 Dic • 11:27 PM",
+      "date_full": "30 de Diciembre de 2026, 11:27 PM",
+      "timestamp": 1798691255,
+      "summary": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 31 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí."
+    },
+    {
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Murió actor de ‘La Casa de Papel’ tras caer desde un tejado a 10 metros de altura",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -747,7 +777,7 @@
       "summary": "El actor español Carlos Robles, conocido por sus participaciones en series como Mar de Plástico, Águila Roja y El Internado, falleció el 28 de"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Paolo Guerrero y Ana Paula Consorte esperan una niña: “Soñamos tanto contigo”",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -762,7 +792,7 @@
       "summary": "Una nueva integrante llegará a la familia de Paolo Guerrero y Ana Paula Consorte. La pareja anunció que espera una niña, a"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Samahara Lobatón confirma su separación de Renato Rossini Jr.",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -777,7 +807,7 @@
       "summary": "Samahara Lobatón confirmó que está soltera y puso fin a los rumores sobre el término de su relación con Renato Rossini Jr.,"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Condenan a más de tres años de prisión a hombre por causar la muerte del perro ‘Vaguito’",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -867,36 +897,6 @@
       "summary": "INDECI advierte posible activación de quebradas y huaicos en ocho provincias de Puno durante 24 horas por las lluvias intensas"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Bono de S/ 200 para mototaxistas: consulta con tu DNI si estás en el padrón y dónde cobrar",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2026/12/30/bono-de-s-200-para-mototaxistas-consulta-con-tu-dni-si-estas-en-el-padron-y-donde-cobrar/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2026/12/bono-mototaxistas-consulta-dni-beneficiarios-800x533-1.png",
-      "local_image": "images/today/2026-12-31_Diario_Sin_Fronteras_Puno_Bono_de_S_200_para_mototaxistas_c.jpg",
-      "date": "2026-12-30T19:52:06",
-      "date_formatted": "30 Dic • 7:52 PM",
-      "date_full": "30 de Diciembre de 2026, 7:52 PM",
-      "timestamp": 1798678326,
-      "summary": "El bono de S/ 200 para mototaxistas ya comenzó a pagarse en Loreto, Ucayali y Madre de Dios. Los conductores de vehículos"
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_Temblor_en_P",
-      "title": "Temblor en Perú, hoy 31 de diciembre: magnitud y epicentro del sismo según IGP",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-30-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3783",
-      "image_url": "https://f.rpp-noticias.io/2024/11/04/372237_1665153.jpg?imgdimension=look",
-      "local_image": "images/today/2026-12-31_RPP_Noticias_Temblor_en_Peru_hoy_31_de_diciembr.jpg",
-      "date": "Wed, 30 Dec 2026 19:03:58 -0500",
-      "date_formatted": "30 Dic • 7:03 PM",
-      "date_full": "30 de Diciembre de 2026, 7:03 PM",
-      "timestamp": 1798675438,
-      "summary": "Actualización EN VIVO del último sismo en Perú hoy, jueves 31 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP"
-    },
-    {
       "id": "internacional-2-El_Pais_Internacional_Est",
       "title": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
       "category": "internacional",
@@ -910,21 +910,6 @@
       "date_full": "30 de Diciembre de 2026, 4:11 PM",
       "timestamp": 1798665093,
       "summary": "El Gobierno cubano interrumpe la llegada de vuelos con sus ciudadanos expulsados en respuesta al ataque de Washington en La Habana"
-    },
-    {
-      "id": "internacional-8-BBC_Mundo_Por_que_la_mone",
-      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/1587/live/f9ba8200-ff12-11f1-aebd-79a7a320d3e1.jpg",
-      "local_image": "images/today/2026-12-31_BBC_Mundo_Por_que_la_moneda_de_Bolivia_fue_la.jpg",
-      "date": "Wed, 30 Dec 2026 17:30:49 GMT",
-      "date_formatted": "30 Dic • 12:30 PM",
-      "date_full": "30 de Diciembre de 2026, 12:30 PM",
-      "timestamp": 1798651849,
-      "summary": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz."
     }
   ]
 }
