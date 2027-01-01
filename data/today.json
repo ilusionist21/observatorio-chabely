@@ -1,8 +1,8 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2027-01-01",
-  "updated_at": "1 de Enero de 2027 a las 3:58 PM (Hora Perú)",
-  "updated_at_iso": "2027-01-01T15:58:07.704398-05:00",
+  "updated_at": "1 de Enero de 2027 a las 4:51 PM (Hora Perú)",
+  "updated_at_iso": "2027-01-01T16:51:55.543747-05:00",
   "stats": {
     "total": 58,
     "portadas": 3,
@@ -23,7 +23,7 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798837087,
+      "timestamp": 1798840315,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798837087,
+      "timestamp": 1798840315,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
@@ -53,11 +53,176 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798837087,
+      "timestamp": 1798840315,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
-      "id": "regional-1-Pachamama_Radio_Puno_Desd",
+      "id": "internacional-3-El_Pais_Internacional_De_",
+      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_De_la_Espriella_anuncia_un_bombarde.jpg",
+      "date": "Fri, 01 Jan 2027 21:48:20 GMT",
+      "date_formatted": "Hoy • 4:48 PM",
+      "date_full": "1 de Enero de 2027, 4:48 PM",
+      "timestamp": 1798840100,
+      "summary": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 del 1 de enero"
+    },
+    {
+      "id": "internacional-1-France_24_en_Espanol_Term",
+      "title": "Termina la tregua entre Rusia y Ucrania, con acusaciones cruzadas de violaciones y seis víctimas civiles",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/europa/20270101-termina-la-tregua-entre-rusia-y-ucrania-con-acusaciones-cruzadas-de-violaciones-y-seis-v%C3%ADctimas-civiles",
+      "image_url": "https://s.france24.com/media/display/13c9b21a-05b7-11f2-9124-595a5dbdf734/w:1024/p:16x9/AFP-20261231-E3R66ZQ-v1-HighRes-UkraineRussiaConflictWarCeasefire.jpg",
+      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Termina_la_tregua_entre_Rusia_y_Ucr.jpg",
+      "date": "Fri, 01 Jan 2027 21:36:39 GMT",
+      "date_formatted": "Hoy • 4:36 PM",
+      "date_full": "1 de Enero de 2027, 4:36 PM",
+      "timestamp": 1798839399,
+      "summary": "Aunque no se registraron ataques a gran escala durante las 48 horas de cese al fuego de fin de año, Ucrania y Rusia se acusaron mutuamente de miles de infracciones a la tregua, sobre todo por uso de drones y disparos de ..."
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_Ano_Nuevo_si",
+      "title": "Año Nuevo sin ansiedad: cómo plantearte metas para el 2027 sin caer en la frustración",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/lima/actualidad/ano-nuevo-sin-ansiedad-como-plantearte-metas-para-el-2027-sin-caer-en-la-frustracion-noticia-1725302",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/1944330metas2.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Ano_Nuevo_sin_ansiedad_como_plante.jpg",
+      "date": "Fri, 01 Jan 2027 16:36:37 -0500",
+      "date_formatted": "Hoy • 4:36 PM",
+      "date_full": "1 de Enero de 2027, 4:36 PM",
+      "timestamp": 1798839397,
+      "summary": "Se recomienda establecer objetivos realistas y cambios graduales para que los propósitos de Año Nuevo no sean una presión emocional."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Alcalde de San Juan de Siguas fue detenido por presuntamente conducir ebrio horas antes de juramentar",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2027/01/01/alcalde-de-san-juan-de-siguas-fue-detenido-por-presuntamente-conducir-ebrio-horas-antes-de-juramentar/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/IMG_20270101_163119_800_x_533_pixel.jpg",
+      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Alcalde_de_San_Juan_de_Siguas_fue.jpg",
+      "date": "2027-01-01T16:34:29",
+      "date_formatted": "Hoy • 4:34 PM",
+      "date_full": "1 de Enero de 2027, 4:34 PM",
+      "timestamp": 1798839269,
+      "summary": "Elard Valencia Obando, alcalde de San Juan de Siguas, fue intervenido durante la madrugada del 1 de enero por efectivos de la"
+    },
+    {
+      "id": "nacional-2-RPP_Noticias_Paolo_Guerre",
+      "title": "Paolo Guerrero cumple 43 años y el fútbol sudamericano se rinde ante su trayectoria",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/descentralizado/paolo-guerrero-cumple-43-anos-los-homenajes-de-alianza-lima-conmebol-y-la-seleccion-peruana-noticia-1725311",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/134413_1944353.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Paolo_Guerrero_cumple_43_anos_y_el.jpg",
+      "date": "Fri, 01 Jan 2027 16:23:31 -0500",
+      "date_formatted": "Hoy • 4:23 PM",
+      "date_full": "1 de Enero de 2027, 4:23 PM",
+      "timestamp": 1798838611,
+      "summary": "El máximo goleador histórico de la Blanquirroja recibió reconocimientos en su cumpleaños, que llega poco después de conquistar un título especial con Alianza Lima."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_Rein",
+      "title": "Reino Unido prohíbe la venta de tabaco a los nacidos desde 2009: jóvenes, divididos ante la medida",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20270101-reino-unido-proh%C3%ADbe-la-venta-de-tabaco-a-los-nacidos-desde-2009-j%C3%B3venes-divididos-ante-la-medida",
+      "image_url": "https://s.france24.com/media/display/1644020a-0622-11f2-b350-595a5dbdf734/w:1024/p:16x9/ES-20270101-140944-141119-CS.jpg",
+      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Reino_Unido_prohibe_la_venta_de_tab.jpg",
+      "date": "Fri, 01 Jan 2027 21:10:24 GMT",
+      "date_formatted": "Hoy • 4:10 PM",
+      "date_full": "1 de Enero de 2027, 4:10 PM",
+      "timestamp": 1798837824,
+      "summary": "El Reino Unido pone en marcha una legislación pionera que prohíbe la venta de tabaco a las personas nacidas a partir del 1 de enero de 2009. La medida busca crear una generación libre de tabaco y reducir las enfermedades..."
+    },
+    {
+      "id": "regional-1-Pachamama_Radio_Puno_Hosp",
+      "title": "Hospital San Martín de Porres de Macusani mantiene categoría II-2 tras evaluación de la Dirección Regional de Salud",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/hospital-san-martin-de-porres-de-macusani-mantiene-categoria-ii-2-tras-evaluacion-de-la-direccion-regional-de-salud/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2027/01/Hospital-San-Martin-de-Porres-de-Macusani-CPR.avif",
+      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Hospital_San_Martin_de_Porres_de_Ma.jpg",
+      "date": "2027-01-01T16:07:35",
+      "date_formatted": "Hoy • 4:07 PM",
+      "date_full": "1 de Enero de 2027, 4:07 PM",
+      "timestamp": 1798837655,
+      "summary": "Hospital de Macusani renueva su categoría II-2 mediante resolución de la Diresa Puno y mantiene su nivel de atención para pacientes de Carabaya"
+    },
+    {
+      "id": "regional-2-Pachamama_Radio_Puno_Lluv",
+      "title": "Lluvias fuertes amenazan con inundaciones en San Román, Azángaro y Melgar durante los primeros días de enero",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/lluvias-fuertes-amenazan-con-inundaciones-en-san-roman-azangaro-y-melgar-durante-los-primeros-dias-de-enero/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/12/Lluvia-de-hasta-95-hoy-en-Puno-CPR.avif",
+      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Lluvias_fuertes_amenazan_con_inunda.jpg",
+      "date": "2027-01-01T16:03:41",
+      "date_formatted": "Hoy • 4:03 PM",
+      "date_full": "1 de Enero de 2027, 4:03 PM",
+      "timestamp": 1798837421,
+      "summary": "Lluvias en Puno previstas para el 1 y 2 de enero podrían causar inundaciones en San Román, Azángaro y Melgar, advierte Senamhi"
+    },
+    {
+      "id": "regional-3-Pachamama_Radio_Puno_Puno",
+      "title": "Puno: Pobladores de Coata sospechan de presunta complicidad policial tras asalto armado y anuncian medidas contra la delincuencia",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/puno-pobladores-de-coata-sospechan-de-presunta-complicidad-policial-tras-asalto-armado-y-anuncian-medidas-contra-la-delincuencia/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2025/09/Felix-Suasaca-NVC.avif",
+      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Puno_Pobladores_de_Coata_sospechan.jpg",
+      "date": "2027-01-01T16:01:32",
+      "date_formatted": "Hoy • 4:01 PM",
+      "date_full": "1 de Enero de 2027, 4:01 PM",
+      "timestamp": 1798837292,
+      "summary": "Asalto en Coata a trabajadores de Caja Los Andes habría dejado un robo de hasta S/100 mil y genera reclamos por la demora policial"
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Cuba_reconoc",
+      "title": "Cuba reconoce fabricar drones en instalación atacada pero asegura que son \"defensivos\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/latinoamerica/cuba-reconoce-fabricar-drones-en-instalacion-atacada-pero-asegura-que-son-defensivos-noticia-1725313",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/052205_1944356.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Cuba_reconoce_fabricar_drones_en_in.jpg",
+      "date": "Fri, 01 Jan 2027 16:01:31 -0500",
+      "date_formatted": "Hoy • 4:01 PM",
+      "date_full": "1 de Enero de 2027, 4:01 PM",
+      "timestamp": 1798837291,
+      "summary": "Desde el gobierno cubano descartaron que las aeronaves tengan carácter agresivo u ofensivo y solo tienen alcanzan unos 10 kilómetros, así como que sus capacidades son muy limitadas."
+    },
+    {
+      "id": "regional-4-Pachamama_Radio_Puno_Dipu",
+      "title": "Diputado César Tito anuncia que impulsará la interpelación al ministro de Transportes por tragedia en San Gabán",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Pachamama Radio (Puno)",
+      "url": "https://pachamamaradio.org/diputado-cesar-tito-anuncia-que-impulsara-la-interpelacion-al-ministro-de-transportes-por-tragedia-en-san-gaban/",
+      "image_url": "https://pachamamaradio.org/wp-content/uploads/2025/10/Cesar-Tito-NVC-1.avif",
+      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Diputado_Cesar_Tito_anuncia_que_imp.jpg",
+      "date": "2027-01-01T15:59:01",
+      "date_formatted": "Hoy • 3:59 PM",
+      "date_full": "1 de Enero de 2027, 3:59 PM",
+      "timestamp": 1798837141,
+      "summary": "Huaico en San Gabán motiva al diputado César Tito Rojas a impulsar la interpelación al ministro por la respuesta estatal y la prevención vial"
+    },
+    {
+      "id": "regional-5-Pachamama_Radio_Puno_Desd",
       "title": "Desde la UGEL San Román aclara que cuotas de APAFA no condicionan matrícula escolar 2027",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -72,7 +237,22 @@
       "summary": "Matrícula escolar en Juliaca no exige pagos de APAFA para ratificar estudiantes, aclara UGEL San Román ante padres de familia"
     },
     {
-      "id": "regional-2-Pachamama_Radio_Puno_Come",
+      "id": "internacional-3-France_24_en_Espanol_Suiz",
+      "title": "Suiza recuerda a las 41 víctimas del incendio en la discoteca Constellation un año después",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20270101-suiza-recuerda-a-las-41-v%C3%ADctimas-del-incendio-en-la-discoteca-constellation-un-a%C3%B1o-despu%C3%A9s",
+      "image_url": "https://s.france24.com/media/display/1ec4fdea-0621-11f2-ad01-c96e65c7c051/w:1024/p:16x9/ES-20270101-140558-140808-CS.jpg",
+      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Suiza_recuerda_a_las_41_victimas_de.jpg",
+      "date": "Fri, 01 Jan 2027 20:55:44 GMT",
+      "date_formatted": "Hoy • 3:55 PM",
+      "date_full": "1 de Enero de 2027, 3:55 PM",
+      "timestamp": 1798836944,
+      "summary": "Suiza conmemoró el primer aniversario del incendio en la discoteca Constellation, que dejó 41 muertos, la mayoría adolescentes, y 115 heridos. Familiares de las víctimas y sobrevivientes se reunieron para rendir homenaje..."
+    },
+    {
+      "id": "regional-6-Pachamama_Radio_Puno_Come",
       "title": "Comerciantes de Juliaca ofrecen productos para recibir el año 2027 desde S/ 5 hasta S/ 200",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -87,7 +267,22 @@
       "summary": "Año de la Cabra 2027 impulsa ventas en el jirón Moquegua de Juliaca con cábalas, amuletos y figuras desde S/5 hasta S/200"
     },
     {
-      "id": "regional-3-Pachamama_Radio_Puno_Muni",
+      "id": "internacional-4-El_Pais_Internacional_Tru",
+      "title": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/7WQCWDT2QZPEDHI7OSCXZYHPKA.jpg?auth=c2d0c9b2099f6bd87df51caae852669ccc5af2c5feff8ac1b62e834aa422d921",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Trump_intensifica_la_presion_comerc.jpg",
+      "date": "Fri, 01 Jan 2027 20:52:31 GMT",
+      "date_formatted": "Hoy • 3:52 PM",
+      "date_full": "1 de Enero de 2027, 3:52 PM",
+      "timestamp": 1798836751,
+      "summary": "El mandatario anuncia un alza a los aranceles de vehículos y componentes  de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años"
+    },
+    {
+      "id": "regional-7-Pachamama_Radio_Puno_Muni",
       "title": "Municipalidad de San Román inaugura obra inconclusa en Juliaca con 88.44% de avance",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -102,7 +297,7 @@
       "summary": "Complejo La Capilla en Juliaca fue inaugurado con 88.44% de avance físico y más de S/1.15 millones pendientes de ejecución"
     },
     {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
       "title": "Alcaldesa electa de Sumbilca fallece el día en que debía asumir el cargo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -117,7 +312,7 @@
       "summary": "Judit Nanci Rojas de la Cruz, alcaldesa electa del distrito de Sumbilca, en la provincia de Huaral, región Lima, falleció este viernes"
     },
     {
-      "id": "nacional-1-RPP_Noticias_SJL_tras_per",
+      "id": "nacional-8-RPP_Noticias_SJL_tras_per",
       "title": "SJL: tras persecución y enfrentamiento a balazos, la PNP capturó a dos delincuentes que asaltaron un grifo",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -132,7 +327,7 @@
       "summary": "Un delincuente resultó herido y fue trasladado a un centro médico, donde permanece bajo custodia policial."
     },
     {
-      "id": "regional-4-Pachamama_Radio_Puno_Pers",
+      "id": "regional-8-Pachamama_Radio_Puno_Pers",
       "title": "Personal de Neonatología cobra guardias sin trabajar en hospital de Juliaca",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -147,97 +342,7 @@
       "summary": "Hospital Carlos Monge Medrano pagó guardias no ejecutadas en Neonatología, según Contraloría, que detectó irregularidades en cinco trabajadores"
     },
     {
-      "id": "regional-5-Pachamama_Radio_Puno_San_",
-      "title": "San Gabán y Sandia fueron declarados en emergencia por daños causados por intensas lluvias",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/san-gaban-y-sandia-fueron-declarados-en-emergencia-por-danos-causados-por-intensas-lluvias/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2027/01/San-Gaban-y-Sandia-fueron-declarados-en-emergencia-DF.avif",
-      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_San_Gaban_y_Sandia_fueron_declarado.jpg",
-      "date": "2027-01-01T15:39:36",
-      "date_formatted": "Hoy • 3:39 PM",
-      "date_full": "1 de Enero de 2027, 3:39 PM",
-      "timestamp": 1798835976,
-      "summary": "Estado de emergencia incluye a San Gabán y Sandia por lluvias que dañaron viviendas, carreteras y cultivos de las familias afectadas"
-    },
-    {
-      "id": "internacional-2-El_Pais_Internacional_De_",
-      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_De_la_Espriella_anuncia_un_bombarde.jpg",
-      "date": "Fri, 01 Jan 2027 20:37:01 GMT",
-      "date_formatted": "Hoy • 3:37 PM",
-      "date_full": "1 de Enero de 2027, 3:37 PM",
-      "timestamp": 1798835821,
-      "summary": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 del 1 de enero"
-    },
-    {
-      "id": "regional-6-Pachamama_Radio_Puno_Jubi",
-      "title": "Jubilados de municipalidad de Juliaca exigen pago de deuda social a nueva gestión",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/jubilados-de-municipalidad-de-juliaca-exigen-pago-de-deuda-social-a-nueva-gestion/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2027/01/Jubilados-de-municipalidad-de-Juliaca-ERPQ.avif",
-      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Jubilados_de_municipalidad_de_Julia.jpg",
-      "date": "2027-01-01T15:34:34",
-      "date_formatted": "Hoy • 3:34 PM",
-      "date_full": "1 de Enero de 2027, 3:34 PM",
-      "timestamp": 1798835674,
-      "summary": "Manuel Barahona exige al nuevo alcalde de San Román pagar la deuda social y beneficios pendientes a jubilados y trabajadores municipales"
-    },
-    {
-      "id": "regional-7-Pachamama_Radio_Puno_Puno",
-      "title": "Puno: Animalistas piden evitar pirotécnicos en fiestas por inicio de año, Bajada de Reyes y fiestas patronales",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/puno-animalistas-piden-evitar-pirotecnicos-en-fiestas-por-inicio-de-ano-bajada-de-reyes-y-fiestas-patronales/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2027/01/Animalistas-piden-evitar-pirotecnicos-JAC.avif",
-      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Puno_Animalistas_piden_evitar_piro.jpg",
-      "date": "2027-01-01T15:28:34",
-      "date_formatted": "Hoy • 3:28 PM",
-      "date_full": "1 de Enero de 2027, 3:28 PM",
-      "timestamp": 1798835314,
-      "summary": "Animalistas de Puno, liderados por Amaru Moscoso, piden evitar pirotecnia por sus efectos en perros, gatos y aves durante las fiestas"
-    },
-    {
-      "id": "regional-8-Pachamama_Radio_Puno_Cont",
-      "title": "Contraloría detecta perjuicio económico de más de s/ 190 mil en obras de la beneficencia San Román",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Pachamama Radio (Puno)",
-      "url": "https://pachamamaradio.org/contraloria-detecta-perjuicio-economico-de-mas-de-s-190-mil-en-obras-de-la-beneficencia-san-roman/",
-      "image_url": "https://pachamamaradio.org/wp-content/uploads/2026/02/Contraloria-detecta-cargo-irregular-CPR.avif",
-      "local_image": "images/today/2027-01-01_Pachamama_Radio_Puno_Contraloria_detecta_perjuicio_econo.jpg",
-      "date": "2027-01-01T15:22:07",
-      "date_formatted": "Hoy • 3:22 PM",
-      "date_full": "1 de Enero de 2027, 3:22 PM",
-      "timestamp": 1798834927,
-      "summary": "Beneficencia San Román registra perjuicio de S/190.795 en dos proyectos, según Contraloría, que identificó irregularidades en velatorios y cerco perimétrico"
-    },
-    {
-      "id": "nacional-4-RPP_Noticias_Barcelona_vs",
-      "title": "Barcelona vs. Espanyol EN VIVO vía ESPN: ¿a qué hora juegan y dónde ver la fecha 18 de la LaLiga 2026-27?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-espanyol-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-18-laliga-2027-via-espn-disney-partidos-de-hoy-noticia-1725309",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/305730_1944348.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Barcelona_vs_Espanyol_EN_VIVO_via.jpg",
-      "date": "Fri, 01 Jan 2027 15:15:24 -0500",
-      "date_formatted": "Hoy • 3:15 PM",
-      "date_full": "1 de Enero de 2027, 3:15 PM",
-      "timestamp": 1798834524,
-      "summary": "Barcelona visita al Espanyol en el primer derbi catalán del 2027. El equipo de Hansi Flick buscará comenzar el año con una victoria para mantenerse en lo más alto de LaLiga."
-    },
-    {
-      "id": "internacional-1-France_24_en_Espanol_Aval",
+      "id": "internacional-4-France_24_en_Espanol_Aval",
       "title": "Avalanchas en la Cachemira india: más de 70 muertos y una decena de desaparecidos",
       "category": "internacional",
       "category_label": "Internacional",
@@ -252,13 +357,13 @@
       "summary": "Continúan las labores de búsqueda para localizar a posibles supervivientes en la Cachemira india, donde unas nevadas históricas han provocado avalanchas que han causado al menos 72 muertos, mientras que, según las autori..."
     },
     {
-      "id": "nacional-3-RPP_Noticias_Lima_inicia_",
+      "id": "nacional-7-RPP_Noticias_Lima_inicia_",
       "title": "Lima inicia el 2027 con una sensación térmica superior a los 40 °C, reportó el Senamhi",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
       "url": "https://rpp.pe/lima/actualidad/senamhi-lima-inicia-el-2027-con-una-sensacion-termica-superior-a-los-40-0c-noticia-1725310",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/461346_1944349.jpg?imgdimension=look",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/555455_1944354.jpg?imgdimension=look",
       "local_image": "images/today/2027-01-01_RPP_Noticias_Lima_inicia_el_2027_con_una_sensaci.jpg",
       "date": "Fri, 01 Jan 2027 15:00:49 -0500",
       "date_formatted": "Hoy • 3:00 PM",
@@ -267,37 +372,22 @@
       "summary": "El Senamhi informó que sus estaciones en Carabayllo y Puente Piedra, al norte de Lima, reportaron este viernes una sensación térmica superior a los 40 °C."
     },
     {
-      "id": "nacional-9-RPP_Noticias_Robert_Downe",
-      "title": "Robert Downey Jr. revela que 'Avengers: Doomsday' lo ayudó a superar una depresión de siete años",
+      "id": "nacional-3-RPP_Noticias_Yuriel_Celi_",
+      "title": "Yuriel Celi sufrió accidente en la Costa Verde: ¿cuál es el estado de salud del futbolista y de sus acompañantes?",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/celebridades/robert-downey-jr-revela-que-avengers-doomsday-lo-ayudo-a-superar-una-depresion-de-siete-anos-noticia-1725303",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/513251_1944343.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Robert_Downey_Jr_revela_que_Aveng.jpg",
-      "date": "Fri, 01 Jan 2027 14:50:54 -0500",
-      "date_formatted": "Hoy • 2:50 PM",
-      "date_full": "1 de Enero de 2027, 2:50 PM",
-      "timestamp": 1798833054,
-      "summary": "El actor agradeció a los hermanos Russo y a Kevin Feige por darle una nueva oportunidad en Marvel, esta vez como Doctor Doom."
+      "url": "https://rpp.pe/lima/accidentes/yuriel-celi-sufrio-accidente-en-la-costa-verde-cual-es-el-estado-de-salud-del-futbolista-y-de-las-jovenes-que-lo-acompanaban-noticia-1725306",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/053205_1944338.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Yuriel_Celi_sufrio_accidente_en_la.jpg",
+      "date": "Fri, 01 Jan 2027 14:14:39 -0500",
+      "date_formatted": "Hoy • 2:14 PM",
+      "date_full": "1 de Enero de 2027, 2:14 PM",
+      "timestamp": 1798830879,
+      "summary": "La camioneta que conducía futbolista se despistó y chocó con un poste, tras lo cual se incendió. Aparte de Celi, en el coche siniestrado, viajaban dos mujeres."
     },
     {
-      "id": "nacional-8-RPP_Noticias_Cifra_de_hom",
-      "title": "Cifra de homicidios se redujo en 4.1% en el 2026, según el Mininter",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/peru/actualidad/mininter-cifra-de-homicidios-se-redujo-en-41-en-el-2026-noticia-1725301",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/262926_1944337.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Cifra_de_homicidios_se_redujo_en_4.jpg",
-      "date": "Fri, 01 Jan 2027 14:15:16 -0500",
-      "date_formatted": "Hoy • 2:15 PM",
-      "date_full": "1 de Enero de 2027, 2:15 PM",
-      "timestamp": 1798830916,
-      "summary": "De acuerdo con el Ministerio del Interior, se contabilizaron 2 151 homicidios en el 2026; frente a los 2 242 registrados en 2025."
-    },
-    {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Eduardo Quispe anuncia auditoría a gestión de Richard Hancco",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -318,7 +408,7 @@
       "category_label": "Internacional",
       "source": "BBC Mundo",
       "url": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/e399/live/62105a40-0617-11f2-83aa-1be806eb3ef7.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/6b17/live/4bf99b40-0626-11f2-b462-6bbda1ac84cb.jpg",
       "local_image": "images/today/2027-01-01_BBC_Mundo_BBC_Mundo_visita_la_zona_atacada_po.jpg",
       "date": "Fri, 01 Jan 2027 18:56:39 GMT",
       "date_formatted": "Hoy • 1:56 PM",
@@ -327,7 +417,7 @@
       "summary": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponía..."
     },
     {
-      "id": "internacional-2-France_24_en_Espanol_Colo",
+      "id": "internacional-5-France_24_en_Espanol_Colo",
       "title": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
       "category": "internacional",
       "category_label": "Internacional",
@@ -342,7 +432,7 @@
       "summary": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen paramilitar en La Guaj..."
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Ataq",
+      "id": "internacional-6-France_24_en_Espanol_Ataq",
       "title": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día de 2027",
       "category": "internacional",
       "category_label": "Internacional",
@@ -357,7 +447,7 @@
       "summary": "Los palestinos de Gaza vivieron un sombrío inicio de 2027, marcado por nuevos ataques de Israel, que se repiten a diario pese al cese al fuego que rige desde octubre de 2025. Según la Defensa Civil gazatí y fuentes sanit..."
     },
     {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Eduardo Quispe Pandia asume como gobernador y juramenta a vicegobernadora y 20 consejeros regionales",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -372,7 +462,7 @@
       "summary": "“Por Dios, por la patria, por mi región de Puno y por nuestras naciones quechuas y aimaras, sí juro”, así juramentó Eduardo"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_La_t",
+      "id": "internacional-7-France_24_en_Espanol_La_t",
       "title": "La tormenta Éric deja a 400.000 hogares sin electricidad en Francia y provoca alteraciones en el transporte",
       "category": "internacional",
       "category_label": "Internacional",
@@ -402,7 +492,22 @@
       "summary": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla"
     },
     {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "internacional-2-El_Pais_Internacional_Cub",
+      "title": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20270101/1254704_173337_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20270101/1254704_173337_video_1800.mp4",
+      "date": "Fri, 01 Jan 2027 17:32:52 GMT",
+      "date_formatted": "Hoy • 12:32 PM",
+      "date_full": "1 de Enero de 2027, 12:32 PM",
+      "timestamp": 1798824772,
+      "summary": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar"
+    },
+    {
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Jorge Zúñiga abre diálogo con Keiko Fujimori y anuncia primeros proyectos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -417,7 +522,7 @@
       "summary": "Durante su primer mensaje como alcalde, la autoridad edil de la Municipalidad Provincial de Puno (MPP), Jorge Zúñiga Pineda, dijo que tras"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Jorge Zúñiga juramenta y asume Alcaldía de Puno",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -432,22 +537,7 @@
       "summary": "“Por mi pueblo, por mi ciudad natal, por mi país, por todos los ciudadanos que han depositado la confianza, sí juro”; así"
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_A_un",
-      "title": "A un año de la intervención de Estados Unidos en Venezuela, ¿qué cambió para los venezolanos?",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-a-un-a%C3%B1o-de-la-intervenci%C3%B3n-de-estados-unidos-en-venezuela-qu%C3%A9-cambi%C3%B3-para-los-venezolanos",
-      "image_url": "https://s.france24.com/media/display/d372f294-c72c-11f1-9a97-e362370cce2e/w:1024/p:16x9/2026-10-10T175105Z-270164830-RC2A0OAARYM5-RTRMADP-3-VENEZUELA-POLITICS.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_A_un_ano_de_la_intervencion_de_Esta.jpg",
-      "date": "Fri, 01 Jan 2027 16:56:50 GMT",
-      "date_formatted": "Hoy • 11:56 AM",
-      "date_full": "1 de Enero de 2027, 11:56 AM",
-      "timestamp": 1798822610,
-      "summary": "Doce meses después del operativo militar estadounidense que sacó a Nicolás Maduro del poder, el 81,6% de los venezolanos califica de \"mala o muy mala\" la situación financiera de su hogar, según una encuesta de Meganálisi..."
-    },
-    {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Gobierno declara en emergencia a 41 distritos de Puno por peligro ante lluvias",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -477,7 +567,7 @@
       "summary": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados."
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Gobierno declara en emergencia por desastre a San Gabán y Sandia",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -492,37 +582,7 @@
       "summary": "El gobierno de Keiko Fujimori ha declarado en estado de emergencia los distritos de San Gabán y Sandia, por desastre ante impacto"
     },
     {
-      "id": "internacional-6-France_24_en_Espanol_Isra",
-      "title": "Israel mata a 18 palestinos en Gaza y Hamás acusa a Eisenkot de \"intensificar el genocidio\"",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
-      "image_url": "https://s.france24.com/media/display/731d24a0-05f7-11f2-8a3e-595a5dbdf734/w:1024/p:16x9/FOTO-PORTADA-GAZA-FUNERAL-KHALILI-GAZA-1-ENERO.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Israel_mata_a_18_palestinos_en_Gaza.jpg",
-      "date": "Fri, 01 Jan 2027 16:09:10 GMT",
-      "date_formatted": "Hoy • 11:09 AM",
-      "date_full": "1 de Enero de 2027, 11:09 AM",
-      "timestamp": 1798819750,
-      "summary": "En el primer día del año, los ataques israelíes, en vulneración del alto el fuego que rige, causaron al menos 18 muertos, entre ellos dos niños, en distintos puntos de la Franja de Gaza. Se trata de la jornada más mortíf..."
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_Fran",
-      "title": "¡France 24 les desea un feliz Año Nuevo 2027!",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20270101-france-24-les-desea-un-feliz-a%C3%B1o-nuevo-2027",
-      "image_url": "https://s.france24.com/media/display/25b2cbcc-05fa-11f2-8ea4-c96e65c7c051/w:1024/p:16x9/capture-f3a8b645.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_France_24_les_desea_un_feliz_Ano_N.jpg",
-      "date": "Fri, 01 Jan 2027 15:46:07 GMT",
-      "date_formatted": "Hoy • 10:46 AM",
-      "date_full": "1 de Enero de 2027, 10:46 AM",
-      "timestamp": 1798818367,
-      "summary": "Gracias por estar con France 24 durante el intenso año que fue 2026.🌟 En el 2027, seguiremos de cerca las noticias, trayéndoles lo último en nuestros canales de televisión, nuestra página web, nuestra aplicación móvil y ..."
-    },
-    {
-      "id": "nacional-2-RPP_Noticias_Caso_Hermano",
+      "id": "nacional-9-RPP_Noticias_Caso_Hermano",
       "title": "Caso Hermanos Guerrero: dictan cadena perpetua a dos implicados en el asesinato de la cantante Thalía Manrique",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -552,21 +612,6 @@
       "summary": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?"
     },
     {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Puno: Deflagración de balón de gas deja a mujer con quemaduras",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2027/01/01/puno-deflagracion-de-balon-de-gas-deja-a-mujer-con-quemaduras/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/FOTOS-NOTAS-DSF-2027-01-01T100233.541.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Puno_Deflagracion_de_balon_de_gas.jpg",
-      "date": "2027-01-01T10:03:07",
-      "date_formatted": "Hoy • 10:03 AM",
-      "date_full": "1 de Enero de 2027, 10:03 AM",
-      "timestamp": 1798815787,
-      "summary": "Una mujer sufrió quemaduras de segundo grado en el rostro y ambas manos luego de que un balón de gas ocasionara una"
-    },
-    {
       "id": "internacional-5-BBC_Mundo_Por_que_los_cie",
       "title": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
       "category": "internacional",
@@ -582,34 +627,19 @@
       "summary": "Los expertos, en su mayoría físicos, acordaron poner fin al uso de los segundos intercalares debido a los desafíos que suponían para las infraestructuras digitales y al avance de relojes más precisos."
     },
     {
-      "id": "internacional-3-El_Pais_Internacional_Con",
-      "title": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/3GVT3FBVQZFUJOUJYA53MUCHSQ.jpg?auth=d78bc9de73b444cd6baca7f4a619b6f6329216cf5a503558f19e47dccd7c032d",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Concierto_de_Ano_Nuevo_2027_Tugan.jpg",
-      "date": "Fri, 01 Jan 2027 13:12:20 GMT",
-      "date_formatted": "Hoy • 8:12 AM",
-      "date_full": "1 de Enero de 2027, 8:12 AM",
-      "timestamp": 1798809140,
-      "summary": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons"
-    },
-    {
-      "id": "nacional-6-RPP_Noticias_Temblor_en_C",
-      "title": "Temblor en Chile hoy 1 de enero: Epicentro del sismo según CSN",
+      "id": "nacional-6-RPP_Noticias_Corte_de_agu",
+      "title": "Corte de agua en Lima hoy 01 de enero: Distritos y horarios afectados",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
       "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-1-de-enero-epicentro-del-sismo-segun-csn-live-3786",
-      "image_url": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Temblor_en_Chile_hoy_1_de_enero_Ep.jpg",
-      "date": "Fri, 01 Jan 2027 08:09:45 -0500",
-      "date_formatted": "Hoy • 8:09 AM",
-      "date_full": "1 de Enero de 2027, 8:09 AM",
-      "timestamp": 1798808985,
-      "summary": "¿Cuál fue el último Temblor en Chile hoy 1 de enero y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-01-de-enero-distritos-y-horarios-afectados-noticia-1725260",
+      "image_url": "https://f.rpp-noticias.io/2025/03/06/022702_1714109.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Corte_de_agua_en_Lima_hoy_01_de_ene.jpg",
+      "date": "Fri, 01 Jan 2027 09:00:38 -0500",
+      "date_formatted": "Hoy • 9:00 AM",
+      "date_full": "1 de Enero de 2027, 9:00 AM",
+      "timestamp": 1798812038,
+      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
     },
     {
       "id": "internacional-2-BBC_Mundo_No_quiero_bomba",
@@ -627,22 +657,7 @@
       "summary": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68."
     },
     {
-      "id": "nacional-5-RPP_Noticias_Precio_del_d",
-      "title": "Precio del dólar Perú y tipo de cambio hoy 01 de enero del 2027",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-01-de-enero-del-2027-noticia-1725243",
-      "image_url": "https://f.rpp-noticias.io/2025/08/25/423342_1784718.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Precio_del_dolar_Peru_y_tipo_de_cam.jpg",
-      "date": "Fri, 01 Jan 2027 06:05:39 -0500",
-      "date_formatted": "Hoy • 6:05 AM",
-      "date_full": "1 de Enero de 2027, 6:05 AM",
-      "timestamp": 1798801539,
-      "summary": "En Perú, el tipo de cambio para hoy viernes 01 de enero es de  S/3.48 según el Banco Central de Reserva Del Perú."
-    },
-    {
-      "id": "internacional-6-El_Pais_Internacional_And",
+      "id": "internacional-8-El_Pais_Internacional_And",
       "title": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
       "category": "internacional",
       "category_label": "Internacional",
@@ -672,7 +687,7 @@
       "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana."
     },
     {
-      "id": "nacional-7-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy viernes 01 de enero 2027",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -685,6 +700,21 @@
       "date_full": "1 de Enero de 2027, 4:00 AM",
       "timestamp": 1798794045,
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
+    },
+    {
+      "id": "internacional-5-El_Pais_Internacional_Chi",
+      "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/KPVCDXKUAZLHBAMNF5FYVRZYVQ.jpg?auth=9681dddee76bd7d92f9e053f96193a1c4831c858ec3d427e0a8aee73d179d9ed",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_China_respondera_con_contramedidas.jpg",
+      "date": "Fri, 01 Jan 2027 07:40:57 GMT",
+      "date_formatted": "Hoy • 2:40 AM",
+      "date_full": "1 de Enero de 2027, 2:40 AM",
+      "timestamp": 1798789257,
+      "summary": "El Ministerio de Comercio chino califica la ley que prohíbe coches chinos en EE UU hasta 2042 de “unilateral y proteccionista”"
     },
     {
       "id": "internacional-3-BBC_Mundo_Los_expertos_qu",
@@ -700,21 +730,6 @@
       "date_full": "31 de Diciembre de 2026, 11:58 PM",
       "timestamp": 1798779495,
       "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?"
-    },
-    {
-      "id": "internacional-8-El_Pais_Internacional_Rub",
-      "title": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/NX2CGDPPY5A5BCBIZYKT3LLJGU.jpg?auth=9c5407c477cc0a484dc542f2cc567c216136728e661287673071b81bc1233e3c",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Ruben_el_joven_obligado_a_matricul.jpg",
-      "date": "Fri, 01 Jan 2027 04:30:01 GMT",
-      "date_formatted": "31 Dic • 11:30 PM",
-      "date_full": "31 de Diciembre de 2026, 11:30 PM",
-      "timestamp": 1798777801,
-      "summary": "Los padres del joven, que recibió un premio de manos de la Reina, llegaron a estar imputados por negarse a aceptar su salida de la enseñanza ordinaria"
     },
     {
       "id": "regional-1-Diario_Los_Andes_Puno_DIA",
@@ -747,7 +762,7 @@
       "summary": "DIARIO LOS ANDES PUNO: 01/01/27"
     },
     {
-      "id": "internacional-4-El_Pais_Internacional_A_l",
+      "id": "internacional-7-El_Pais_Internacional_A_l",
       "title": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
       "category": "internacional",
       "category_label": "Internacional",
@@ -762,7 +777,7 @@
       "summary": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo"
     },
     {
-      "id": "internacional-5-El_Pais_Internacional_Cam",
+      "id": "internacional-6-El_Pais_Internacional_Cam",
       "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
       "category": "internacional",
       "category_label": "Internacional",
@@ -775,21 +790,6 @@
       "date_full": "31 de Diciembre de 2026, 7:11 PM",
       "timestamp": 1798762294,
       "summary": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando ll..."
-    },
-    {
-      "id": "internacional-7-El_Pais_Internacional_El_",
-      "title": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html",
-      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254599_184334_video_1800.mp4",
-      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254599_184334_video_1800.mp4",
-      "date": "Thu, 31 Dec 2026 23:00:53 GMT",
-      "date_formatted": "31 Dic • 6:00 PM",
-      "date_full": "31 de Diciembre de 2026, 6:00 PM",
-      "timestamp": 1798758053,
-      "summary": "La presentadora, en homenaje a la Asociación Española Contra el Cáncer, se ha unido a la firma Isabel Sanchís y a AITEX para lucir un estilismo con cuatro piezas y las luces LED como protagonistas, que ha requerido más d..."
     },
     {
       "id": "regional-3-Diario_Los_Andes_Puno_Tra",
