@@ -1,14 +1,14 @@
 {
   "title": "Observatorio para Chabely",
   "date": "2027-01-01",
-  "updated_at": "1 de Enero de 2027 a las 4:51 PM (Hora Perú)",
-  "updated_at_iso": "2027-01-01T16:51:55.543747-05:00",
+  "updated_at": "1 de Enero de 2027 a las 6:54 PM (Hora Perú)",
+  "updated_at_iso": "2027-01-01T18:54:47.631997-05:00",
   "stats": {
-    "total": 58,
+    "total": 53,
     "portadas": 3,
-    "regional": 24,
-    "nacional": 9,
-    "internacional": 22
+    "regional": 21,
+    "nacional": 8,
+    "internacional": 21
   },
   "media": [
     {
@@ -23,7 +23,7 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798840315,
+      "timestamp": 1798847687,
       "summary": "Primera plana y portada oficial del diario El Comercio (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
@@ -38,7 +38,7 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798840315,
+      "timestamp": 1798847687,
       "summary": "Primera plana y portada oficial del diario La República (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
@@ -53,26 +53,221 @@
       "date": "2027-01-01",
       "date_formatted": "Hoy • Edición Impresa",
       "date_full": "Edición del 1 de Enero de 2027",
-      "timestamp": 1798840315,
+      "timestamp": 1798847687,
       "summary": "Primera plana y portada oficial del diario Líbero (Perú) correspondiente al 1 de Enero de 2027."
     },
     {
-      "id": "internacional-3-El_Pais_Internacional_De_",
-      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
+      "id": "nacional-2-RPP_Noticias_EE_UU_e_Isra",
+      "title": "EE. UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/mundo/actualidad/eeuu-e-israel-lanzan-nuevos-ataques-a-gran-escala-contra-iran-segun-axios-noticia-1725327",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/462546_1944395.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_EE_UU_e_Israel_lanzan_nuevos_ataq.jpg",
+      "date": "Fri, 01 Jan 2027 18:31:22 -0500",
+      "date_formatted": "Hoy • 6:31 PM",
+      "date_full": "1 de Enero de 2027, 6:31 PM",
+      "timestamp": 1798846282,
+      "summary": "Los medios oficiales iraníes han informado este viernes de numerosas explosiones en la capital, Teherán, y en otras ciudades del país."
+    },
+    {
+      "id": "internacional-1-BBC_Mundo_EE_UU_e_Israel_",
+      "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg",
+      "local_image": "images/today/2027-01-01_BBC_Mundo_EE_UU_e_Israel_lanzan_nuevos_ataqu.jpg",
+      "date": "Fri, 01 Jan 2027 23:31:14 GMT",
+      "date_formatted": "Hoy • 6:31 PM",
+      "date_full": "1 de Enero de 2027, 6:31 PM",
+      "timestamp": 1798846274,
+      "summary": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares."
+    },
+    {
+      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "title": "Naufragio de embarcación fluvial deja al menos tres fallecidos en San Martín",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2027/01/01/naufragio-de-embarcacion-fluvial-deja-al-menos-tres-fallecidos-en-san-martin/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/IMG_20270101_183048_800_x_533_pixel.jpg",
+      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Naufragio_de_embarcacion_fluvial_d.jpg",
+      "date": "2027-01-01T18:31:10",
+      "date_formatted": "Hoy • 6:31 PM",
+      "date_full": "1 de Enero de 2027, 6:31 PM",
+      "timestamp": 1798846270,
+      "summary": "Al menos tres personas perdieron la vida este viernes tras el naufragio de una embarcación fluvial que había partido de Juanjuí con"
+    },
+    {
+      "id": "internacional-3-El_Pais_Internacional_Cub",
+      "title": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente",
       "category": "internacional",
       "category_label": "Internacional",
       "source": "El País Internacional",
-      "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/OBDAJHQLB5EX7IOEHNPBKIEMCU.jpg?auth=3aa9242cf7d884530b7a2e12fc30a15d6b5c323aebdb0efa5bd115de30d4cbdd",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_De_la_Espriella_anuncia_un_bombarde.jpg",
-      "date": "Fri, 01 Jan 2027 21:48:20 GMT",
-      "date_formatted": "Hoy • 4:48 PM",
-      "date_full": "1 de Enero de 2027, 4:48 PM",
-      "timestamp": 1798840100,
-      "summary": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 del 1 de enero"
+      "url": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/L7RHINWZZFODRDTBAW5O6BPRMU.jpg?auth=862a5d46db351e926a54d5a8f051024398eb7decc7f1136cfe092478d093a7c1",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Cuba_amplio_su_programa_de_drones_t.jpg",
+      "date": "Fri, 01 Jan 2027 23:28:31 GMT",
+      "date_formatted": "Hoy • 6:28 PM",
+      "date_full": "1 de Enero de 2027, 6:28 PM",
+      "timestamp": 1798846111,
+      "summary": "Lo precisaron en una carta al Congreso, en la que parecen querer reforzar la justificación ofrecida por Trump para la acción militar del lunes pasado en La Habana"
     },
     {
-      "id": "internacional-1-France_24_en_Espanol_Term",
+      "id": "internacional-1-France_24_en_Espanol_Colo",
+      "title": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/video/20270101-colombia-inicia-2027-entre-bombardeos-y-atentados-la-seguridad-bajo-presi%C3%B3n",
+      "image_url": "https://s.france24.com/media/display/b2cc7a8a-0636-11f2-93d0-595a5dbdf734/w:1024/p:16x9/ES-20270101-170136-170333-CS.jpg",
+      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Colombia_inicia_2027_entre_bombarde.jpg",
+      "date": "Fri, 01 Jan 2027 23:08:56 GMT",
+      "date_formatted": "Hoy • 6:08 PM",
+      "date_full": "1 de Enero de 2027, 6:08 PM",
+      "timestamp": 1798844936,
+      "summary": "Colombia comenzó el 2027 marcada por dos episodios de violencia. Un bombardeo ordenado por el presidente Abelardo de la Espriella contra las Autodefensas Conquistadoras de la Sierra Nevada, en La Guajira, dejó más de 20 ..."
+    },
+    {
+      "id": "internacional-2-France_24_en_Espanol_En_d",
+      "title": "En directo: EE. UU. e Israel conducen ataque en Irán dirigido al líder supremo Mojtaba Jamenei, según 'Axios'",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "France 24 en Español",
+      "url": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+      "image_url": "https://s.france24.com/media/display/a6c6cda2-0637-11f2-adcc-59ec80bf33d0/w:1024/p:16x9/AP27001471451475.jpg",
+      "local_image": "images/today/2027-01-01_France_24_en_Espanol_En_directo_EE_UU_e_Israel_conduc.jpg",
+      "date": "Fri, 01 Jan 2027 23:06:47 GMT",
+      "date_formatted": "Hoy • 6:06 PM",
+      "date_full": "1 de Enero de 2027, 6:06 PM",
+      "timestamp": 1798844807,
+      "summary": "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal. En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en un aparente intento ..."
+    },
+    {
+      "id": "internacional-1-El_Pais_Internacional_EE_",
+      "title": "EE UU e Israel lanzan una nueva ola de ataques contra Irán",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/LK3LQUUK3NNFVB7YJXSL356JNY.jpg?auth=99016048d02e374d2ed8381abfcbf93e54d0304a35f9f9b9e3aab6fa6b0ed10a",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_EE_UU_e_Israel_lanzan_una_nueva_ola.jpg",
+      "date": "Fri, 01 Jan 2027 23:05:11 GMT",
+      "date_formatted": "Hoy • 6:05 PM",
+      "date_full": "1 de Enero de 2027, 6:05 PM",
+      "timestamp": 1798844711,
+      "summary": "Teherán responde con lanzamientos de misiles contra Israel, que cierra su espacio aéreo"
+    },
+    {
+      "id": "nacional-4-RPP_Noticias_Universitari",
+      "title": "Universitario vs. Deportivo Soan EN VIVO: ¿a qué hora juegan y dónde ver la fecha 1 de la fase 2 de la Liga Peruana de Vóley?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/voley/mas-voley/universitario-vs-deportivo-soan-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2026-via-latina-partidos-de-hoy-noticia-1725321",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/074607_1944390.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Universitario_vs_Deportivo_Soan_EN.jpg",
+      "date": "Fri, 01 Jan 2027 18:04:53 -0500",
+      "date_formatted": "Hoy • 6:04 PM",
+      "date_full": "1 de Enero de 2027, 6:04 PM",
+      "timestamp": 1798844693,
+      "summary": "Las 'Pumas' vuelven a la competencia frente a Deportivo Soan, con el objetivo de mejorar su posición en la tabla y comenzar el 2027 con una victoria. Conoce todos los detalles del encuentro."
+    },
+    {
+      "id": "nacional-3-RPP_Noticias_Piura_vecino",
+      "title": "Piura: vecinos piden ayuda para drenar el agua tras el incremento de la inundación en la urbanización Santa Rosa",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/rotafono/eventos-naturales/piura-vecinos-piden-ayuda-para-drenar-el-agua-tras-el-incremento-de-la-inundacion-en-la-urbanizacion-santa-rosa-noticia-1725322",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/423942_1944386.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Piura_vecinos_piden_ayuda_para_dre.jpg",
+      "date": "Fri, 01 Jan 2027 18:01:49 -0500",
+      "date_formatted": "Hoy • 6:01 PM",
+      "date_full": "1 de Enero de 2027, 6:01 PM",
+      "timestamp": 1798844509,
+      "summary": "Rotafono de RPP | Los vecinos hicieron un llamado a las autoridades del Gobierno Regional de Piura y a la Municipalidad de Castilla para que acudan a la zona y lleven motobombas y equipos especializados que permitan dren..."
+    },
+    {
+      "id": "nacional-5-RPP_Noticias_Nuevo_gobern",
+      "title": "Nuevo gobernador regional de Ica: \"No tenemos pruebas rápidas para el dengue, no hay reactivos en los hospitales\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/peru/actualidad/nuevo-gobernador-regional-de-ica-no-tenemos-pruebas-rapidas-para-el-dengue-no-hay-reactivos-en-los-hospitales-noticia-1725325",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/090309_1944393.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Nuevo_gobernador_regional_de_Ica.jpg",
+      "date": "Fri, 01 Jan 2027 18:00:50 -0500",
+      "date_formatted": "Hoy • 6:00 PM",
+      "date_full": "1 de Enero de 2027, 6:00 PM",
+      "timestamp": 1798844450,
+      "summary": "Juan Mendoza señaló que priorizará el sector salud, durante sus primeros meses de gestión, con el objetivo de combatir el dengue."
+    },
+    {
+      "id": "nacional-8-RPP_Noticias_Virna_Flores",
+      "title": "Virna Flores anunció el fallecimiento de su padre en vísperas de Año Nuevo: \"Hasta que nos volvamos a encontrar\"",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/famosos/farandula/virna-flores-anuncio-el-fallecimiento-de-su-padre-en-visperas-de-ano-nuevo-noticia-1725318",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/092309_1944380.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Virna_Flores_anuncio_el_fallecimien.jpg",
+      "date": "Fri, 01 Jan 2027 17:55:19 -0500",
+      "date_formatted": "Hoy • 5:55 PM",
+      "date_full": "1 de Enero de 2027, 5:55 PM",
+      "timestamp": 1798844119,
+      "summary": "A través de Instagram, la actriz de Al fondo hay sitio acompañó su despedida con fotos familiares y una extensa carta dedicada a su progenitor."
+    },
+    {
+      "id": "nacional-7-RPP_Noticias_San_Martin_v",
+      "title": "San Martín vs. Atenea EN VIVO: ¿a qué hora juegan y dónde ver la fecha 1 de la fase 2 de la Liga Peruana de Vóley?",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317",
+      "image_url": "https://f.rpp-noticias.io/2027/01/01/240824_1944371.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_San_Martin_vs_Atenea_EN_VIVO_a_q.jpg",
+      "date": "Fri, 01 Jan 2027 17:48:46 -0500",
+      "date_formatted": "Hoy • 5:48 PM",
+      "date_full": "1 de Enero de 2027, 5:48 PM",
+      "timestamp": 1798843726,
+      "summary": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador."
+    },
+    {
+      "id": "internacional-6-BBC_Mundo_De_la_Espriella",
+      "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/5158/live/8c8bdd80-0630-11f2-8aea-8981566a1aef.jpg",
+      "local_image": "images/today/2027-01-01_BBC_Mundo_De_la_Espriella_redobla_su_ofensiva.jpg",
+      "date": "Fri, 01 Jan 2027 22:19:27 GMT",
+      "date_formatted": "Hoy • 5:19 PM",
+      "date_full": "1 de Enero de 2027, 5:19 PM",
+      "timestamp": 1798841967,
+      "summary": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira."
+    },
+    {
+      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "title": "Verónika Mendoza asume el Gobierno Regional del Cusco y promete recuperar la confianza ciudadana",
+      "category": "regional",
+      "category_label": "Regional (Puno)",
+      "source": "Diario Sin Fronteras (Puno)",
+      "url": "https://diariosinfronteras.com.pe/2027/01/01/veronika-mendoza-asume-el-gobierno-regional-del-cusco-y-promete-recuperar-la-confianza-ciudadana/",
+      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/IMG_20270101_165509_800_x_533_pixel.jpg",
+      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Veronika_Mendoza_asume_el_Gobierno.jpg",
+      "date": "2027-01-01T17:07:33",
+      "date_formatted": "Hoy • 5:07 PM",
+      "date_full": "1 de Enero de 2027, 5:07 PM",
+      "timestamp": 1798841253,
+      "summary": "Verónika Mendoza asumió este viernes 1 de enero el cargo de gobernadora regional del Cusco, tras ganar las elecciones regionales de 2026"
+    },
+    {
+      "id": "internacional-3-France_24_en_Espanol_Term",
       "title": "Termina la tregua entre Rusia y Ucrania, con acusaciones cruzadas de violaciones y seis víctimas civiles",
       "category": "internacional",
       "category_label": "Internacional",
@@ -87,22 +282,7 @@
       "summary": "Aunque no se registraron ataques a gran escala durante las 48 horas de cese al fuego de fin de año, Ucrania y Rusia se acusaron mutuamente de miles de infracciones a la tregua, sobre todo por uso de drones y disparos de ..."
     },
     {
-      "id": "nacional-1-RPP_Noticias_Ano_Nuevo_si",
-      "title": "Año Nuevo sin ansiedad: cómo plantearte metas para el 2027 sin caer en la frustración",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/ano-nuevo-sin-ansiedad-como-plantearte-metas-para-el-2027-sin-caer-en-la-frustracion-noticia-1725302",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/1944330metas2.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Ano_Nuevo_sin_ansiedad_como_plante.jpg",
-      "date": "Fri, 01 Jan 2027 16:36:37 -0500",
-      "date_formatted": "Hoy • 4:36 PM",
-      "date_full": "1 de Enero de 2027, 4:36 PM",
-      "timestamp": 1798839397,
-      "summary": "Se recomienda establecer objetivos realistas y cambios graduales para que los propósitos de Año Nuevo no sean una presión emocional."
-    },
-    {
-      "id": "regional-1-Diario_Sin_Fronteras_Puno",
+      "id": "regional-3-Diario_Sin_Fronteras_Puno",
       "title": "Alcalde de San Juan de Siguas fue detenido por presuntamente conducir ebrio horas antes de juramentar",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -117,22 +297,7 @@
       "summary": "Elard Valencia Obando, alcalde de San Juan de Siguas, fue intervenido durante la madrugada del 1 de enero por efectivos de la"
     },
     {
-      "id": "nacional-2-RPP_Noticias_Paolo_Guerre",
-      "title": "Paolo Guerrero cumple 43 años y el fútbol sudamericano se rinde ante su trayectoria",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/futbol/descentralizado/paolo-guerrero-cumple-43-anos-los-homenajes-de-alianza-lima-conmebol-y-la-seleccion-peruana-noticia-1725311",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/134413_1944353.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Paolo_Guerrero_cumple_43_anos_y_el.jpg",
-      "date": "Fri, 01 Jan 2027 16:23:31 -0500",
-      "date_formatted": "Hoy • 4:23 PM",
-      "date_full": "1 de Enero de 2027, 4:23 PM",
-      "timestamp": 1798838611,
-      "summary": "El máximo goleador histórico de la Blanquirroja recibió reconocimientos en su cumpleaños, que llega poco después de conquistar un título especial con Alianza Lima."
-    },
-    {
-      "id": "internacional-2-France_24_en_Espanol_Rein",
+      "id": "internacional-4-France_24_en_Espanol_Rein",
       "title": "Reino Unido prohíbe la venta de tabaco a los nacidos desde 2009: jóvenes, divididos ante la medida",
       "category": "internacional",
       "category_label": "Internacional",
@@ -192,21 +357,6 @@
       "summary": "Asalto en Coata a trabajadores de Caja Los Andes habría dejado un robo de hasta S/100 mil y genera reclamos por la demora policial"
     },
     {
-      "id": "nacional-4-RPP_Noticias_Cuba_reconoc",
-      "title": "Cuba reconoce fabricar drones en instalación atacada pero asegura que son \"defensivos\"",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/mundo/latinoamerica/cuba-reconoce-fabricar-drones-en-instalacion-atacada-pero-asegura-que-son-defensivos-noticia-1725313",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/052205_1944356.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Cuba_reconoce_fabricar_drones_en_in.jpg",
-      "date": "Fri, 01 Jan 2027 16:01:31 -0500",
-      "date_formatted": "Hoy • 4:01 PM",
-      "date_full": "1 de Enero de 2027, 4:01 PM",
-      "timestamp": 1798837291,
-      "summary": "Desde el gobierno cubano descartaron que las aeronaves tengan carácter agresivo u ofensivo y solo tienen alcanzan unos 10 kilómetros, así como que sus capacidades son muy limitadas."
-    },
-    {
       "id": "regional-4-Pachamama_Radio_Puno_Dipu",
       "title": "Diputado César Tito anuncia que impulsará la interpelación al ministro de Transportes por tragedia en San Gabán",
       "category": "regional",
@@ -237,7 +387,7 @@
       "summary": "Matrícula escolar en Juliaca no exige pagos de APAFA para ratificar estudiantes, aclara UGEL San Román ante padres de familia"
     },
     {
-      "id": "internacional-3-France_24_en_Espanol_Suiz",
+      "id": "internacional-5-France_24_en_Espanol_Suiz",
       "title": "Suiza recuerda a las 41 víctimas del incendio en la discoteca Constellation un año después",
       "category": "internacional",
       "category_label": "Internacional",
@@ -267,21 +417,6 @@
       "summary": "Año de la Cabra 2027 impulsa ventas en el jirón Moquegua de Juliaca con cábalas, amuletos y figuras desde S/5 hasta S/200"
     },
     {
-      "id": "internacional-4-El_Pais_Internacional_Tru",
-      "title": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/7WQCWDT2QZPEDHI7OSCXZYHPKA.jpg?auth=c2d0c9b2099f6bd87df51caae852669ccc5af2c5feff8ac1b62e834aa422d921",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Trump_intensifica_la_presion_comerc.jpg",
-      "date": "Fri, 01 Jan 2027 20:52:31 GMT",
-      "date_formatted": "Hoy • 3:52 PM",
-      "date_full": "1 de Enero de 2027, 3:52 PM",
-      "timestamp": 1798836751,
-      "summary": "El mandatario anuncia un alza a los aranceles de vehículos y componentes  de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años"
-    },
-    {
       "id": "regional-7-Pachamama_Radio_Puno_Muni",
       "title": "Municipalidad de San Román inaugura obra inconclusa en Juliaca con 88.44% de avance",
       "category": "regional",
@@ -297,7 +432,7 @@
       "summary": "Complejo La Capilla en Juliaca fue inaugurado con 88.44% de avance físico y más de S/1.15 millones pendientes de ejecución"
     },
     {
-      "id": "regional-2-Diario_Sin_Fronteras_Puno",
+      "id": "regional-4-Diario_Sin_Fronteras_Puno",
       "title": "Alcaldesa electa de Sumbilca fallece el día en que debía asumir el cargo",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -310,21 +445,6 @@
       "date_full": "1 de Enero de 2027, 3:48 PM",
       "timestamp": 1798836535,
       "summary": "Judit Nanci Rojas de la Cruz, alcaldesa electa del distrito de Sumbilca, en la provincia de Huaral, región Lima, falleció este viernes"
-    },
-    {
-      "id": "nacional-8-RPP_Noticias_SJL_tras_per",
-      "title": "SJL: tras persecución y enfrentamiento a balazos, la PNP capturó a dos delincuentes que asaltaron un grifo",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/policiales/san-juan-de-lurigancho-tras-un-intercambio-de-disparos-la-policia-capturo-a-dos-delincuentes-tras-robar-un-grifo-jicamarca-noticia-1725308",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/473647_1944352.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_SJL_tras_persecucion_y_enfrentamie.jpg",
-      "date": "Fri, 01 Jan 2027 15:45:48 -0500",
-      "date_formatted": "Hoy • 3:45 PM",
-      "date_full": "1 de Enero de 2027, 3:45 PM",
-      "timestamp": 1798836348,
-      "summary": "Un delincuente resultó herido y fue trasladado a un centro médico, donde permanece bajo custodia policial."
     },
     {
       "id": "regional-8-Pachamama_Radio_Puno_Pers",
@@ -342,52 +462,7 @@
       "summary": "Hospital Carlos Monge Medrano pagó guardias no ejecutadas en Neonatología, según Contraloría, que detectó irregularidades en cinco trabajadores"
     },
     {
-      "id": "internacional-4-France_24_en_Espanol_Aval",
-      "title": "Avalanchas en la Cachemira india: más de 70 muertos y una decena de desaparecidos",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20270101-avalanchas-en-la-cachemira-india-m%C3%A1s-de-70-muertos-y-una-decena-de-desaparecidos",
-      "image_url": "https://s.france24.com/media/display/bce08386-061d-11f2-9220-b345180e84f4/w:1024/p:16x9/AFP-20270101-E3RA88P-v1-HighRes-IndiaKashmirAvalanche.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Avalanchas_en_la_Cachemira_india_m.jpg",
-      "date": "Fri, 01 Jan 2027 20:13:54 GMT",
-      "date_formatted": "Hoy • 3:13 PM",
-      "date_full": "1 de Enero de 2027, 3:13 PM",
-      "timestamp": 1798834434,
-      "summary": "Continúan las labores de búsqueda para localizar a posibles supervivientes en la Cachemira india, donde unas nevadas históricas han provocado avalanchas que han causado al menos 72 muertos, mientras que, según las autori..."
-    },
-    {
-      "id": "nacional-7-RPP_Noticias_Lima_inicia_",
-      "title": "Lima inicia el 2027 con una sensación térmica superior a los 40 °C, reportó el Senamhi",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/actualidad/senamhi-lima-inicia-el-2027-con-una-sensacion-termica-superior-a-los-40-0c-noticia-1725310",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/555455_1944354.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Lima_inicia_el_2027_con_una_sensaci.jpg",
-      "date": "Fri, 01 Jan 2027 15:00:49 -0500",
-      "date_formatted": "Hoy • 3:00 PM",
-      "date_full": "1 de Enero de 2027, 3:00 PM",
-      "timestamp": 1798833649,
-      "summary": "El Senamhi informó que sus estaciones en Carabayllo y Puente Piedra, al norte de Lima, reportaron este viernes una sensación térmica superior a los 40 °C."
-    },
-    {
-      "id": "nacional-3-RPP_Noticias_Yuriel_Celi_",
-      "title": "Yuriel Celi sufrió accidente en la Costa Verde: ¿cuál es el estado de salud del futbolista y de sus acompañantes?",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/accidentes/yuriel-celi-sufrio-accidente-en-la-costa-verde-cual-es-el-estado-de-salud-del-futbolista-y-de-las-jovenes-que-lo-acompanaban-noticia-1725306",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/053205_1944338.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Yuriel_Celi_sufrio_accidente_en_la.jpg",
-      "date": "Fri, 01 Jan 2027 14:14:39 -0500",
-      "date_formatted": "Hoy • 2:14 PM",
-      "date_full": "1 de Enero de 2027, 2:14 PM",
-      "timestamp": 1798830879,
-      "summary": "La camioneta que conducía futbolista se despistó y chocó con un poste, tras lo cual se incendió. Aparte de Celi, en el coche siniestrado, viajaban dos mujeres."
-    },
-    {
-      "id": "regional-3-Diario_Sin_Fronteras_Puno",
+      "id": "regional-5-Diario_Sin_Fronteras_Puno",
       "title": "Eduardo Quispe anuncia auditoría a gestión de Richard Hancco",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -402,7 +477,7 @@
       "summary": "Con un minuto de silencio por la tragedia ocurrida en San Gabán, tras el huaico que acabó con la vida de decenas"
     },
     {
-      "id": "internacional-1-BBC_Mundo_BBC_Mundo_visit",
+      "id": "internacional-2-BBC_Mundo_BBC_Mundo_visit",
       "title": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
       "category": "internacional",
       "category_label": "Internacional",
@@ -417,37 +492,7 @@
       "summary": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponía..."
     },
     {
-      "id": "internacional-5-France_24_en_Espanol_Colo",
-      "title": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
-      "image_url": "https://s.france24.com/media/display/f0cf04ca-ca58-11f1-a756-6313a763b466/w:1024/p:16x9/FOTO-PORTADA-COLOMBIA-DE-LA-ESPRIELLA-CULTURA.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Colombia_bombardeo_contra_grupo_pa.jpg",
-      "date": "Fri, 01 Jan 2027 18:40:27 GMT",
-      "date_formatted": "Hoy • 1:40 PM",
-      "date_full": "1 de Enero de 2027, 1:40 PM",
-      "timestamp": 1798828827,
-      "summary": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen paramilitar en La Guaj..."
-    },
-    {
-      "id": "internacional-6-France_24_en_Espanol_Ataq",
-      "title": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día de 2027",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/video/20270101-ataques-israel%C3%ADes-dejan-al-menos-18-muertos-en-gaza-en-el-primer-d%C3%ADa-de-2027",
-      "image_url": "https://s.france24.com/media/display/2e0b0426-0611-11f2-b68e-c96e65c7c051/w:1024/p:16x9/capture-5221b636.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_Ataques_israelies_dejan_al_menos_18.jpg",
-      "date": "Fri, 01 Jan 2027 18:31:32 GMT",
-      "date_formatted": "Hoy • 1:31 PM",
-      "date_full": "1 de Enero de 2027, 1:31 PM",
-      "timestamp": 1798828292,
-      "summary": "Los palestinos de Gaza vivieron un sombrío inicio de 2027, marcado por nuevos ataques de Israel, que se repiten a diario pese al cese al fuego que rige desde octubre de 2025. Según la Defensa Civil gazatí y fuentes sanit..."
-    },
-    {
-      "id": "regional-4-Diario_Sin_Fronteras_Puno",
+      "id": "regional-6-Diario_Sin_Fronteras_Puno",
       "title": "Eduardo Quispe Pandia asume como gobernador y juramenta a vicegobernadora y 20 consejeros regionales",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -460,36 +505,6 @@
       "date_full": "1 de Enero de 2027, 1:25 PM",
       "timestamp": 1798827952,
       "summary": "“Por Dios, por la patria, por mi región de Puno y por nuestras naciones quechuas y aimaras, sí juro”, así juramentó Eduardo"
-    },
-    {
-      "id": "internacional-7-France_24_en_Espanol_La_t",
-      "title": "La tormenta Éric deja a 400.000 hogares sin electricidad en Francia y provoca alteraciones en el transporte",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "France 24 en Español",
-      "url": "https://www.france24.com/es/francia/20270101-la-tormenta-%C3%A9ric-deja-a-400-000-hogares-sin-electricidad-en-francia-y-provoca-alteraciones-en-el-transporte",
-      "image_url": "https://s.france24.com/media/display/7f8bdb4a-05f8-11f2-a385-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-HL-VDELVALLE-3431530-v1-HighRes-FranceStormEricByVincentDelValle.jpg",
-      "local_image": "images/today/2027-01-01_France_24_en_Espanol_La_tormenta_Eric_deja_a_400_000_hog.jpg",
-      "date": "Fri, 01 Jan 2027 18:07:23 GMT",
-      "date_formatted": "Hoy • 1:07 PM",
-      "date_full": "1 de Enero de 2027, 1:07 PM",
-      "timestamp": 1798826843,
-      "summary": "Mientras la tormenta Éric atraviesa Francia este viernes, las autoridades llaman a la prudencia en este primer día de 2027. Se esperan ráfagas de viento de hasta 140 km/h y precipitaciones acumuladas que podrían alcanzar..."
-    },
-    {
-      "id": "internacional-1-El_Pais_Internacional_Cub",
-      "title": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254613_193333_video_1800.mp4",
-      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254613_193333_video_1800.mp4",
-      "date": "Fri, 01 Jan 2027 17:44:51 GMT",
-      "date_formatted": "Hoy • 12:44 PM",
-      "date_full": "1 de Enero de 2027, 12:44 PM",
-      "timestamp": 1798825491,
-      "summary": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla"
     },
     {
       "id": "internacional-2-El_Pais_Internacional_Cub",
@@ -507,7 +522,7 @@
       "summary": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar"
     },
     {
-      "id": "regional-5-Diario_Sin_Fronteras_Puno",
+      "id": "regional-7-Diario_Sin_Fronteras_Puno",
       "title": "Jorge Zúñiga abre diálogo con Keiko Fujimori y anuncia primeros proyectos",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -522,7 +537,7 @@
       "summary": "Durante su primer mensaje como alcalde, la autoridad edil de la Municipalidad Provincial de Puno (MPP), Jorge Zúñiga Pineda, dijo que tras"
     },
     {
-      "id": "regional-6-Diario_Sin_Fronteras_Puno",
+      "id": "regional-8-Diario_Sin_Fronteras_Puno",
       "title": "Jorge Zúñiga juramenta y asume Alcaldía de Puno",
       "category": "regional",
       "category_label": "Regional (Puno)",
@@ -537,22 +552,7 @@
       "summary": "“Por mi pueblo, por mi ciudad natal, por mi país, por todos los ciudadanos que han depositado la confianza, sí juro”; así"
     },
     {
-      "id": "regional-7-Diario_Sin_Fronteras_Puno",
-      "title": "Gobierno declara en emergencia a 41 distritos de Puno por peligro ante lluvias",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2027/01/01/gobierno-declara-en-emergencia-a-41-distritos-de-puno-por-peligro-ante-lluvias/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/FOTOS-NOTAS-DSF-2027-01-01T112433.425.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Gobierno_declara_en_emergencia_a_4.jpg",
-      "date": "2027-01-01T11:25:04",
-      "date_formatted": "Hoy • 11:25 AM",
-      "date_full": "1 de Enero de 2027, 11:25 AM",
-      "timestamp": 1798820704,
-      "summary": "41 distritos de la región Puno ha sido declarados en estado de emergencia por peligro inminente ante intensas precipitaciones pluviales asociadas al"
-    },
-    {
-      "id": "internacional-6-BBC_Mundo_7_momentos_clav",
+      "id": "internacional-7-BBC_Mundo_7_momentos_clav",
       "title": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
       "category": "internacional",
       "category_label": "Internacional",
@@ -565,36 +565,6 @@
       "date_full": "1 de Enero de 2027, 11:20 AM",
       "timestamp": 1798820448,
       "summary": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados."
-    },
-    {
-      "id": "regional-8-Diario_Sin_Fronteras_Puno",
-      "title": "Gobierno declara en emergencia por desastre a San Gabán y Sandia",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Sin Fronteras (Puno)",
-      "url": "https://diariosinfronteras.com.pe/2027/01/01/gobierno-declara-en-emergencia-por-desastre-a-san-gaban-y-sandia/",
-      "image_url": "https://diariosinfronteras.com.pe/wp-content/uploads/2027/01/FOTOS-NOTAS-DSF-2027-01-01T111006.639.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Sin_Fronteras_Puno_Gobierno_declara_en_emergencia_por.jpg",
-      "date": "2027-01-01T11:10:37",
-      "date_formatted": "Hoy • 11:10 AM",
-      "date_full": "1 de Enero de 2027, 11:10 AM",
-      "timestamp": 1798819837,
-      "summary": "El gobierno de Keiko Fujimori ha declarado en estado de emergencia los distritos de San Gabán y Sandia, por desastre ante impacto"
-    },
-    {
-      "id": "nacional-9-RPP_Noticias_Caso_Hermano",
-      "title": "Caso Hermanos Guerrero: dictan cadena perpetua a dos implicados en el asesinato de la cantante Thalía Manrique",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/famosos/farandula/caso-hermanos-guerrero-dictan-cadena-perpetua-a-dos-implicados-en-el-asesinato-de-thalia-manrique-noticia-1725279",
-      "image_url": "https://f.rpp-noticias.io/2027/01/01/323932_1944287.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Caso_Hermanos_Guerrero_dictan_cade.jpg",
-      "date": "Fri, 01 Jan 2027 10:30:33 -0500",
-      "date_formatted": "Hoy • 10:30 AM",
-      "date_full": "1 de Enero de 2027, 10:30 AM",
-      "timestamp": 1798817433,
-      "summary": "Nelson Ramírez Díaz, señalado como autor del disparo que acabó con la vida de la artista, y Wilmer Fernández Sánchez recibieron la máxima condena por el ataque ocurrido en noviembre de 2024, en Amazonas."
     },
     {
       "id": "internacional-4-BBC_Mundo_Una_escena_oscu",
@@ -627,22 +597,22 @@
       "summary": "Los expertos, en su mayoría físicos, acordaron poner fin al uso de los segundos intercalares debido a los desafíos que suponían para las infraestructuras digitales y al avance de relojes más precisos."
     },
     {
-      "id": "nacional-6-RPP_Noticias_Corte_de_agu",
-      "title": "Corte de agua en Lima hoy 01 de enero: Distritos y horarios afectados",
-      "category": "nacional",
-      "category_label": "Nacional (Perú)",
-      "source": "RPP Noticias",
-      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-01-de-enero-distritos-y-horarios-afectados-noticia-1725260",
-      "image_url": "https://f.rpp-noticias.io/2025/03/06/022702_1714109.jpg?imgdimension=look",
-      "local_image": "images/today/2027-01-01_RPP_Noticias_Corte_de_agua_en_Lima_hoy_01_de_ene.jpg",
-      "date": "Fri, 01 Jan 2027 09:00:38 -0500",
-      "date_formatted": "Hoy • 9:00 AM",
-      "date_full": "1 de Enero de 2027, 9:00 AM",
-      "timestamp": 1798812038,
-      "summary": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy."
+      "id": "internacional-8-El_Pais_Internacional_Con",
+      "title": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/3GVT3FBVQZFUJOUJYA53MUCHSQ.jpg?auth=d78bc9de73b444cd6baca7f4a619b6f6329216cf5a503558f19e47dccd7c032d",
+      "local_image": "images/today/2027-01-01_El_Pais_Internacional_Concierto_de_Ano_Nuevo_2027_Tugan.jpg",
+      "date": "Fri, 01 Jan 2027 13:12:20 GMT",
+      "date_formatted": "Hoy • 8:12 AM",
+      "date_full": "1 de Enero de 2027, 8:12 AM",
+      "timestamp": 1798809140,
+      "summary": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons"
     },
     {
-      "id": "internacional-2-BBC_Mundo_No_quiero_bomba",
+      "id": "internacional-3-BBC_Mundo_No_quiero_bomba",
       "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
       "category": "internacional",
       "category_label": "Internacional",
@@ -657,7 +627,7 @@
       "summary": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68."
     },
     {
-      "id": "internacional-8-El_Pais_Internacional_And",
+      "id": "internacional-6-El_Pais_Internacional_And",
       "title": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
       "category": "internacional",
       "category_label": "Internacional",
@@ -672,22 +642,7 @@
       "summary": "La estrategia de Atresmedia, ‘Campanadas a lo grande’, un concurso telefónico en el que entregaron 100.000 euros a una persona, desesperó a los presentadores y al público"
     },
     {
-      "id": "internacional-7-BBC_Mundo_Saldremos_adela",
-      "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/1024/cpsprodpb/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg",
-      "local_image": "images/today/2027-01-01_BBC_Mundo_Saldremos_adelante_y_venceremos_to.jpg",
-      "date": "Fri, 01 Jan 2027 09:12:11 GMT",
-      "date_formatted": "Hoy • 4:12 AM",
-      "date_full": "1 de Enero de 2027, 4:12 AM",
-      "timestamp": 1798794731,
-      "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana."
-    },
-    {
-      "id": "nacional-5-RPP_Noticias_SENAMHI_Pron",
+      "id": "nacional-6-RPP_Noticias_SENAMHI_Pron",
       "title": "SENAMHI: Pronóstico del clima hoy viernes 01 de enero 2027",
       "category": "nacional",
       "category_label": "Nacional (Perú)",
@@ -702,22 +657,7 @@
       "summary": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado."
     },
     {
-      "id": "internacional-5-El_Pais_Internacional_Chi",
-      "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
-      "category": "internacional",
-      "category_label": "Internacional",
-      "source": "El País Internacional",
-      "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/KPVCDXKUAZLHBAMNF5FYVRZYVQ.jpg?auth=9681dddee76bd7d92f9e053f96193a1c4831c858ec3d427e0a8aee73d179d9ed",
-      "local_image": "images/today/2027-01-01_El_Pais_Internacional_China_respondera_con_contramedidas.jpg",
-      "date": "Fri, 01 Jan 2027 07:40:57 GMT",
-      "date_formatted": "Hoy • 2:40 AM",
-      "date_full": "1 de Enero de 2027, 2:40 AM",
-      "timestamp": 1798789257,
-      "summary": "El Ministerio de Comercio chino califica la ley que prohíbe coches chinos en EE UU hasta 2042 de “unilateral y proteccionista”"
-    },
-    {
-      "id": "internacional-3-BBC_Mundo_Los_expertos_qu",
+      "id": "internacional-8-BBC_Mundo_Los_expertos_qu",
       "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
       "category": "internacional",
       "category_label": "Internacional",
@@ -730,6 +670,21 @@
       "date_full": "31 de Diciembre de 2026, 11:58 PM",
       "timestamp": 1798779495,
       "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?"
+    },
+    {
+      "id": "nacional-1-RPP_Noticias_Partidos_de_",
+      "title": "Partidos de HOY, viernes 1 de enero: horarios y canales de TV para ver EN VIVO Premier League",
+      "category": "nacional",
+      "category_label": "Nacional (Perú)",
+      "source": "RPP Noticias",
+      "url": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-viernes-1-de-enero-en-vivo-en-directo-online-premier-league-donde-seguir-horarios-y-canales-de-tv-para-ver-futbol-minuto-a-minuto-noticia-1725221",
+      "image_url": "https://f.rpp-noticias.io/2026/12/31/094809_1944184.jpg?imgdimension=look",
+      "local_image": "images/today/2027-01-01_RPP_Noticias_Partidos_de_HOY_viernes_1_de_enero.jpg",
+      "date": "Thu, 31 Dec 2026 22:45:48 -0500",
+      "date_formatted": "31 Dic • 10:45 PM",
+      "date_full": "31 de Diciembre de 2026, 10:45 PM",
+      "timestamp": 1798775148,
+      "summary": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY viernes 1 de enero del 2027."
     },
     {
       "id": "regional-1-Diario_Los_Andes_Puno_DIA",
@@ -762,7 +717,7 @@
       "summary": "DIARIO LOS ANDES PUNO: 01/01/27"
     },
     {
-      "id": "internacional-7-El_Pais_Internacional_A_l",
+      "id": "internacional-5-El_Pais_Internacional_A_l",
       "title": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
       "category": "internacional",
       "category_label": "Internacional",
@@ -777,7 +732,7 @@
       "summary": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo"
     },
     {
-      "id": "internacional-6-El_Pais_Internacional_Cam",
+      "id": "internacional-4-El_Pais_Internacional_Cam",
       "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
       "category": "internacional",
       "category_label": "Internacional",
@@ -790,6 +745,21 @@
       "date_full": "31 de Diciembre de 2026, 7:11 PM",
       "timestamp": 1798762294,
       "summary": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando ll..."
+    },
+    {
+      "id": "internacional-7-El_Pais_Internacional_El_",
+      "title": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
+      "category": "internacional",
+      "category_label": "Internacional",
+      "source": "El País Internacional",
+      "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html",
+      "image_url": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254599_184334_video_1800.mp4",
+      "local_image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261231/1254599_184334_video_1800.mp4",
+      "date": "Thu, 31 Dec 2026 23:00:53 GMT",
+      "date_formatted": "31 Dic • 6:00 PM",
+      "date_full": "31 de Diciembre de 2026, 6:00 PM",
+      "timestamp": 1798758053,
+      "summary": "La presentadora, en homenaje a la Asociación Española Contra el Cáncer, se ha unido a la firma Isabel Sanchís y a AITEX para lucir un estilismo con cuatro piezas y las luces LED como protagonistas, que ha requerido más d..."
     },
     {
       "id": "regional-3-Diario_Los_Andes_Puno_Tra",
@@ -835,51 +805,6 @@
       "date_full": "31 de Diciembre de 2026, 2:20 PM",
       "timestamp": 1798744851,
       "summary": "Rusia lanzó misiles contra Kiev durante la madrugada del miércoles 30 de diciembre, horas antes de la entrada en vigor de una tregua de 48 horas por Año Nuevo. Periodistas de la Agencia France-Presse (AFP) reportaron var..."
-    },
-    {
-      "id": "regional-6-Diario_Los_Andes_Puno_Ind",
-      "title": "Indecopi prohíbe vender pasajes a destinos con carreteras bloqueadas por lluvias y huaicos",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/indecopi-prohibe-vender-pasajes-a-destinos-con-carreteras-bloqueadas-por-lluvias-y-huaicos/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-3-16.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Los_Andes_Puno_Indecopi_prohibe_vender_pasajes_a_d.jpg",
-      "date": "2026-12-31T10:36:15",
-      "date_formatted": "31 Dic • 10:36 AM",
-      "date_full": "31 de Diciembre de 2026, 10:36 AM",
-      "timestamp": 1798731375,
-      "summary": "Las empresas de transporte terrestre no deben ofrecer ni vender pasajes hacia destinos cuyas carreteras se encuentren interrumpidas por lluvias intensas, huaicos o derrumbes, debido al riesgo que estas condiciones repres..."
-    },
-    {
-      "id": "regional-7-Diario_Los_Andes_Puno_Dec",
-      "title": "Decomisan productos pirotécnicos que eran vendidos sin autorización en Juliaca",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/decomisan-productos-pirotecnicos-que-eran-vendidos-sin-autorizacion-en-juliaca/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-2-15.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Los_Andes_Puno_Decomisan_productos_pirotecnicos_qu.jpg",
-      "date": "2026-12-31T10:32:15",
-      "date_formatted": "31 Dic • 10:32 AM",
-      "date_full": "31 de Diciembre de 2026, 10:32 AM",
-      "timestamp": 1798731135,
-      "summary": "Alrededor de 550 kilogramos de productos pirotécnicos fueron decomisados durante un operativo realizado en el jirón Lambayeque y calles adyacentes de Juliaca, donde se detectaron puestos que ofrecían estos artículos sin ..."
-    },
-    {
-      "id": "regional-8-Diario_Los_Andes_Puno_Dos",
-      "title": "Dos detenidos con mercadería de contrabando valorizada en S/450 mil en Calapuja",
-      "category": "regional",
-      "category_label": "Regional (Puno)",
-      "source": "Diario Los Andes (Puno)",
-      "url": "https://losandes.com.pe/dos-detenidos-con-mercaderia-de-contrabando-valorizada-en-s-450-mil-en-calapuja/",
-      "image_url": "https://losandes.com.pe/wp-content/uploads/2026/12/Copia-de-ORIGINAL-PORTADA-JUNIO-PLANTILLA-2026-1-17.jpg",
-      "local_image": "images/today/2027-01-01_Diario_Los_Andes_Puno_Dos_detenidos_con_mercaderia_de_con.jpg",
-      "date": "2026-12-31T10:28:06",
-      "date_formatted": "31 Dic • 10:28 AM",
-      "date_full": "31 de Diciembre de 2026, 10:28 AM",
-      "timestamp": 1798730886,
-      "summary": "Dos personas fueron detenidas por su presunta implicancia en el delito aduanero de contrabando, tras ser intervenidas cuando trasladaban mercadería de procedencia extranjera en un tráiler. El operativo estuvo a cargo del..."
     }
   ]
 }
